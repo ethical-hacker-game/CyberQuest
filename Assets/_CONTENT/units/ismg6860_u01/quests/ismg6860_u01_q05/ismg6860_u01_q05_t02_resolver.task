@@ -1,0 +1,38 @@
+{
+  "taskID": "ismg6860_u01_q05_t02_resolver",
+  "parentQuestID": "ismg6860_u01_q05",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket has separate fields for the resolver and the address we checked. Which machine answered?",
+      "taskInstructions": "Open **Terminal** and run `nslookup 198.51.100.24`. Compare the Server block above the blank line with the Name and Address pair below it.",
+      "taskQuestion": "What is the resolver's IPv4 address? Enter it without the port.",
+      "taskCompleteText": "<b>Aisha:</b> I've recorded the resolver alongside the address we checked.",
+      "correctAnswers": [
+        "198.51.100.30"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> My source note has two addresses. Which one belongs in the box marked DNS server?",
+      "taskInstructions": "Open **Terminal** and run `nslookup 198.51.100.24`. Compare the Server block above the blank line with the Name and Address pair below it.",
+      "taskQuestion": "What is the resolver's IPv4 address? Enter it without the port.",
+      "taskCompleteText": "<b>Shade:</b> That identifies the source of the reply. The address in the answer belongs in the hosting note.",
+      "correctAnswers": [
+        "198.51.100.30"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader highlighted the first Address line. Which address identifies the server that answered?",
+      "taskInstructions": "Open **Terminal** and run `nslookup 198.51.100.24`. Compare the Server block above the blank line with the Name and Address pair below it.",
+      "taskQuestion": "What is the resolver's IPv4 address? Enter it without the port.",
+      "taskCompleteText": "<b>Riley:</b> Now a reader can tell where the reply came from and which address we asked about.",
+      "correctAnswers": [
+        "198.51.100.30"
+      ]
+    }
+  ]
+}

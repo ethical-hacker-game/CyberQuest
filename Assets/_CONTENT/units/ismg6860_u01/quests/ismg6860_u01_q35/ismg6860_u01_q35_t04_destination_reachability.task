@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q35_t04_destination_reachability",
+  "parentQuestID": "ismg6860_u01_q35",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> One row has no reply. Give me a caption the duty engineer can check against the destination row.",
+      "taskInstructions": "In <b>Report</b>, compare <b>No reply</b> at hop <b>5</b> with the destination at hop <b>7</b>. Open each row for its reply summary.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "Which caption accurately describes this one-time trace?",
+      "taskCompleteText": "<b>Aisha:</b> Hop 5 returned zero of three replies, and Nova returned three of three. Leave the cause of hop 5's silence open in the ticket.",
+      "answers": [
+        "Hop 5 timed out on all three probes, and Nova missed one reply.",
+        "Hop 5 answered one probe, and Nova answered all three.",
+        "Hop 5 and Nova both timed out on all three probes.",
+        "Hop 5 timed out on all three probes, and Nova answered all three."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft calls the blank a break in the route. Check the last row before the desk commits to that claim.",
+      "taskInstructions": "In <b>Report</b>, compare <b>No reply</b> at hop <b>5</b> with the destination at hop <b>7</b>. Open each row for its reply summary.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "Which caption accurately describes this one-time trace?",
+      "taskCompleteText": "<b>Shade:</b> The caption can say the destination answered all three probes even though hop 5 timed out. Leave the blank row visible.",
+      "answers": [
+        "Hop 5 timed out on all three probes, and Nova missed one reply.",
+        "Hop 5 timed out on all three probes, and Nova answered all three.",
+        "Hop 5 answered one probe, and Nova answered all three.",
+        "Hop 5 and Nova both timed out on all three probes."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers will see the gap in the route chart. Give them a caption that explains it using the replies we received.",
+      "taskInstructions": "In <b>Report</b>, compare <b>No reply</b> at hop <b>5</b> with the destination at hop <b>7</b>. Open each row for its reply summary.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "Which caption accurately describes this one-time trace?",
+      "taskCompleteText": "<b>Riley:</b> Readers can see that hop 5 was silent and Nova still replied. The gap marks a missing measurement in this trace.",
+      "answers": [
+        "Hop 5 timed out on all three probes, and Nova missed one reply.",
+        "Hop 5 answered one probe, and Nova answered all three.",
+        "Hop 5 timed out on all three probes, and Nova answered all three.",
+        "Hop 5 and Nova both timed out on all three probes."
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

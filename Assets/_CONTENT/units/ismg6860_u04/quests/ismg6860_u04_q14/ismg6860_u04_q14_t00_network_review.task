@@ -1,0 +1,38 @@
+{
+  "parentQuestID": "ismg6860_u04_q14",
+  "articleID": null,
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": false,
+  "taskID": "ismg6860_u04_q14_t00_network_review",
+  "TaskType": "Action",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Mara Voss:</b> LanGuard showed the state of individual hosts. The network team supplied two saved views of a management endpoint. Compare what the jump host and a staff workstation could reach.",
+      "taskInstructions": "Open <b>Zenmap</b> from Apps. Review the <b>Staff network capture</b>, then select <b>Compare reachability</b>.",
+      "taskQuestion": "Compare access from the administration and staff networks.",
+      "taskCompleteText": "<b>Mara Voss:</b> Now identify the unexpected exposure. Keep the OpenVAS finding for the audit record.",
+      "actionType": "app_stage_changed",
+      "actionTag": "rdp_comparison"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Felix Rane:</b> The network team recorded the same management endpoint from two internal vantage points. Compare them before deciding where access is too broad.",
+      "taskInstructions": "Open <b>Zenmap</b> from Apps. Review the <b>Staff network capture</b>, then select <b>Compare reachability</b>.",
+      "taskQuestion": "Compare access from the administration and staff networks.",
+      "taskCompleteText": "<b>Felix Rane:</b> Now identify what the staff workstation could reach beyond its approved role.",
+      "actionType": "app_stage_changed",
+      "actionTag": "rdp_comparison"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Imani Vale:</b> Northbridge supplied saved results from the approved administration path and a normal staff workstation. Compare those perspectives before recommending tighter access.",
+      "taskInstructions": "Open <b>Zenmap</b> from Apps. Review the <b>Staff network capture</b>, then select <b>Compare reachability</b>.",
+      "taskQuestion": "Compare access from the administration and staff networks.",
+      "taskCompleteText": "<b>Imani Vale:</b> Now identify the unexpected exposure so the network team can narrow access.",
+      "actionType": "app_stage_changed",
+      "actionTag": "rdp_comparison"
+    }
+  ]
+}

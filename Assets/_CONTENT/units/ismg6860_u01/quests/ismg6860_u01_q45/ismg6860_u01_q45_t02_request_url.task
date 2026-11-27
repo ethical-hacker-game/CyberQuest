@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q45_t02_request_url",
+  "parentQuestID": "ismg6860_u01_q45",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The July 14, 2025 capture records a 302. The ticket has separate fields for the requested URL and the redirect destination.",
+      "taskInstructions": "In <b>Terminal</b>, run `curl -sI https://expose.freepress.org` to reopen the capture. Compare the URL after `-sI` in the command with the URL after <b>Location:</b> in the response.",
+      "taskQuestion": "Which URL was supplied in the original request?",
+      "taskCompleteText": "<b>Aisha:</b> Record the FreePress address in the request field. Use Location to fill the destination field.",
+      "answers": ["https://expose-login.freepress-check.com/login", "https://expose.freepress.org", "https://expose.freepress.org/login", "https://expose-login.freepress-check.com"],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The proof has room for two URLs. Label the one the command actually requested so nobody can challenge the direction of the redirect.",
+      "taskInstructions": "In <b>Terminal</b>, run `curl -sI https://expose.freepress.org` to reopen the capture. Compare the URL after `-sI` in the command with the URL after <b>Location:</b> in the response.",
+      "taskQuestion": "Which URL was supplied in the original request?",
+      "taskCompleteText": "<b>Shade:</b> The request starts at the FreePress address. Now see what the reply gives us for the caption.",
+      "answers": ["https://expose.freepress.org/login", "https://expose-login.freepress-check.com", "https://expose-login.freepress-check.com/login", "https://expose.freepress.org"],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The caption should tell readers where a visitor started. Check the address in the request before we describe where it pointed.",
+      "taskInstructions": "In <b>Terminal</b>, run `curl -sI https://expose.freepress.org` to reopen the capture. Compare the URL after `-sI` in the command with the URL after <b>Location:</b> in the response.",
+      "taskQuestion": "Which URL was supplied in the original request?",
+      "taskCompleteText": "<b>Riley:</b> The FreePress address is the starting point. Read Location for the next address.",
+      "answers": ["https://expose-login.freepress-check.com", "https://expose.freepress.org/login", "https://expose.freepress.org", "https://expose-login.freepress-check.com/login"],
+      "correctAnswer": 2
+    }
+  ]
+}

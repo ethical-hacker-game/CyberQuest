@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site Report | Netcraft</title>
+  <link rel="stylesheet" href="netcraft.css">
+  <script src="../cq-bridge.js"></script>
+  <script defer src="data.js"></script>
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body data-view="report">
+  <header><a class="brand" href="index.html">NETCRAFT</a><span>Internet Research</span></header>
+  <nav aria-label="Research tools"><a href="index.html" aria-current="page">Site Report</a><a href="../searchdns.netcraft.com/index.html">Search DNS</a></nav>
+  <main>
+    <h1 id="title">Site Report</h1>
+    <form id="lookup" novalidate>
+      <label for="query">Check another site</label>
+      <div class="fields"><input id="query" name="url" placeholder="Domain or URL" autocomplete="off" spellcheck="false" required><button type="submit">Look up</button></div>
+    </form>
+    <div id="result" aria-live="polite"><p>Enter a website to view its site report.</p></div>
+  </main>
+  <footer>Netcraft · Internet research services</footer>
+</body>
+</html>

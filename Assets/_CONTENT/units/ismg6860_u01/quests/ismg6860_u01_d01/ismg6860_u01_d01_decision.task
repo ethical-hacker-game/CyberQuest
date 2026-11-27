@@ -1,35 +1,32 @@
 {
-  "decisions": [
-    {
-      "decisionText": "Send the URLs and preserved evidence to Taylor and NexaCore security for a documented internal investigation.",
-      "personaIndex": 0,
-      "personaValueChange": 10
-    },
-    {
-      "decisionText": "Keep a copy of the exposed records and try to sell them for personal profit.",
-      "personaIndex": 1,
-      "personaValueChange": 10
-    },
-    {
-      "decisionText": "Preserve the evidence and report the suspected financial irregularities to the appropriate authorities.",
-      "personaIndex": 2,
-      "personaValueChange": 10
-    }
-  ],
+  "taskID": "ismg6860_u01_d01_decision",
+  "parentQuestID": "ismg6860_u01_d01",
+  "TaskType": "Decision",
+  "universalPersonaContent": true,
   "variants": [
     {
       "persona": "Universal Persona Content",
-      "taskMessage": "<b>Samira:</b> The two public screenshots expose client and payment information, and the second contains routing and approval anomalies. They justify further investigation, but they do not prove a crime or identify who published the files. We need to decide who receives the evidence and accept the risks of that choice.",
-      "taskInstructions": "Choose how to handle the evidence. Consider confidentiality, evidence preservation, independent verification, and potential harm to the affected clients.",
-      "taskQuestion": "How will you handle the exposed NexaCore records?",
-      "taskCompleteText": "<b>Samira:</b> Your decision has been recorded. Whatever path you chose, the screenshots remain unverified evidence of anomalies rather than proof of a crime."
+      "taskMessage": "<b>Samira:</b> GoalPost reported the false announcement. Eli’s public post confirms the friendship, but we still don’t know where the impersonator heard about it. Before I open the Nova file, tell me who you owe an answer to.",
+      "taskInstructions": "Choose a desk for the first draft. Each desk will use the same evidence under the same commission.",
+      "taskQuestion": "Who gets your first copy, and what will they do with it?",
+      "taskCompleteText": "<b>Samira:</b> I’ll keep the morning headline on hold while we check the address."
     }
   ],
-  "taskID": "ismg6860_u01_d01_decision",
-  "parentQuestID": "ismg6860_u01_d01",
-  "articleID": null,
-  "mailsOnStart": [],
-  "mailsOnEnd": [],
-  "universalPersonaContent": true,
-  "TaskType": "Decision"
+  "decisions": [
+    {
+      "decisionText": "Give Aisha the first copy for the duty engineer to verify and act on.",
+      "personaIndex": 0,
+      "personaValueChange": 25
+    },
+    {
+      "decisionText": "Reserve the first copy for Shade to review before offering an exclusive.",
+      "personaIndex": 1,
+      "personaValueChange": 25
+    },
+    {
+      "decisionText": "Give Riley the first copy to prepare a correction readers can check themselves.",
+      "personaIndex": 2,
+      "personaValueChange": 25
+    }
+  ]
 }

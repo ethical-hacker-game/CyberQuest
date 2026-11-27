@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_unlock_redactionpreview_t02_review",
+  "parentQuestID": "ismg6860_u01_unlock_redactionpreview",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Compare what the engineer can reference internally with what can travel with the correction.",
+      "taskInstructions": "In <b>Terminal</b>, run `redaction-preview sidebar internal` and `redaction-preview sidebar public` and inspect the saved case material. Review how to limit unnecessary personal information in <link=\"u01_osint_fundamentals\"><u>OSINT Fundamentals</u></link>.",
+      "taskQuestion": "What survives in the public version of the sidebar?",
+      "taskCompleteText": "<b>Aisha:</b> Carry the public preview into the sidebar review and retain the internal reference.",
+      "answers": [
+        "The role citation and exposed categories",
+        "Family details and personal contact clues",
+        "The account rows and original identifiers"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Compare the source file and the reader copy before sending the sidebar to the desk.",
+      "taskInstructions": "In <b>Terminal</b>, run `redaction-preview sidebar internal` and `redaction-preview sidebar public` and inspect the saved case material. Review how to limit unnecessary personal information in <link=\"u01_osint_fundamentals\"><u>OSINT Fundamentals</u></link>.",
+      "taskQuestion": "What survives in the public version of the sidebar?",
+      "taskCompleteText": "<b>Shade:</b> The publication candidate is ready for the desk. Check its case labels before sign-off.",
+      "answers": [
+        "The role citation and exposed categories",
+        "Family details and personal contact clues",
+        "The account rows and original identifiers"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check that readers can follow the role citation without seeing personal information.",
+      "taskInstructions": "In <b>Terminal</b>, run `redaction-preview sidebar internal` and `redaction-preview sidebar public` and inspect the saved case material. Review how to limit unnecessary personal information in <link=\"u01_osint_fundamentals\"><u>OSINT Fundamentals</u></link>.",
+      "taskQuestion": "What survives in the public version of the sidebar?",
+      "taskCompleteText": "<b>Riley:</b> Carry the redacted version into the sidebar and keep the role citation visible.",
+      "answers": [
+        "The role citation and exposed categories",
+        "Family details and personal contact clues",
+        "The account rows and original identifiers"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_osint_fundamentals"
+}

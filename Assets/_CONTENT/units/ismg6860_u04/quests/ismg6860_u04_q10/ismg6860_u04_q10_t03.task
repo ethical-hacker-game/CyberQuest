@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Mara Voss:</b> Choose a recommendation with concrete changes and acceptance criteria for both verified exposures.",
-      "taskInstructions": "A strong recommendation names the change, responsible outcome, and targeted retest.",
+      "taskInstructions": "Use the <b>WebSite-Watcher</b> comparison to choose the changes and the checks to repeat after production deployment.",
       "taskQuestion": "Which recommendation is strongest?",
       "taskCompleteText": "<b>Mara Voss:</b> Correct. The recommendation removes both exposures and defines how closure will be verified.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> Choose the recommendation that actually removes both public paths and proves they stayed closed.",
-      "taskInstructions": "A strong recommendation names the change, responsible outcome, and targeted retest.",
+      "taskInstructions": "Use the <b>WebSite-Watcher</b> comparison to choose the changes and the checks to repeat after production deployment.",
       "taskQuestion": "Which recommendation is strongest?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. These changes remove the observed access instead of hiding it.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> Choose a recommendation whose completion can be checked against the original public observations.",
-      "taskInstructions": "A strong recommendation names the change, responsible outcome, and targeted retest.",
+      "taskInstructions": "Use the <b>WebSite-Watcher</b> comparison to choose the changes and the checks to repeat after production deployment.",
       "taskQuestion": "Which recommendation is strongest?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. Targeted retests provide measurable evidence that both public exposures are closed.",
       "answers": [

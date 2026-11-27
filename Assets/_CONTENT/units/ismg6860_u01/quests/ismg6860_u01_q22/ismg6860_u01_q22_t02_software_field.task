@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q22_t02_software_field",
+  "parentQuestID": "ismg6860_u01_q22",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_document_metadata_and_provenance",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the engineer the field label that explains where the production tool appears in the output.",
+      "taskInstructions": "Return to the ExifTool output or rerun `exiftool annual_report_2023.pdf`. Compare the labels to the left of the displayed values.",
+      "taskQuestion": "Which field tells you what production software is recorded in the PDF?",
+      "taskCompleteText": "<b>Aisha:</b> Software is the field to cite. It records Adobe InDesign for this file.",
+      "answers": [
+        "Author",
+        "Creation Date",
+        "Software",
+        "File Name"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The copy desk needs to label the production detail accurately. Check which field holds it.",
+      "taskInstructions": "Return to the ExifTool output or rerun `exiftool annual_report_2023.pdf`. Compare the labels to the left of the displayed values.",
+      "taskQuestion": "Which field tells you what production software is recorded in the PDF?",
+      "taskCompleteText": "<b>Shade:</b> Software is the label next to Adobe InDesign. Keep that detail under production notes.",
+      "answers": [
+        "Software",
+        "Creation Date",
+        "File Name",
+        "Author"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should be able to tell a tool reference from a claim about a person. Find the field that names the tool.",
+      "taskInstructions": "Return to the ExifTool output or rerun `exiftool annual_report_2023.pdf`. Compare the labels to the left of the displayed values.",
+      "taskQuestion": "Which field tells you what production software is recorded in the PDF?",
+      "taskCompleteText": "<b>Riley:</b> Software records Adobe InDesign. We can describe that as a property of the file.",
+      "answers": [
+        "File Name",
+        "Author",
+        "Creation Date",
+        "Software"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

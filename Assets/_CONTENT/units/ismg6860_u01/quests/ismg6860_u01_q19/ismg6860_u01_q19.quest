@@ -1,25 +1,34 @@
 {
   "questID": "ismg6860_u01_q19",
-  "cityIndex": 6938,
-  "questIconID": "quesst_icon_sherlock",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q19_t01",
-    "ismg6860_u01_q19_t02"
+    "ismg6860_u01_q19_t01_crawl_seed",
+    "ismg6860_u01_q19_t02_entry_count",
+    "ismg6860_u01_q19_t03_source_control"
   ],
-  "requiredQuestID": "ismg6860_u01_q18",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Sherlock - Digital Footprint Audit",
-      "questDescription": "Kwame asks you to compare the supplied public-footprint results for five TechNova staff members. Use the in-game Sherlock command to find which result includes personal material, then identify the specific detail that could make a targeted message more convincing. Treat the results as leads that need verification.",
-      "questCompleteText": "<b>Kwame:</b> Brian Simpson's result contains family photos and personal blog references alongside a professional profile. You identified the added social-engineering risk without assuming the records prove account compromise or that anyone has used the information.",
-      "questCharacterID": "u01_kwame_mensah",
-      "appScenarioID": ""
+      "questName": "What Did the Crawler Count?",
+      "questDescription": "Use WebScrape to verify the scope of the Charisse crawl and identify a control the site owner can enforce.",
+      "questCompleteText": "<b>Aisha:</b> The WebScrape report records 75 public entries for the Charisse seed. If the owner confirms a sensitive file at a public URL, restrict access at the source.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "What Did the Crawler Count?",
+      "questDescription": "Check what the Charisse crawl count can support in print and what would actually stop a sensitive file from being served publicly.",
+      "questCompleteText": "<b>Shade:</b> We can print 75 public crawl entries with WebScrape as the source. Any claim about personal records needs separate evidence.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "What Did the Crawler Count?",
+      "questDescription": "Explain what WebScrape counted in the Charisse exhibit and how the site owner could keep a sensitive file private.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the entry count without repeating any file contents. The owner can protect a sensitive file by enforcing who can open it.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

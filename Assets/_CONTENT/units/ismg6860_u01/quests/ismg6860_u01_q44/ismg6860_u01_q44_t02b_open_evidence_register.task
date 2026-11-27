@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q44_t02b_open_evidence_register",
+  "parentQuestID": "ismg6860_u01_q44",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "allowIdenticalPersonaBodies": true,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "Review the generated hosting claim and open the report evidence register.",
+      "taskInstructions": "In <b>Hosting observations</b>, select <b>Review the generated claim</b> → <b>Classify as historical</b> → <b>Prepare Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.\n\n<i>Already approved? Use <b>Export Report</b> to reach the preview. Register already open? Select <b>Report summary</b>, then <b>Evidence register</b> again. Workspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>Hosting history</b>.</i>",
+      "taskQuestion": "Display the report evidence register.",
+      "taskCompleteText": "The register is open. Review E-02, E-03 and Assessment limits. Use Report summary to check the provider names.",
+      "actionType": "app_stage_completed",
+      "actionTag": "report_evidence"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "Review the generated hosting claim and open the report evidence register.",
+      "taskInstructions": "In <b>Hosting observations</b>, select <b>Review the generated claim</b> → <b>Classify as historical</b> → <b>Prepare Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.\n\n<i>Already approved? Use <b>Export Report</b> to reach the preview. Register already open? Select <b>Report summary</b>, then <b>Evidence register</b> again. Workspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>Hosting history</b>.</i>",
+      "taskQuestion": "Display the report evidence register.",
+      "taskCompleteText": "The register is open. Review E-02, E-03 and Assessment limits. Use Report summary to check the provider names.",
+      "actionType": "app_stage_completed",
+      "actionTag": "report_evidence"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "Review the generated hosting claim and open the report evidence register.",
+      "taskInstructions": "In <b>Hosting observations</b>, select <b>Review the generated claim</b> → <b>Classify as historical</b> → <b>Prepare Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.\n\n<i>Already approved? Use <b>Export Report</b> to reach the preview. Register already open? Select <b>Report summary</b>, then <b>Evidence register</b> again. Workspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>Hosting history</b>.</i>",
+      "taskQuestion": "Display the report evidence register.",
+      "taskCompleteText": "The register is open. Review E-02, E-03 and Assessment limits. Use Report summary to check the provider names.",
+      "actionType": "app_stage_completed",
+      "actionTag": "report_evidence"
+    }
+  ]
+}

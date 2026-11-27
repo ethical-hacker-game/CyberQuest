@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q13_t02_redirect_destination",
+  "parentQuestID": "ismg6860_u01_q13",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_reading_a_web_response",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The engineer needs the page to check when an old contact link is used.",
+      "taskInstructions": "In <b>Crawl View</b>, open <b>/resources/</b> → <b>/legacy-contact/</b>. Compare <b>Location</b> in <b>Properties</b> with the rows in the tree.\n\nFor background, read <link=\"u01_reading_a_web_response\"><u>Reading a Web Response</u></link> in Cyberpedia.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "Which path should appear once as the destination in the inventory?",
+      "taskCompleteText": "<b>Aisha:</b> The 301 points to /contact/. Count that destination once and record the old URL as a redirect.",
+      "answers": [
+        "/legacy-contact/",
+        "/resources/",
+        "/news/2025/",
+        "/contact/"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The old contact URL could make our page count look bigger. Find where it sends readers.",
+      "taskInstructions": "In <b>Crawl View</b>, open <b>/resources/</b> → <b>/legacy-contact/</b>. Compare <b>Location</b> in <b>Properties</b> with the rows in the tree.\n\nFor background, read <link=\"u01_reading_a_web_response\"><u>Reading a Web Response</u></link> in Cyberpedia.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "Which path should appear once as the destination in the inventory?",
+      "taskCompleteText": "<b>Shade:</b> Both paths lead readers to the same contact page. The old path stays in the chart as a redirect.",
+      "answers": [
+        "/legacy-contact/",
+        "/resources/",
+        "/news/2025/",
+        "/contact/"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers the path they will reach when they follow the old contact link.",
+      "taskInstructions": "In <b>Crawl View</b>, open <b>/resources/</b> → <b>/legacy-contact/</b>. Compare <b>Location</b> in <b>Properties</b> with the rows in the tree.\n\nFor background, read <link=\"u01_reading_a_web_response\"><u>Reading a Web Response</u></link> in Cyberpedia.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "Which path should appear once as the destination in the inventory?",
+      "taskCompleteText": "<b>Riley:</b> Readers will reach /contact/. The inventory lists the destination once and keeps the old path as a redirect.",
+      "answers": [
+        "/legacy-contact/",
+        "/resources/",
+        "/news/2025/",
+        "/contact/"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

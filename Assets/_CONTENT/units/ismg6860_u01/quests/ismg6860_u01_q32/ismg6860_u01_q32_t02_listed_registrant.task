@@ -1,0 +1,39 @@
+{
+  "taskID": "ismg6860_u01_q32_t02_listed_registrant",
+  "parentQuestID": "ismg6860_u01_q32",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The parsed host gives the engineer a lookup to reproduce. Keep the organization and hosting-provider fields distinct in the ticket.",
+      "taskInstructions": "In the same result, read <b>Registrant / Organization</b>.\n\nApply the WHOIS Lens rule: cite the labeled field and keep it separate from sender identity.\n\n<i>Tool closed? Search CyberSearch for <b>NetLookup</b> and open <b>NetLookup: Domain & Host Lookup</b>. Select the <b>notifications@</b> sample.</i>",
+      "taskQuestion": "Which organization is listed in Registrant / Organization?",
+      "taskCompleteText": "<b>Aisha:</b> NetLookup lists SecureMail Hosting Ltd. Record it as the listed organization and leave the sender and bank authorization unresolved.",
+      "correctAnswers": [
+        "SecureMail Hosting Ltd"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We have the host. Get me the exact organization label from the lookup so the desk can back up the next sentence.",
+      "taskInstructions": "In the same result, read <b>Registrant / Organization</b>.\n\nApply the WHOIS Lens rule: cite the labeled field and keep it separate from sender identity.\n\n<i>Tool closed? Search CyberSearch for <b>NetLookup</b> and open <b>NetLookup: Domain & Host Lookup</b>. Select the <b>notifications@</b> sample.</i>",
+      "taskQuestion": "Which organization is listed in Registrant / Organization?",
+      "taskCompleteText": "<b>Shade:</b> SecureMail Hosting Ltd is the name we can quote from the field. The desk still needs evidence to identify who wrote the alert.",
+      "correctAnswers": [
+        "SecureMail Hosting Ltd"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader can look up the host we found. Show them which field names the organization so they can repeat the check.",
+      "taskInstructions": "In the same result, read <b>Registrant / Organization</b>.\n\nApply the WHOIS Lens rule: cite the labeled field and keep it separate from sender identity.\n\n<i>Tool closed? Search CyberSearch for <b>NetLookup</b> and open <b>NetLookup: Domain & Host Lookup</b>. Select the <b>notifications@</b> sample.</i>",
+      "taskQuestion": "Which organization is listed in Registrant / Organization?",
+      "taskCompleteText": "<b>Riley:</b> The result lists SecureMail Hosting Ltd. Readers still need a safe place to ask the bank whether the alert is genuine.",
+      "correctAnswers": [
+        "SecureMail Hosting Ltd"
+      ]
+    }
+  ],
+  "articleID": "u01_domain_registration_intelligence"
+}

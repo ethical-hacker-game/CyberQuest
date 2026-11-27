@@ -1,0 +1,53 @@
+{
+  "taskID": "ismg6860_u01_q28_t01_pinned_archive",
+  "parentQuestID": "ismg6860_u01_q28",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The desk needs the thread name so a reviewer can find the same ledger.",
+      "taskInstructions": "Open <b>HiddenForum — archive brief</b> in your inbox. Use AnonSurf to open the address, then read the descriptions under <b>Pinned threads</b>.\n\n<i>If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "Which pinned thread is described as a read-only ledger?",
+      "taskCompleteText": "<b>Aisha:</b> Vault-Archive is the thread title. Use its entry cards for the count.",
+      "answers": [
+        "Announcements",
+        "Listings: Trusted vendors",
+        "General chatter",
+        "Vault-Archive"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> HiddenForum pins more than one thread. Find the one the desk can cite as a read-only ledger.",
+      "taskInstructions": "Open <b>HiddenForum — archive brief</b> in your inbox. Use AnonSurf to open the address, then read the descriptions under <b>Pinned threads</b>.\n\n<i>If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "Which pinned thread is described as a read-only ledger?",
+      "taskCompleteText": "<b>Shade:</b> Vault-Archive is the ledger. Open it and see how much the visible index supports.",
+      "answers": [
+        "Announcements",
+        "Listings: Trusted vendors",
+        "General chatter",
+        "Vault-Archive"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers the name of the pinned thread that actually indexes the entries.",
+      "taskInstructions": "Open <b>HiddenForum — archive brief</b> in your inbox. Use AnonSurf to open the address, then read the descriptions under <b>Pinned threads</b>.\n\n<i>If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "Which pinned thread is described as a read-only ledger?",
+      "taskCompleteText": "<b>Riley:</b> Vault-Archive is the thread to cite. Its entry cards are the evidence for the next check.",
+      "answers": [
+        "Announcements",
+        "Listings: Trusted vendors",
+        "General chatter",
+        "Vault-Archive"
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "mailsOnStart": [
+    "u01_hiddenforum_brief"
+  ]
+}

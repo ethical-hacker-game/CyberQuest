@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q37_t02_round_trip_time",
+  "parentQuestID": "ismg6860_u01_q37",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs a timing label for the first reply. Use the value beside that reply so the duty engineer can check it.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. In the first <b>Reply from</b> line, compare <b>time=37ms</b> with <b>bytes</b> and <b>TTL</b>.",
+      "taskQuestion": "What does time=37ms measure in the first reply line?",
+      "taskCompleteText": "<b>Aisha:</b> The first request and reply took 37 ms round trip. The packet count describes a separate measurement.",
+      "answers": [
+        "The one-way travel time for the first probe.",
+        "The round-trip time for the first probe.",
+        "The delay between the first and second probes.",
+        "The total elapsed time for all four probes."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants a label for 37 ms in the first reply line. Tell me exactly what that number measures.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. In the first <b>Reply from</b> line, compare <b>time=37ms</b> with <b>bytes</b> and <b>TTL</b>.",
+      "taskQuestion": "What does time=37ms measure in the first reply line?",
+      "taskCompleteText": "<b>Shade:</b> The label can say “first reply: 37 ms round trip.”",
+      "answers": [
+        "The one-way travel time for the first probe.",
+        "The delay between the first and second probes.",
+        "The total elapsed time for all four probes.",
+        "The round-trip time for the first probe."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Spell out what 37 ms means so a reader can tell the reply count and the timing apart.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. In the first <b>Reply from</b> line, compare <b>time=37ms</b> with <b>bytes</b> and <b>TTL</b>.",
+      "taskQuestion": "What does time=37ms measure in the first reply line?",
+      "taskCompleteText": "<b>Riley:</b> The request went out and the reply came back in 37 ms on the first probe.",
+      "answers": [
+        "The round-trip time for the first probe.",
+        "The one-way travel time for the first probe.",
+        "The delay between the first and second probes.",
+        "The total elapsed time for all four probes."
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

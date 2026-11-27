@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q20_t02_mirror_scope",
+  "parentQuestID": "ismg6860_u01_q20",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_crawling_and_mirroring",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The desk's November 1 WinHTTrack report lists six files from Nova's public site. Check the target and collection scope before adding both counts to the ticket.",
+      "taskInstructions": "In the same Terminal output, read the first request URL and the final <b>Downloaded</b> total. If the output is gone, repeat the NorthTec command from the previous task. Compare those lines with the saved Nova count in the brief above.",
+      "taskQuestion": "Which comparison should the desk use?",
+      "taskCompleteText": "<b>Aisha:</b> Log the counts separately. They describe two collections from different sites, each within its own scope.",
+      "answers": [
+        "wget saved three files from NorthTec. WinHTTrack saved six from an expanded NorthTec scope.",
+        "wget saved three files from NorthTec. The Nova count includes those three files.",
+        "wget saved three files from NorthTec. WinHTTrack saved six from Nova within its recorded public-site scope.",
+        "wget saved three files from Nova. WinHTTrack saved six from Nova within the same scope."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants to call the numbers inconsistent. The November 1 WinHTTrack report counted six files within Nova's public-site scope. Check the NorthTec receipt before we print that.",
+      "taskInstructions": "In the same Terminal output, read the first request URL and the final <b>Downloaded</b> total. If the output is gone, repeat the NorthTec command from the previous task. Compare those lines with the saved Nova count in the brief above.",
+      "taskQuestion": "Which comparison should the desk use?",
+      "taskCompleteText": "<b>Shade:</b> The three are from NorthTec and the six are from Nova. I can cite each count alongside its source.",
+      "answers": [
+        "wget saved three files from NorthTec. WinHTTrack saved six from Nova within its recorded public-site scope.",
+        "wget saved three files from NorthTec. WinHTTrack saved six from an expanded NorthTec scope.",
+        "wget saved three files from Nova. WinHTTrack saved six from Nova within the same scope.",
+        "wget saved three files from NorthTec. The Nova count includes those three files."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The desk logged six files from the November 1 WinHTTrack mirror of Nova's public site. Check what the two figures cover before we put them side by side.",
+      "taskInstructions": "In the same Terminal output, read the first request URL and the final <b>Downloaded</b> total. If the output is gone, repeat the NorthTec command from the previous task. Compare those lines with the saved Nova count in the brief above.",
+      "taskQuestion": "Which comparison should the desk use?",
+      "taskCompleteText": "<b>Riley:</b> Give each count its own site and scope in the caption. Readers can then tell which copy each number describes.",
+      "answers": [
+        "wget saved three files from Nova. WinHTTrack saved six from Nova within the same scope.",
+        "wget saved three files from NorthTec. WinHTTrack saved six from Nova within its recorded public-site scope.",
+        "wget saved three files from NorthTec. The Nova count includes those three files.",
+        "wget saved three files from NorthTec. WinHTTrack saved six from an expanded NorthTec scope."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q26_t02_scope_of_evidence",
+  "parentQuestID": "ismg6860_u01_q26",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The incident ticket needs a finding based on publicly available information. Check how far the page can take us.",
+      "taskInstructions": "In the open PastebinX exhibit, compare <b>Views</b> with <b>Preview</b>.\n\n<i>Paste closed? Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>.</i>",
+      "taskQuestion": "Which claim does the paste support?",
+      "taskCompleteText": "<b>Aisha:</b> Record that the account list was publicly visible. Establishing account use would require authentication records.",
+      "answers": [
+        "The listed accounts were used to sign in.",
+        "The list was publicly visible on PastebinX.",
+        "The poster signed in with a listed account.",
+        "The listed accounts were active in production."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Someone wants to call this a break-in. Check what the copy desk could defend from the page.",
+      "taskInstructions": "In the open PastebinX exhibit, compare <b>Views</b> with <b>Preview</b>.\n\n<i>Paste closed? Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>.</i>",
+      "taskQuestion": "Which claim does the paste support?",
+      "taskCompleteText": "<b>Shade:</b> The page supports a line about public exposure. Leave the break-in claim out of the copy.",
+      "answers": [
+        "The listed accounts were used to sign in.",
+        "The list was publicly visible on PastebinX.",
+        "The poster signed in with a listed account.",
+        "The listed accounts were active in production."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader may mistake the view count for evidence about the accounts. Check what we can say in the correction.",
+      "taskInstructions": "In the open PastebinX exhibit, compare <b>Views</b> with <b>Preview</b>.\n\n<i>Paste closed? Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>.</i>",
+      "taskQuestion": "Which claim does the paste support?",
+      "taskCompleteText": "<b>Riley:</b> The view count describes activity on the paste. The correction can report the exposure of the list.",
+      "answers": [
+        "The listed accounts were used to sign in.",
+        "The list was publicly visible on PastebinX.",
+        "The poster signed in with a listed account.",
+        "The listed accounts were active in production."
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_ethical_reconnaissance"
+}

@@ -68,7 +68,8 @@ namespace VoltstroStudios.UnityWebBrowser.Core
 
             ReadWriterUtils.AddBaseTypeReadWriters(ipcClient.TypeReaderWriterManager);
 
-            pixelsEventTypeReader = new PixelsEventTypeReader(browserClient.nextTextureData);
+            pixelsEventTypeReader = new PixelsEventTypeReader(browserClient.nextTextureData,
+                browserClient.backgroundColor.a == byte.MaxValue);
             ipcClient.TypeReaderWriterManager.AddType(pixelsEventTypeReader);
 
             ipcClient.AddService<IEngineControls>();
@@ -194,7 +195,10 @@ namespace VoltstroStudios.UnityWebBrowser.Core
 
         public void Resize(Resolution resolution)
         {
-            ExecuteTask(() => engineProxy.Resize(resolution));
+            lock (threadLock)
+            {
+                engineProxy.Resize(resolution);
+            }
         }
 
         public void AudioMute(bool muted)

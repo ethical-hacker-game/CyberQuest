@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q12_t01_snapshot_domain",
+  "parentQuestID": "ismg6860_u01_q12",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Nova's Netcraft Site Report lists Aspen Web Services LLC as last seen on 2025-08-19. Check the scope of this DNS exhibit before I attach it to the ticket.",
+      "taskInstructions": "Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal. Read <b>Target domain</b> before loading the records.",
+      "taskQuestion": "Which organization does this snapshot cover?",
+      "taskCompleteText": "<b>Aisha:</b> The target is `datasequence.com`. File this snapshot with the DataSequence precedent.",
+      "answers": [
+        "Nova Solutions",
+        "DataSequence",
+        "Meridian Works"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Nova's Netcraft Site Report lists Aspen Web Services LLC as last seen on 2025-08-19. The desk has a separate DNS exhibit. Read the domain before we put a name on it.",
+      "taskInstructions": "Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal. Read <b>Target domain</b> before loading the records.",
+      "taskQuestion": "Which organization does this snapshot cover?",
+      "taskCompleteText": "<b>Shade:</b> The snapshot names DataSequence. Give it its own line in the chart.",
+      "answers": [
+        "Nova Solutions",
+        "DataSequence",
+        "Meridian Works"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Nova's Netcraft Site Report lists Aspen Web Services LLC as last seen on 2025-08-19. Readers need the domain on this DNS exhibit so they can check which company it describes.",
+      "taskInstructions": "Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal. Read <b>Target domain</b> before loading the records.",
+      "taskQuestion": "Which organization does this snapshot cover?",
+      "taskCompleteText": "<b>Riley:</b> The page names `datasequence.com`. That gives readers the domain to look for in the precedent.",
+      "answers": [
+        "Nova Solutions",
+        "DataSequence",
+        "Meridian Works"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

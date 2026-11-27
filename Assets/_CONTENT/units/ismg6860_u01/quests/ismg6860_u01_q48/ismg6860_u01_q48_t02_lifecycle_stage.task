@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q48_t02_lifecycle_stage",
+  "parentQuestID": "ismg6860_u01_q48",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "articleID": "u01_attack_lifecycle",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs a stage the engineer can verify from the saved exhibits. Assign one to the desk's evidence collection.",
+      "taskInstructions": "Read <b>Why reconnaissance matters</b> in <link=\"u01_attack_lifecycle\"><u>Attack Lifecycles and Reconnaissance</u></link>. The desk read a NorthTec WHOIS snapshot dated September 29, 2024 and a saved BoxCom Shodan banner with no collection timestamp. Use these separate exhibits to classify the desk's information gathering.",
+      "taskQuestion": "Which lifecycle stage describes the desk's work with these exhibits?",
+      "taskCompleteText": "<b>Aisha:</b> Record reconnaissance. The exhibits describe registration and a service observation. The ticket has no evidence of entry or persistence.",
+      "answers": [
+        "Exploitation",
+        "Delivery",
+        "Reconnaissance",
+        "Installation"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft calls the infrastructure observations evidence of a break-in. Classify the work the desk actually carried out.",
+      "taskInstructions": "Read <b>Why reconnaissance matters</b> in <link=\"u01_attack_lifecycle\"><u>Attack Lifecycles and Reconnaissance</u></link>. The desk read a NorthTec WHOIS snapshot dated September 29, 2024 and a saved BoxCom Shodan banner with no collection timestamp. Use these separate exhibits to classify the desk's information gathering.",
+      "taskQuestion": "Which lifecycle stage describes the desk's work with these exhibits?",
+      "taskCompleteText": "<b>Shade:</b> Call it reconnaissance in the draft. A registration record and an indexed banner leave entry and persistence unverified.",
+      "answers": [
+        "Delivery",
+        "Reconnaissance",
+        "Installation",
+        "Exploitation"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers a stage they can trace to the records the desk collected.",
+      "taskInstructions": "Read <b>Why reconnaissance matters</b> in <link=\"u01_attack_lifecycle\"><u>Attack Lifecycles and Reconnaissance</u></link>. The desk read a NorthTec WHOIS snapshot dated September 29, 2024 and a saved BoxCom Shodan banner with no collection timestamp. Use these separate exhibits to classify the desk's information gathering.",
+      "taskQuestion": "Which lifecycle stage describes the desk's work with these exhibits?",
+      "taskCompleteText": "<b>Riley:</b> Describe the work as reconnaissance. Readers can trace both observations, and any claim of entry or persistence would need separate evidence.",
+      "answers": [
+        "Installation",
+        "Exploitation",
+        "Delivery",
+        "Reconnaissance"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q01_t03_source",
+  "parentQuestID": "ismg6860_u01_q01",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> The desk wants the reporting on the incident. A profile of the executive could tell us who he is, but we need the account published at the time.",
+      "taskInstructions": "Use the article you opened. Check who published it and what it covers.\n\n<i>Tab closed? Search CyberSearch for <b>George Wilkerson</b> and open the GoalPost report.</i>",
+      "taskQuestion": "Which source reports on the impersonation incident?",
+      "taskCompleteText": "<b>Samira:</b> Give me the article title and publisher so I can find it again.",
+      "answers": [
+        "George Wilkerson’s archived SocialLoop profile",
+        "The CyberSearch results page for George Wilkerson",
+        "The GoalPost business brief on the impersonation incident"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

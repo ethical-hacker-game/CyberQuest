@@ -2,7 +2,7 @@
   "variants": [
     {
       "persona": "Universal Persona Content",
-      "taskMessage": "<b>Dr. Mira Sen:</b> Alert FW-2871 shows that our scan activity is visible in the DMZ edge logs, although it remains below the block threshold. Detection is useful context. Decide how that evidence should change our posture before the next scan pass.",
+      "taskMessage": "<b>Dr. Mira Sen:</b> Alert `FW-2871` shows that our scan activity is visible in the DMZ edge logs, although it remains below the block threshold. Detection is useful context. Decide how that evidence should change our posture before the next scan pass.",
       "taskInstructions": "",
       "taskQuestion": "How do you continue?",
       "taskCompleteText": "<b>Dr. Mira Sen:</b> Your posture is clear. The next findings will be judged alongside how you responded to this alert."
@@ -17,7 +17,7 @@
   "TaskType": "Decision",
   "decisions": [
     {
-      "decisionText": "Document FW-2871 and coordinate any additional checks with the SOC.",
+      "decisionText": "Document `FW-2871` and coordinate any additional checks with the SOC.",
       "personaIndex": 0,
       "personaValueChange": 15
     },

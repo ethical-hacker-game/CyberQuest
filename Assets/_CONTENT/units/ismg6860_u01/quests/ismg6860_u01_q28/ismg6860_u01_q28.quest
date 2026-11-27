@@ -1,27 +1,35 @@
 {
   "questID": "ismg6860_u01_q28",
-  "cityIndex": 3127,
-  "questIconID": "quest_icon_shouldersurfing_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q28_t01",
-    "ismg6860_u01_q28_t02",
-    "ismg6860_u01_q28_t03",
-    "ismg6860_u01_q28_t04_camera_route"
+    "ismg6860_u01_q28_t00_unlock_anonsurf",
+    "ismg6860_u01_q28_t01_pinned_archive",
+    "ismg6860_u01_q28_t02_visible_entries",
+    "ismg6860_u01_q28_t03_entry_naming"
   ],
-  "requiredQuestID": "ismg6860_u01_q27",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Shoulder Watch",
-      "questDescription": "At an approved café and office walkthrough, Milo asks you to assess what a nearby observer could learn from exposed screens and visible access routines. Identify practical ways to reduce that exposure.",
-      "questCompleteText": "<b>Milo Navarro:</b> You identified how a nearby observer could expose data and completed the authorized route assessment. We can now recommend practical controls without overstating what the exercise proves.",
-      "questCharacterID": "u01_milo_navarro",
-      "appScenarioID": ""
+      "questName": "Read the Visible Index",
+      "questDescription": "Document what a reviewer can verify from the Vault-Archive index.",
+      "questCompleteText": "<b>Aisha:</b> The record cites eight visible entries with a date and sequence in each title. File contents are still unverified. Carry that limit into the privacy review.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Visible Index",
+      "questDescription": "Give the copy desk a defensible count and naming pattern for the Vault-Archive entries.",
+      "questCompleteText": "<b>Shade:</b> The copy can cite eight visible entries and explain the titles. Leave claims about the files out of the proof. Next, decide what belongs in the sidebar.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Visible Index",
+      "questDescription": "Prepare a source note about Vault-Archive that readers can check from the visible index.",
+      "questCompleteText": "<b>Riley:</b> The methods note can explain the eight entries and how to read their titles. Keep the correction to what readers can verify. The sidebar is next.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

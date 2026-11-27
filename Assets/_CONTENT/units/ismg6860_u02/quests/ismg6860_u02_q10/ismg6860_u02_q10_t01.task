@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Dr. Mira Sen:</b> UDP silence is ambiguous. A quiet service and a firewall drop can produce the same result, so keep the scanner's hedged label instead of reporting a closed port.",
-      "taskInstructions": "Run <b>nmap -sU 10.42.18.73</b> in the terminal and read the state column of the UDP results.",
+      "taskInstructions": "Run `nmap -sU 10.42.18.73` in the terminal and read the state column of the UDP results.",
       "taskQuestion": "What does open|filtered mean in this UDP result?",
       "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. Open|filtered records uncertainty between a quiet service and a filtered response.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Kade Mercer:</b> UDP silence makes the map uncertain, not empty. Preserve open|filtered when the probe cannot distinguish a listening service from a dropped response.",
-      "taskInstructions": "Run <b>nmap -sU 10.42.18.73</b> in the terminal and read the state column of the UDP results.",
+      "taskInstructions": "Run `nmap -sU 10.42.18.73` in the terminal and read the state column of the UDP results.",
       "taskQuestion": "What does open|filtered mean in this UDP result?",
       "taskCompleteText": "<b>Kade Mercer:</b> Open|filtered is an uncertain but useful map note.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Lena Ortiz:</b> UDP silence can be exaggerated into a threat or dismissed as nothing. Keep the wording exactly where the evidence sits: open|filtered and unresolved.",
-      "taskInstructions": "Run <b>nmap -sU 10.42.18.73</b> in the terminal and read the state column of the UDP results.",
+      "taskInstructions": "Run `nmap -sU 10.42.18.73` in the terminal and read the state column of the UDP results.",
       "taskQuestion": "What does open|filtered mean in this UDP result?",
       "taskCompleteText": "<b>Lena Ortiz:</b> Open|filtered preserves the uncertainty without hiding or exaggerating it.",
       "answers": [

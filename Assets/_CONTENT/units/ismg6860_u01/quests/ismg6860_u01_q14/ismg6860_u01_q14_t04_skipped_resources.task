@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q14_t04_skipped_resources",
+  "parentQuestID": "ismg6860_u01_q14",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs a reason for each missing item so the engineer can reproduce our findings.",
+      "taskInstructions": "Close the local browser tab with <b>×</b>. In the transfer summary, open <b>View log file</b> and compare the entries for `partners.example`, `media-kit.zip`, and `careers.html`.\n\n<i>Project closed? Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. In <b>Scan Rules</b>, enter <b>+novasolutions.com/* -*/downloads/*.zip -partners.example/*</b>. Select <b>OK</b> → <b>Next</b> → <b>Finish</b>. After the transfer, select <b>Next</b>.</i>",
+      "taskQuestion": "Which explanation matches all three log entries?",
+      "taskCompleteText": "<b>Aisha:</b> Record the partner host as outside external scope, the ZIP as excluded by rule, and the careers page as a 404 at collection.",
+      "answers": [
+        "Partner host: HTTP 404. ZIP: scan rule. Careers page: external depth.",
+        "Partner host: external depth. ZIP: HTTP 404. Careers page: scan rule.",
+        "Partner host: external depth. ZIP: scan rule. Careers page: HTTP 404.",
+        "Partner host: scan rule. ZIP: external depth. Careers page: HTTP 404."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor is asking why three entries never made it into the copy. Check the log before we give them one explanation.",
+      "taskInstructions": "Close the local browser tab with <b>×</b>. In the transfer summary, open <b>View log file</b> and compare the entries for `partners.example`, `media-kit.zip`, and `careers.html`.\n\n<i>Project closed? Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. In <b>Scan Rules</b>, enter <b>+novasolutions.com/* -*/downloads/*.zip -partners.example/*</b>. Select <b>OK</b> → <b>Next</b> → <b>Finish</b>. After the transfer, select <b>Next</b>.</i>",
+      "taskQuestion": "Which explanation matches all three log entries?",
+      "taskCompleteText": "<b>Shade:</b> The log gives us three reasons: external depth for the partner, an exclusion for the ZIP, and a 404 for careers.",
+      "answers": [
+        "Partner host: HTTP 404. ZIP: scan rule. Careers page: external depth.",
+        "Partner host: external depth. ZIP: HTTP 404. Careers page: scan rule.",
+        "Partner host: external depth. ZIP: scan rule. Careers page: HTTP 404.",
+        "Partner host: scan rule. ZIP: external depth. Careers page: HTTP 404."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should be able to tell which items the project skipped and which one the server could not provide.",
+      "taskInstructions": "Close the local browser tab with <b>×</b>. In the transfer summary, open <b>View log file</b> and compare the entries for `partners.example`, `media-kit.zip`, and `careers.html`.\n\n<i>Project closed? Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. In <b>Scan Rules</b>, enter <b>+novasolutions.com/* -*/downloads/*.zip -partners.example/*</b>. Select <b>OK</b> → <b>Next</b> → <b>Finish</b>. After the transfer, select <b>Next</b>.</i>",
+      "taskQuestion": "Which explanation matches all three log entries?",
+      "taskCompleteText": "<b>Riley:</b> The partner link was outside the scope, the ZIP matched an exclusion, and the careers page returned 404 on November 1.",
+      "answers": [
+        "Partner host: HTTP 404. ZIP: scan rule. Careers page: external depth.",
+        "Partner host: external depth. ZIP: HTTP 404. Careers page: scan rule.",
+        "Partner host: external depth. ZIP: scan rule. Careers page: HTTP 404.",
+        "Partner host: scan rule. ZIP: external depth. Careers page: HTTP 404."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

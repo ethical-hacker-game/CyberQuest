@@ -51,9 +51,10 @@ public class StickerQuest : MonoBehaviour
 
     public void UpdateSticker()
     {
-        if(MyQuestInfo == null)
+        if (MyQuestInfo == null || (!MyQuestInfo.IsDone && !MyQuestInfo.timerStarted))
         {
             stickerStatus = STICKER_STATUS.Locked;
+            questLabel.text = "Complete the previous quests\nto start this quest.";
             lockedSticker.SetActiveOptimized(true);
             unlockedSticker.SetActiveOptimized(false);
             activeSticker.SetActiveOptimized(false);
@@ -71,20 +72,7 @@ public class StickerQuest : MonoBehaviour
             activeSticker.SetActiveOptimized(false);
             doneSticker.SetActiveOptimized(true);
         }
-        else if(MyQuestInfo.timerStarted == false)
-        {
-            stickerStatus = STICKER_STATUS.Locked;
-            lockedSticker.SetActiveOptimized(true);
-            unlockedSticker.SetActiveOptimized(false);
-            activeSticker.SetActiveOptimized(false);
-            doneSticker.SetActiveOptimized(false);
-            //stickerStatus = STICKER_STATUS.Unlocked;
-            //lockedSticker.SetActiveOptimized(false);
-            //unlockedSticker.SetActiveOptimized(true);
-            //activeSticker.SetActiveOptimized(false);
-            //doneSticker.SetActiveOptimized(false);
-        }
-        else if(MyQuestInfo.IsDone == false)
+        else
         {
             stickerStatus = STICKER_STATUS.Active;
             lockedSticker.SetActiveOptimized(false);
@@ -96,8 +84,7 @@ public class StickerQuest : MonoBehaviour
 
     public void SetUIScale(float value)
     {
-        if (stickerStatus != STICKER_STATUS.Locked)
-            targetUIScale = value;
+        targetUIScale = value;
     }
 
     private void Update()

@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q12_t03_chart_entry",
+  "parentQuestID": "ismg6860_u01_q12",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The engineer needs to know which domain to check for each finding. Review the chart against the exhibits before it goes in the ticket.",
+      "taskInstructions": "Compare the target domain and MX host in <b>Records Table</b> with the desk exhibits. Match each finding to its organization and field.\n\n<b>Desk exhibits</b>\nNetcraft Site Report for `novasolutions.com`, Hosting History, Last seen 2025-08-19: Aspen Web Services LLC.\nTheHarvester saved run, Bing result collected 2026-11-01 from novasolutions.com/contact: `contact@novasolutions.com`.\n\n<i>Portal closed? Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal. Select <b>Start Test</b>, then <b>Records Table</b>.</i>",
+      "taskQuestion": "Which chart entry puts all three findings under the right organization and field?",
+      "taskCompleteText": "<b>Aisha:</b> The ticket cites DataSequence's MX host separately and gives the engineer the source for Nova's hosting and public contact.",
+      "answers": [
+        "DataSequence DNS: mail.datasequence.com | Nova hosting: Aspen Web Services LLC | Nova contact: contact@novasolutions.com",
+        "Nova DNS: mail.datasequence.com | DataSequence hosting: Aspen Web Services LLC | Nova contact: contact@novasolutions.com",
+        "DataSequence DNS: mail.datasequence.com | Nova hosting: Aspen Web Services LLC | DataSequence contact: contact@novasolutions.com"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants one caption for these exhibits. Check the labels before we publish it.",
+      "taskInstructions": "Compare the target domain and MX host in <b>Records Table</b> with the desk exhibits. Match each finding to its organization and field.\n\n<b>Desk exhibits</b>\nNetcraft Site Report for `novasolutions.com`, Hosting History, Last seen 2025-08-19: Aspen Web Services LLC.\nTheHarvester saved run, Bing result collected 2026-11-01 from novasolutions.com/contact: `contact@novasolutions.com`.\n\n<i>Portal closed? Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal. Select <b>Start Test</b>, then <b>Records Table</b>.</i>",
+      "taskQuestion": "Which chart entry puts all three findings under the right organization and field?",
+      "taskCompleteText": "<b>Shade:</b> The caption keeps the DataSequence mail record with its own case and gives Nova's hosting and contact their own fields.",
+      "answers": [
+        "DataSequence DNS: mail.datasequence.com | Nova hosting: Aspen Web Services LLC | Nova contact: contact@novasolutions.com",
+        "Nova DNS: mail.datasequence.com | DataSequence hosting: Aspen Web Services LLC | Nova contact: contact@novasolutions.com",
+        "DataSequence DNS: mail.datasequence.com | Nova hosting: Aspen Web Services LLC | DataSequence contact: contact@novasolutions.com"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers enough context to check each claim against the exhibit it came from.",
+      "taskInstructions": "Compare the target domain and MX host in <b>Records Table</b> with the desk exhibits. Match each finding to its organization and field.\n\n<b>Desk exhibits</b>\nNetcraft Site Report for `novasolutions.com`, Hosting History, Last seen 2025-08-19: Aspen Web Services LLC.\nTheHarvester saved run, Bing result collected 2026-11-01 from novasolutions.com/contact: `contact@novasolutions.com`.\n\n<i>Portal closed? Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal. Select <b>Start Test</b>, then <b>Records Table</b>.</i>",
+      "taskQuestion": "Which chart entry puts all three findings under the right organization and field?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check the DataSequence mail host in DNS Dumpster and trace Nova's hosting and contact to the two dated exhibits.",
+      "answers": [
+        "DataSequence DNS: mail.datasequence.com | Nova hosting: Aspen Web Services LLC | Nova contact: contact@novasolutions.com",
+        "Nova DNS: mail.datasequence.com | DataSequence hosting: Aspen Web Services LLC | Nova contact: contact@novasolutions.com",
+        "DataSequence DNS: mail.datasequence.com | Nova hosting: Aspen Web Services LLC | DataSequence contact: contact@novasolutions.com"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

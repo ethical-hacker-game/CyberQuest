@@ -1,28 +1,34 @@
 {
   "questID": "ismg6860_u01_q29",
-  "cityIndex": 4196,
-  "questIconID": "quest_icon_ping_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q29_t01",
-    "ismg6860_u01_q29_t02",
-    "ismg6860_u01_q29_t03",
-    "ismg6860_u01_q29_t04",
-    "ismg6860_u01_q29_t05"
+    "ismg6860_u01_q29_t01_filing_source",
+    "ismg6860_u01_q29_t02_source_claims",
+    "ismg6860_u01_q29_t03_sidebar_approval"
   ],
-  "requiredQuestID": "ismg6860_u01_q28",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Echo Recon",
-      "questDescription": "Aisha Karim asks you to investigate an ICMP sweep on Sentinel Global's ARGUS-LABNET. Start with an authorized topology trace, then use the packet evidence to distinguish reachability from access, consider a possible follow-on activity, and recommend scoped defenses.",
-      "questCompleteText": "<b>Aisha:</b> The capture supports ICMP reachability probing, not account or data access. Your report recommends scoped filtering and monitoring; the source's identity and intent remain unconfirmed.",
-      "questCharacterID": "u01_aisha_karim",
-      "appScenarioID": ""
+      "questName": "Approve the Privacy Edit",
+      "questDescription": "Approve a public sidebar that preserves the evidence trail and limits disclosure to relevant facts.",
+      "questCompleteText": "<b>Aisha:</b> The sidebar cites the role and describes the exposure by category. The cases have their own source notes. Next, trace the message to the last server we can verify.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Approve the Privacy Edit",
+      "questDescription": "Give the copy desk a sidebar whose claims and source labels will survive an editorial challenge.",
+      "questCompleteText": "<b>Shade:</b> The desk can defend the role and the exposure categories. Keep that same standard for the next exhibit. A sender name is easy to print. The route needs checking.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Approve the Privacy Edit",
+      "questDescription": "Approve a sidebar readers can verify while protecting people whose private lives add nothing to the correction.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the sources without seeing private details. Next, follow the message through its recorded route before we name a sender.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

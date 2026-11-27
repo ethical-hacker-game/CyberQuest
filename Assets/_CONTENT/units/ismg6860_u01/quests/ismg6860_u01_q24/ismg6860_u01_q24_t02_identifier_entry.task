@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q24_t02_identifier_entry",
+  "parentQuestID": "ismg6860_u01_q24",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> I also need a catalog reference for the public identifiers in an approved domain review.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Domains / IP</b> and inspect the tool descriptions. Look for the entry that mentions both subdomain and email references from public sources. Return to the question with the map open.",
+      "taskQuestion": "Which entry matches that description?",
+      "taskCompleteText": "<b>Aisha:</b> The catalog lists theHarvester for public-source references tied to an authorized domain review.",
+      "answers": [
+        "DNSDumpster",
+        "ViewDNS.info",
+        "theHarvester",
+        "WHOIS (ICANN)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The domain references need a source line of their own. Find the entry that describes that work.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Domains / IP</b> and inspect the tool descriptions. Look for the entry that mentions both subdomain and email references from public sources. Return to the question with the map open.",
+      "taskQuestion": "Which entry matches that description?",
+      "taskCompleteText": "<b>Shade:</b> The directory lists theHarvester. I can put that method beside the domain references in the source file.",
+      "answers": [
+        "DNSDumpster",
+        "ViewDNS.info",
+        "theHarvester",
+        "WHOIS (ICANN)"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Find the entry that explains where domain-related identifiers might come from. The correction only needs the method.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Domains / IP</b> and inspect the tool descriptions. Look for the entry that mentions both subdomain and email references from public sources. Return to the question with the map open.",
+      "taskQuestion": "Which entry matches that description?",
+      "taskCompleteText": "<b>Riley:</b> The directory lists theHarvester. We can describe the method in the correction and keep individual identifiers in the desk’s notes.",
+      "answers": [
+        "DNSDumpster",
+        "ViewDNS.info",
+        "theHarvester",
+        "WHOIS (ICANN)"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

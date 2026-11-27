@@ -1,0 +1,168 @@
+{
+  "appID": "relay_workspace",
+  "scenarioID": "relay_workspace_recon_brief",
+  "header": "Agent-Led Footprinting and Recon",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "request",
+          "linkPoistion": {
+            "x": 280,
+            "y": 358
+          },
+          "linkSize": {
+            "x": 146,
+            "y": 33
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "request",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "request",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "plan",
+          "linkPoistion": {
+            "x": 634,
+            "y": 584
+          },
+          "linkSize": {
+            "x": 82,
+            "y": 27
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "plan",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "plan_working_1",
+          "delayMs": 700
+        },
+        {
+          "imageName": "plan",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "results",
+          "linkPoistion": {
+            "x": 748,
+            "y": 283
+          },
+          "linkSize": {
+            "x": 224,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "results",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "results_working_1",
+          "delayMs": 700
+        },
+        {
+          "imageName": "results_working_2",
+          "delayMs": 700
+        },
+        {
+          "imageName": "results",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "evidence",
+          "linkPoistion": {
+            "x": 736,
+            "y": 232
+          },
+          "linkSize": {
+            "x": 250,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "evidence",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "evidence",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 634,
+            "y": 584
+          },
+          "linkSize": {
+            "x": 112,
+            "y": 27
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "report",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "report",
+          "delayMs": 70
+        }
+      ],
+      "holdFinalFrame": true,
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q37_t01_reply_evidence",
+  "parentQuestID": "ismg6860_u01_q37",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The November 1 Zenmap report counted three responding addresses in the training segment. The ticket needs a separate reading of the reachability probes for this single address.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. Compare the <b>Reply from</b> lines with <b>Sent</b> and <b>Received</b> under <b>Ping statistics</b>.",
+      "taskQuestion": "What do the four replies establish about `198.51.100.7`?",
+      "taskCompleteText": "<b>Aisha:</b> All four echo probes received replies. The ticket can record reachability during that run.",
+      "answers": [
+        "Its application accepted a connection during this run.",
+        "It was reachable from every network during this run.",
+        "It answered the echo probes during this run.",
+        "Its address was assigned to the owner of the test segment."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Zenmap counted three responding addresses in the November 1 training report. For the next source note, check what these reachability probes show about one address.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. Compare the <b>Reply from</b> lines with <b>Sent</b> and <b>Received</b> under <b>Ping statistics</b>.",
+      "taskQuestion": "What do the four replies establish about `198.51.100.7`?",
+      "taskCompleteText": "<b>Shade:</b> Keep the four replies with the ping transcript. The claim holds for that run.",
+      "answers": [
+        "It answered the echo probes during this run.",
+        "Its application accepted a connection during this run.",
+        "It was reachable from every network during this run.",
+        "Its address was assigned to the owner of the test segment."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The November 1 Zenmap report counted three responding addresses in the training segment. Give readers a separate finding they can verify from these reachability probes.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. Compare the <b>Reply from</b> lines with <b>Sent</b> and <b>Received</b> under <b>Ping statistics</b>.",
+      "taskQuestion": "What do the four replies establish about `198.51.100.7`?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check that the address answered all four probes during this run.",
+      "answers": [
+        "Its application accepted a connection during this run.",
+        "It was reachable from every network during this run.",
+        "Its address was assigned to the owner of the test segment.",
+        "It answered the echo probes during this run."
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

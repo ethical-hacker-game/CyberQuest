@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q05",
   "cityIndex": 3148,
-  "questIconID": "quest_icon_gamedev_1",
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q05_t01",
-    "ismg6860_u01_q05_t02",
-    "ismg6860_u01_q05_t03"
+    "ismg6860_u01_q05_t01_name",
+    "ismg6860_u01_q05_t02_resolver",
+    "ismg6860_u01_q05_t03_caption"
   ],
-  "requiredQuestID": "ismg6860_u01_q04",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "DNS Investigation",
-      "questDescription": "BikeForge has asked for help investigating intermittent connection failures and security warnings. Inspect its published name servers, distinguish a potential DNS risk from a confirmed incident, and prepare a safe remediation sequence for the verified unauthorized record.",
-      "questCompleteText": "<b>Samira:</b> You identified the unapproved name server, described its potential impact without overstating the evidence, and prepared a remediation sequence covering removal, registrar security, monitoring, and DNS integrity.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": ""
+      "questName": "One Address, One Returned Name",
+      "questDescription": "The engineer has two hostnames at one address. Check what the reverse lookup adds to the ticket.",
+      "questCompleteText": "<b>Aisha:</b> The ticket now separates the shared address from the ownership question. Who supplied the DNS records on our diagram?",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "One Address, One Returned Name",
+      "questDescription": "Samira's draft says Nova owns both companies. Check the reverse lookup before you price that claim.",
+      "questCompleteText": "<b>Shade:</b> I can stand behind that caption. Before I send the chart to the buyer, who supplied the DNS answer we're quoting?",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "One Address, One Returned Name",
+      "questDescription": "Readers can check a DNS record for themselves. Work out which part of the shared-address headline they could verify.",
+      "questCompleteText": "<b>Riley:</b> The caption gives readers a date they can check. For the diagram, how can they tell who actually answered a DNS question?",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

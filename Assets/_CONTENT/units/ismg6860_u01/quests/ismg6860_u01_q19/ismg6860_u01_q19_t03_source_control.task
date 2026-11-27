@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q19_t03_source_control",
+  "parentQuestID": "ismg6860_u01_q19",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_crawling_and_mirroring",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> If the owner confirms a sensitive file is reachable, the ticket needs a fix that enforces <link=\"u01_web_crawling_and_mirroring\"><u>access at the source</u></link>.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Select <b>View robots.txt</b> and review what its directives ask crawlers to do. Consider a file that still opens at its public URL without signing in.",
+      "taskQuestion": "Which change lets the owner keep the file online while limiting it to approved users?",
+      "taskCompleteText": "<b>Aisha:</b> Require sign-in and check permission before the host serves the file. The owner can then verify that an anonymous request is denied.",
+      "answers": ["Add the file path to the site's robots.txt disallow list.", "Remove the file's link from the public navigation menu.", "Require sign-in and verify permission at the file URL.", "Ask search engines to remove the file from their results."],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Suppose a sensitive file still opens from its URL. The desk needs to know what <link=\"u01_web_crawling_and_mirroring\"><u>keeps a direct request out</u></link>.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Select <b>View robots.txt</b> and review what its directives ask crawlers to do. Consider a file that still opens at its public URL without signing in.",
+      "taskQuestion": "Which change lets the owner keep the file online while limiting it to approved users?",
+      "taskCompleteText": "<b>Shade:</b> The server has to check the reader's permission at the file URL. A crawler rule leaves that URL reachable.",
+      "answers": ["Require sign-in and verify permission at the file URL.", "Add the file path to the site's robots.txt disallow list.", "Remove the file's link from the public navigation menu.", "Ask search engines to remove the file from their results."],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> If a public URL still serves a sensitive file, check which <link=\"u01_web_crawling_and_mirroring\"><u>source control</u></link> would protect it even when someone already knows the address.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Select <b>View robots.txt</b> and review what its directives ask crawlers to do. Consider a file that still opens at its public URL without signing in.",
+      "taskQuestion": "Which change lets the owner keep the file online while limiting it to approved users?",
+      "taskCompleteText": "<b>Riley:</b> Gate the file at its source so only approved users can open it. A request to remove a search listing addresses discoverability.",
+      "answers": ["Add the file path to the site's robots.txt disallow list.", "Remove the file's link from the public navigation menu.", "Ask search engines to remove the file from their results.", "Require sign-in and verify permission at the file URL."],
+      "correctAnswer": 3
+    }
+  ]
+}

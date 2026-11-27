@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q21_t01_seed_entity",
+  "parentQuestID": "ismg6860_u01_q21",
+  "TaskType": "Action",
+  "articleID": "u01_osint_fundamentals",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> A name appears in the draft. Check what Maltego starts with before you add a source to the ticket.",
+      "taskInstructions": "Open <b>Maltego: Public Identity</b> from Apps. Select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>. Open the comparison graph.\n\n<i>Graph already open? Select <b>New</b> to run the lookup again.</i>",
+      "taskQuestion": "Open the graph comparing the two profile candidates.",
+      "taskCompleteText": "<b>Aisha:</b> The comparison graph is open. Rowan Vale is the Person seed for the lookup. Both profiles are unverified candidates.",
+      "actionType": "app_stage_completed",
+      "actionTag": "comparison_graph"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft puts Rowan Vale in the margin. Check what the tool actually has on the graph so far.",
+      "taskInstructions": "Open <b>Maltego: Public Identity</b> from Apps. Select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>. Open the comparison graph.\n\n<i>Graph already open? Select <b>New</b> to run the lookup again.</i>",
+      "taskQuestion": "Open the graph comparing the two profile candidates.",
+      "taskCompleteText": "<b>Shade:</b> The comparison graph is open. Rowan Vale is the Person seed for the lookup. Both profiles are unverified candidates.",
+      "actionType": "app_stage_completed",
+      "actionTag": "comparison_graph"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Before the desk names anyone, check where the search began.",
+      "taskInstructions": "Open <b>Maltego: Public Identity</b> from Apps. Select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>. Open the comparison graph.\n\n<i>Graph already open? Select <b>New</b> to run the lookup again.</i>",
+      "taskQuestion": "Open the graph comparing the two profile candidates.",
+      "taskCompleteText": "<b>Riley:</b> The comparison graph is open. Rowan Vale is the Person seed for the lookup. Both profiles are unverified candidates.",
+      "actionType": "app_stage_completed",
+      "actionTag": "comparison_graph"
+    }
+  ]
+}

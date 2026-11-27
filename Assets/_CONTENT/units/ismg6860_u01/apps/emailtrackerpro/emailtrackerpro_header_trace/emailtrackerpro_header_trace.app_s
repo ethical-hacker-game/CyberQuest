@@ -1,0 +1,671 @@
+{
+  "appID": "emailtrackerpro",
+  "scenarioID": "emailtrackerpro_header_trace",
+  "header": "Header Trace",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "reports_empty",
+          "linkPoistion": {
+            "x": 107,
+            "y": 25
+          },
+          "linkSize": {
+            "x": 100,
+            "y": 78
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "header_loaded",
+          "linkPoistion": {
+            "x": 68.0,
+            "y": 103.0
+          },
+          "linkSize": {
+            "x": 151.0,
+            "y": 26.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "reports_empty",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "reports_empty",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "trace_setup",
+          "linkPoistion": {
+            "x": 207,
+            "y": 25
+          },
+          "linkSize": {
+            "x": 100,
+            "y": 78
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "header_loaded",
+          "linkPoistion": {
+            "x": 68.0,
+            "y": 103.0
+          },
+          "linkSize": {
+            "x": 151.0,
+            "y": 26.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 20.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "trace_setup",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "trace_setup",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "header_input",
+          "linkPoistion": {
+            "x": 190.0,
+            "y": 400.0
+          },
+          "linkSize": {
+            "x": 620.0,
+            "y": 100.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 540.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "header_input",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "header_input",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "Return-Path: <bounce@dispatch.example>\nReceived: from mail.novasolutions.com (mail.novasolutions.com [198.51.100.31])\n by inbox.meridianworks.example with ESMTPS id MW1042;\n Sun, 01 Nov 2026 09:14:12 +0000\nReceived: from relay.dispatch.example (relay.dispatch.example [203.0.113.42])\n by mail.novasolutions.com with ESMTPS id NS731;\n Sun, 01 Nov 2026 09:14:08 +0000\nReceived: from workstation.internal ([192.168.0.1])\n by relay.dispatch.example with ESMTP id DS118;\n Sun, 01 Nov 2026 09:14:02 +0000\nFrom: Nova Solutions Accounts <accounts@novasolutions.com>\nReply-To: Review Desk <review@response.example>\nTo: Accounts <accounts@meridianworks.example>\nSubject: Invoice review\nDate: Sun, 01 Nov 2026 09:13:58 +0000\nMessage-ID: <20261101.091358.DS118@dispatch.example>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8",
+          "multilineInput": true,
+          "nextStageID": "header_loaded",
+          "linkPoistion": {
+            "x": 24.0,
+            "y": 253.0
+          },
+          "linkSize": {
+            "x": 950.0,
+            "y": 285.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "header_loaded",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "header_loaded",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "trace_complete",
+          "linkPoistion": {
+            "x": 694.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "trace_complete",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "processing",
+          "delayMs": 850
+        },
+        {
+          "imageName": "trace_complete",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "trace_setup",
+          "linkPoistion": {
+            "x": 710.0,
+            "y": 138.0
+          },
+          "linkSize": {
+            "x": 120.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 138.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report_list",
+          "linkPoistion": {
+            "x": 107,
+            "y": 25
+          },
+          "linkSize": {
+            "x": 100,
+            "y": 78
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "route_table",
+          "linkPoistion": {
+            "x": 14.0,
+            "y": 423.0
+          },
+          "linkSize": {
+            "x": 80.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "route_table",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "route_table",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "trace_setup",
+          "linkPoistion": {
+            "x": 710.0,
+            "y": 138.0
+          },
+          "linkSize": {
+            "x": 120.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 138.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report_list",
+          "linkPoistion": {
+            "x": 107,
+            "y": 25
+          },
+          "linkSize": {
+            "x": 100,
+            "y": 78
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "private_hop",
+          "linkPoistion": {
+            "x": 14.0,
+            "y": 478.0
+          },
+          "linkSize": {
+            "x": 970.0,
+            "y": 30.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "relay_hop",
+          "linkPoistion": {
+            "x": 14.0,
+            "y": 509.0
+          },
+          "linkSize": {
+            "x": 970.0,
+            "y": 30.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mail_hop",
+          "linkPoistion": {
+            "x": 14.0,
+            "y": 540.0
+          },
+          "linkSize": {
+            "x": 970.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "private_hop",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "private_hop",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "route_table",
+          "linkPoistion": {
+            "x": 820.0,
+            "y": 555.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "geography",
+          "linkPoistion": {
+            "x": 675.0,
+            "y": 555.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "relay_hop",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "relay_hop",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "route_table",
+          "linkPoistion": {
+            "x": 820.0,
+            "y": 555.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "geography",
+          "linkPoistion": {
+            "x": 675.0,
+            "y": 555.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "mail_hop",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "mail_hop",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "route_table",
+          "linkPoistion": {
+            "x": 820.0,
+            "y": 555.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "geography",
+          "linkPoistion": {
+            "x": 675.0,
+            "y": 555.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "geography",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "geography",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "route_table",
+          "linkPoistion": {
+            "x": 690.0,
+            "y": 570.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 570.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "raw_header",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "raw_header",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "received_entries",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "received_entries",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "report",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "report",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "raw_header",
+          "linkPoistion": {
+            "x": 24.0,
+            "y": 545.0
+          },
+          "linkSize": {
+            "x": 160.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "received_entries",
+          "linkPoistion": {
+            "x": 195.0,
+            "y": 545.0
+          },
+          "linkSize": {
+            "x": 170.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "trace_complete",
+          "linkPoistion": {
+            "x": 840.0,
+            "y": 545.0
+          },
+          "linkSize": {
+            "x": 130.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "report_list",
+      "customHeader": "eMailTrackerPro",
+      "frames": [
+        {
+          "imageName": "report_list",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 28.0,
+            "y": 235.0
+          },
+          "linkSize": {
+            "x": 930.0,
+            "y": 40.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "trace_complete",
+          "linkPoistion": {
+            "x": 800.0,
+            "y": 560.0
+          },
+          "linkSize": {
+            "x": 170.0,
+            "y": 28.0
+          }
+        }
+      ]
+    }
+  ]
+}

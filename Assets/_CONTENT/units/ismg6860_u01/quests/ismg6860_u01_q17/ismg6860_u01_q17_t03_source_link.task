@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q17_t03_source_link",
+  "parentQuestID": "ismg6860_u01_q17",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs the exact path so the reviewer can check the file at its source.",
+      "taskInstructions": "In CyberSearch, search for <b>Q4NexList filetype:jpg</b> again if needed. Compare the result title with the address below the snippet. Select the path shown after the NexaCore hostname.",
+      "taskQuestion": "Which NexaCore path should the reviewer check?",
+      "taskCompleteText": "<b>Aisha:</b> Use the indexed path for a direct check. The result alone can't tell us whether the file is still served.",
+      "answers": [
+        "/exports/private/Q4NexList.jpg",
+        "/private/archive/Q4NexList.jpg",
+        "/private/images/Q4NexList.jpg",
+        "/private/exports/Q4NexList.jpg"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The title gives us a filename. Give the desk the source path it can check before we use this exhibit.",
+      "taskInstructions": "In CyberSearch, search for <b>Q4NexList filetype:jpg</b> again if needed. Compare the result title with the address below the snippet. Select the path shown after the NexaCore hostname.",
+      "taskQuestion": "Which NexaCore path should the reviewer check?",
+      "taskCompleteText": "<b>Shade:</b> That's the path from the result card. Keep it as a lead until the source check.",
+      "answers": [
+        "/private/exports/Q4NexList.jpg",
+        "/private/archive/Q4NexList.jpg",
+        "/exports/private/Q4NexList.jpg",
+        "/private/images/Q4NexList.jpg"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We can keep the exact path in the desk's review notes. That lets a reviewer check our source without putting the file into circulation.",
+      "taskInstructions": "In CyberSearch, search for <b>Q4NexList filetype:jpg</b> again if needed. Compare the result title with the address below the snippet. Select the path shown after the NexaCore hostname.",
+      "taskQuestion": "Which NexaCore path should the reviewer check?",
+      "taskCompleteText": "<b>Riley:</b> We can say CyberSearch listed that address. The next review will check what NexaCore serves there.",
+      "answers": [
+        "/private/images/Q4NexList.jpg",
+        "/exports/private/Q4NexList.jpg",
+        "/private/exports/Q4NexList.jpg",
+        "/private/archive/Q4NexList.jpg"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

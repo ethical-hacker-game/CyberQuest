@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q24_t03_method_match",
+  "parentQuestID": "ismg6860_u01_q24",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Put a method next to each request before I pass the evidence checklist to the duty engineer.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Files / Metadata</b> and <b>Domains / IP</b>. Select <b>ExifTool</b> and `theHarvester` in turn to compare their descriptions, then return to the question.",
+      "taskQuestion": "Which pairing fits the two evidence requests?",
+      "taskCompleteText": "<b>Aisha:</b> Use ExifTool for stored document properties and theHarvester for public-source identifiers. Attach each observation to the source that supports it.",
+      "answers": [
+        "ExifTool for public-source identifiers. theHarvester for properties stored in a document.",
+        "ExifTool for properties stored in a document. theHarvester for public-source identifiers.",
+        "ExifTool for properties stored in a document. theHarvester for domain registration ownership."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The source file has one request about the document and another about public references. Pair each with the method the catalog describes.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Files / Metadata</b> and <b>Domains / IP</b>. Select <b>ExifTool</b> and `theHarvester` in turn to compare their descriptions, then return to the question.",
+      "taskQuestion": "Which pairing fits the two evidence requests?",
+      "taskCompleteText": "<b>Shade:</b> ExifTool reads the document fields. theHarvester is the public-source entry. That gives the copy desk two precise descriptions it can defend.",
+      "answers": [
+        "ExifTool for public-source identifiers. theHarvester for properties stored in a document.",
+        "ExifTool for properties stored in a document. theHarvester for public-source identifiers.",
+        "ExifTool for properties stored in a document. theHarvester for domain registration ownership."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We owe readers a clear account of what we checked. Match the method to the evidence each entry describes.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Files / Metadata</b> and <b>Domains / IP</b>. Select <b>ExifTool</b> and `theHarvester` in turn to compare their descriptions, then return to the question.",
+      "taskQuestion": "Which pairing fits the two evidence requests?",
+      "taskCompleteText": "<b>Riley:</b> ExifTool is for document properties and theHarvester is for public-source identifiers. The methods note can name those evidence types without publishing personal details.",
+      "answers": [
+        "ExifTool for public-source identifiers. theHarvester for properties stored in a document.",
+        "ExifTool for properties stored in a document. theHarvester for public-source identifiers.",
+        "ExifTool for properties stored in a document. theHarvester for domain registration ownership."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

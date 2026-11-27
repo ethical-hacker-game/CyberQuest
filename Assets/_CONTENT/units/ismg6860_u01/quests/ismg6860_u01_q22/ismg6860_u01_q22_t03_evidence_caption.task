@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q22_t03_evidence_caption",
+  "parentQuestID": "ismg6860_u01_q22",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_document_metadata_and_provenance",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Add a caption the next reviewer can check. Document metadata can carry forward from an older file or template.",
+      "taskInstructions": "Compare the <b>Author</b> and <b>Software</b> lines in the Terminal. Rerun `exiftool annual_report_2023.pdf` if you need to reopen the output.",
+      "taskQuestion": "Which caption states what the two fields support?",
+      "taskCompleteText": "<b>Aisha:</b> The tool record supports the software observation. Leave both attribution claims open until the ticket has independent evidence.",
+      "answers": [
+        "Adobe InDesign is recorded as production software. The two fields establish that the PDF was used to change the page.",
+        "Adobe InDesign is recorded as production software. Authorship and responsibility for the page change need independent evidence.",
+        "Adobe InDesign is recorded as production software. The Author field confirms who changed the page.",
+        "Adobe InDesign is recorded as production software. Its presence independently verifies who wrote the report."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants a firm caption before deadline. Document metadata can survive from a template, so check what we can actually put on record.",
+      "taskInstructions": "Compare the <b>Author</b> and <b>Software</b> lines in the Terminal. Rerun `exiftool annual_report_2023.pdf` if you need to reopen the output.",
+      "taskQuestion": "Which caption states what the two fields support?",
+      "taskCompleteText": "<b>Shade:</b> We can stand behind the production detail. I will hold the byline and the page-change claim until we have a second source.",
+      "answers": [
+        "Adobe InDesign is recorded as production software. The Author field confirms who changed the page.",
+        "Adobe InDesign is recorded as production software. Its presence independently verifies who wrote the report.",
+        "Adobe InDesign is recorded as production software. The two fields establish that the PDF was used to change the page.",
+        "Adobe InDesign is recorded as production software. Authorship and responsibility for the page change need independent evidence."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction should explain the file evidence without putting a person back in the headline. Document metadata can carry over when a file is reused.",
+      "taskInstructions": "Compare the <b>Author</b> and <b>Software</b> lines in the Terminal. Rerun `exiftool annual_report_2023.pdf` if you need to reopen the output.",
+      "taskQuestion": "Which caption states what the two fields support?",
+      "taskCompleteText": "<b>Riley:</b> Use the production detail in the correction and keep the recorded name with the source. Both personal claims still need corroboration.",
+      "answers": [
+        "Adobe InDesign is recorded as production software. Authorship and responsibility for the page change need independent evidence.",
+        "Adobe InDesign is recorded as production software. Its presence independently verifies who wrote the report.",
+        "Adobe InDesign is recorded as production software. The two fields establish that the PDF was used to change the page.",
+        "Adobe InDesign is recorded as production software. The Author field confirms who changed the page."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

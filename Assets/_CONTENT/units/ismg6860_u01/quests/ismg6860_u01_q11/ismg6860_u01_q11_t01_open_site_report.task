@@ -1,0 +1,32 @@
+{
+  "taskID": "ismg6860_u01_q11_t01_open_site_report",
+  "parentQuestID": "ismg6860_u01_q11",
+  "TaskType": "Website",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Search DNS index lists `support.novasolutions.com` as of 2026-11-01. For the duty engineer's ticket, pull the separate hosting record for Nova's main domain.",
+      "taskInstructions": "In Netcraft, switch from <b>Search DNS</b> to <b>Site Report</b>. Look up `novasolutions.com`, then find <b>Hosting History</b> below <b>Network</b>. Check the task with the report open.\n\n<i>Tab closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Open the Site Report for `novasolutions.com` and locate Hosting History.",
+      "taskCompleteText": "<b>Aisha:</b> The report is open. The Hosting History table gives us a network owner and a Last seen date for each observation.",
+      "correctAnswer": "sitereport.netcraft.com/index.html?url=novasolutions.com"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The chart cites `support.novasolutions.com` in Search DNS on 2026-11-01. Before we write the hosting caption, check the report for Nova's main domain.",
+      "taskInstructions": "In Netcraft, switch from <b>Search DNS</b> to <b>Site Report</b>. Look up `novasolutions.com`, then find <b>Hosting History</b> below <b>Network</b>. Check the task with the report open.\n\n<i>Tab closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Open the Site Report for `novasolutions.com` and locate Hosting History.",
+      "taskCompleteText": "<b>Shade:</b> We have the Nova report. The dates that matter for the caption are in the Last seen column.",
+      "correctAnswer": "sitereport.netcraft.com/index.html?url=novasolutions.com"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can find `support.novasolutions.com` in the 2026-11-01 Search DNS index. Open the report for Nova's main domain so they can check the hosting claim too.",
+      "taskInstructions": "In Netcraft, switch from <b>Search DNS</b> to <b>Site Report</b>. Look up `novasolutions.com`, then find <b>Hosting History</b> below <b>Network</b>. Check the task with the report open.\n\n<i>Tab closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Open the Site Report for `novasolutions.com` and locate Hosting History.",
+      "taskCompleteText": "<b>Riley:</b> Readers can use Hosting History to see which network owner was recorded on each date.",
+      "correctAnswer": "sitereport.netcraft.com/index.html?url=novasolutions.com"
+    }
+  ]
+}

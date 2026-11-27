@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q11_t03_dated_observation",
+  "parentQuestID": "ismg6860_u01_q11",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give me the older row as a citation the engineer can reproduce. Use the report's Last seen date.",
+      "taskInstructions": "In <b>Hosting History</b>, pair the earlier <b>Last seen</b> date with the <b>Netblock Owner</b> on that row.\n\n<i>Report closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Which entry correctly cites the older hosting observation for `novasolutions.com`?",
+      "taskCompleteText": "<b>Aisha:</b> The ticket can cite Aspen Web Services LLC in the Site Report, last seen 2025-08-19.",
+      "answers": [
+        "Aspen Web Services LLC | Netcraft Site Report | 2025-08-19",
+        "Ridgeway Hosting LLC | Netcraft Site Report | 2025-08-19",
+        "Aspen Web Services LLC | Netcraft Site Report | 2026-11-01"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I need a dated caption for the older provider. Keep the date with the row it came from.",
+      "taskInstructions": "In <b>Hosting History</b>, pair the earlier <b>Last seen</b> date with the <b>Netblock Owner</b> on that row.\n\n<i>Report closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Which entry correctly cites the older hosting observation for `novasolutions.com`?",
+      "taskCompleteText": "<b>Shade:</b> Use Aspen Web Services LLC, last seen 2025-08-19, with the Site Report citation.",
+      "answers": [
+        "Aspen Web Services LLC | Netcraft Site Report | 2025-08-19",
+        "Ridgeway Hosting LLC | Netcraft Site Report | 2025-08-19",
+        "Aspen Web Services LLC | Netcraft Site Report | 2026-11-01"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Put the provider, source and date together so a reader can find the same row.",
+      "taskInstructions": "In <b>Hosting History</b>, pair the earlier <b>Last seen</b> date with the <b>Netblock Owner</b> on that row.\n\n<i>Report closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Which entry correctly cites the older hosting observation for `novasolutions.com`?",
+      "taskCompleteText": "<b>Riley:</b> The correction can point readers to the Aspen Web Services LLC row dated 2025-08-19.",
+      "answers": [
+        "Aspen Web Services LLC | Netcraft Site Report | 2025-08-19",
+        "Ridgeway Hosting LLC | Netcraft Site Report | 2025-08-19",
+        "Aspen Web Services LLC | Netcraft Site Report | 2026-11-01"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

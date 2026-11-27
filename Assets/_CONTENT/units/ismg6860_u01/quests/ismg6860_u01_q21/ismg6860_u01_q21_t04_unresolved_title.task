@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q21_t04_unresolved_title",
+  "parentQuestID": "ismg6860_u01_q21",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_osint_fundamentals",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The second candidate still needs a source. Check whether the title lookup adds one.",
+      "taskInstructions": "Select <b>New</b> if the source graph is open. In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>. Select `photo.example`, run <b>To Website Title</b>, and read <b>Transform Output</b>.",
+      "taskQuestion": "How should the desk record the title lookup for candidate B?",
+      "taskCompleteText": "<b>Aisha:</b> The lookup returned zero title entities. Leave the association unresolved in the ticket.",
+      "answers": [
+        "No title result. Keep the association unresolved.",
+        "The title lookup ruled out any association with the person.",
+        "The title lookup established that the website was offline.",
+        "The profile is confirmed because the title lookup completed successfully."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> See whether the second profile gives us enough to include it in the copy.",
+      "taskInstructions": "Select <b>New</b> if the source graph is open. In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>. Select `photo.example`, run <b>To Website Title</b>, and read <b>Transform Output</b>.",
+      "taskQuestion": "How should the desk record the title lookup for candidate B?",
+      "taskCompleteText": "<b>Shade:</b> Zero title results leave this lead open. Keep it out of the attribution.",
+      "answers": [
+        "The title lookup ruled out any association with the person.",
+        "The title lookup established that the website was offline.",
+        "No title result. Keep the association unresolved.",
+        "The profile is confirmed because the title lookup completed successfully."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check what the lookup shows before the desk repeats either profile as fact.",
+      "taskInstructions": "Select <b>New</b> if the source graph is open. In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>. Select `photo.example`, run <b>To Website Title</b>, and read <b>Transform Output</b>.",
+      "taskQuestion": "How should the desk record the title lookup for candidate B?",
+      "taskCompleteText": "<b>Riley:</b> The title lookup adds no corroboration for the second candidate. Keep that association open.",
+      "answers": [
+        "The title lookup ruled out any association with the person.",
+        "The title lookup established that the website was offline.",
+        "The profile is confirmed because the title lookup completed successfully.",
+        "No title result. Keep the association unresolved."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

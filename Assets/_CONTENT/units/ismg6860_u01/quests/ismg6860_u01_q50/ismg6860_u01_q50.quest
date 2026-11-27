@@ -1,0 +1,36 @@
+{
+  "questID": "ismg6860_u01_q50",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_q50_t00_release_brief",
+    "ismg6860_u01_q50_t01_shared_address_caption",
+    "ismg6860_u01_q50_t02_change_history",
+    "ismg6860_u01_q50_t03_technical_appendix",
+    "ismg6860_u01_q50_t04_release_proof"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Sign the Correction",
+      "questDescription": "Clear Nova's correction for release and give the duty desk a source it can check and an open action it can track.",
+      "questCompleteText": "<b>Aisha:</b> I've signed the correction for the duty desk. We withdrew the ownership claim because the November 1 record shows a shared IP. The infrastructure owner still needs to verify the DNS records.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Sign the Correction",
+      "questDescription": "Check the Nova proof against the desk's sources before the edition locks.",
+      "questCompleteText": "<b>Shade:</b> I signed the revised proof and pulled the ownership headline. The edition cites the shared IP and the dated hours change. The DNS check stays open.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Sign the Correction",
+      "questDescription": "Sign a Nova correction that readers can verify from dated sources while protecting private details.",
+      "questCompleteText": "<b>Riley:</b> I've signed the correction for readers. It withdraws the ownership claim and explains what the November 1 snapshot shows. The dated sources are in the public copy, and private details stayed with the review desk.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

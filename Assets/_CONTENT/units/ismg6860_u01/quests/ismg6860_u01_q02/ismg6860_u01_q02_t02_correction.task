@@ -1,0 +1,18 @@
+{
+  "taskID": "ismg6860_u01_q02_t02_correction",
+  "parentQuestID": "ismg6860_u01_q02",
+  "TaskType": "Input",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> I have GoalPost in the publisher field. The next field is for whoever issued the correction.",
+      "taskInstructions": "Find who issued the correction in the same opening paragraph.\n\n<i>Tab closed? Search CyberSearch for <b>George Wilkerson</b> and open the GoalPost report.</i>",
+      "taskQuestion": "Which organization issued the correction?",
+      "taskCompleteText": "<b>Samira:</b> DataSequence issued it. GoalPost reported it. I can put the right name beside each action now.",
+      "correctAnswers": [
+        "DataSequence"
+      ]
+    }
+  ]
+}

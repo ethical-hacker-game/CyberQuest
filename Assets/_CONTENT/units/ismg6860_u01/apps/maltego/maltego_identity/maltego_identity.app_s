@@ -1,0 +1,2223 @@
+{
+  "appID": "maltego",
+  "scenarioID": "maltego_identity",
+  "header": "Public Identity",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "profile_actions",
+          "linkPoistion": {
+            "x": 0,
+            "y": 512
+          },
+          "linkSize": {
+            "x": 142,
+            "y": 22
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "profile_actions",
+          "linkPoistion": {
+            "x": 0,
+            "y": 512
+          },
+          "linkSize": {
+            "x": 142,
+            "y": 22
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "profile_actions",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "profile_actions",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph",
+          "linkPoistion": {
+            "x": 207,
+            "y": 260
+          },
+          "linkSize": {
+            "x": 350,
+            "y": 39
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison_graph",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "comparison_graph_running",
+          "delayMs": 900
+        },
+        {
+          "imageName": "comparison_graph",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "candidate_a",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "candidate_a",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a_actions",
+          "linkPoistion": {
+            "x": 0,
+            "y": 512
+          },
+          "linkSize": {
+            "x": 142,
+            "y": 22
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "candidate_b",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "candidate_b",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b_actions",
+          "linkPoistion": {
+            "x": 0,
+            "y": 512
+          },
+          "linkSize": {
+            "x": 142,
+            "y": 22
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "candidate_a_actions",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "candidate_a_actions",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 207,
+            "y": 260
+          },
+          "linkSize": {
+            "x": 350,
+            "y": 39
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "supporting_evidence",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "supporting_evidence_running",
+          "delayMs": 900
+        },
+        {
+          "imageName": "supporting_evidence",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison_supported",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "comparison_supported",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "candidate_b_actions",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "candidate_b_actions",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "empty_result",
+          "linkPoistion": {
+            "x": 207,
+            "y": 260
+          },
+          "linkSize": {
+            "x": 350,
+            "y": 39
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "empty_result",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "empty_result",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "empty_result__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison_graph__seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "comparison_graph__seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_graph",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "candidate_a__seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "candidate_a__seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "candidate_b__seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "candidate_b__seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "supporting_evidence__seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "supporting_evidence__seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "supporting_evidence__candidate_a",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "supporting_evidence__candidate_a",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "supporting_evidence__candidate_b",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "supporting_evidence__candidate_b",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison_supported__seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "comparison_supported__seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison_supported__candidate_a",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "comparison_supported__candidate_a",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison_supported__candidate_b",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "comparison_supported__candidate_b",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 232.5,
+            "y": 413.5
+          },
+          "linkSize": {
+            "x": 80,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported__candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "supporting_evidence",
+          "linkPoistion": {
+            "x": 200,
+            "y": 445
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "comparison_supported",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "empty_result__seed_details",
+      "customHeader": "Maltego",
+      "frames": [
+        {
+          "imageName": "empty_result__seed_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 8,
+            "y": 56
+          },
+          "linkSize": {
+            "x": 55,
+            "y": 50
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 974,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 26,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 307.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 442.5,
+            "y": 277.5
+          },
+          "linkSize": {
+            "x": 79,
+            "y": 16
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "empty_result__seed_details",
+          "linkPoistion": {
+            "x": 350,
+            "y": 173
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_a",
+          "linkPoistion": {
+            "x": 195,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "candidate_b",
+          "linkPoistion": {
+            "x": 465,
+            "y": 330
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 82
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "empty_result",
+          "linkPoistion": {
+            "x": 204,
+            "y": 112
+          },
+          "linkSize": {
+            "x": 109,
+            "y": 25
+          }
+        }
+      ]
+    }
+  ]
+}

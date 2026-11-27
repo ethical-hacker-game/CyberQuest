@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q23_t01_training_purpose",
+  "parentQuestID": "ismg6860_u01_q23",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Nova report gave us recorded fields. For this separate NorthTec exhibit, I need the audience and purpose from the document itself.",
+      "taskInstructions": "Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>. Read the audience line and contents on the first page.",
+      "taskQuestion": "What was the NorthTec guide written to do?",
+      "taskCompleteText": "<b>Aisha:</b> Classify it as employee training. The first page names the audience and lists password policy and reset guidance.",
+      "answers": [
+        "Give the support desk an inventory of employee accounts.",
+        "Specify test scenarios for the team's authentication code.",
+        "Document the findings of a production credential audit.",
+        "Teach employees password safety and recovery."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We pulled the byline from the Nova copy. The desk's next exhibit is a NorthTec guide. Read the cover before someone calls it a leak of working passwords.",
+      "taskInstructions": "Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>. Read the audience line and contents on the first page.",
+      "taskQuestion": "What was the NorthTec guide written to do?",
+      "taskCompleteText": "<b>Shade:</b> The cover gives us a description we can print: a password guide for NorthTec staff.",
+      "answers": [
+        "Give the support desk an inventory of employee accounts.",
+        "Teach employees password safety and recovery.",
+        "Specify test scenarios for the team's authentication code.",
+        "Document the findings of a production credential audit."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We held the name out of the Nova correction. This NorthTec exhibit gives us a way to explain what a document shows. Start with who it was written for.",
+      "taskInstructions": "Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>. Read the audience line and contents on the first page.",
+      "taskQuestion": "What was the NorthTec guide written to do?",
+      "taskCompleteText": "<b>Riley:</b> The cover identifies NorthTec employees as the audience. We can describe the training without reproducing examples.",
+      "answers": [
+        "Give the support desk an inventory of employee accounts.",
+        "Specify test scenarios for the team's authentication code.",
+        "Teach employees password safety and recovery.",
+        "Document the findings of a production credential audit."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

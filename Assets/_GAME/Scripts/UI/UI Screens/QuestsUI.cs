@@ -14,7 +14,8 @@ public class QuestsUI : UI_Screen
     public static QuestsUI Instance => GameplayUIManager.Instance.QuestsUI;
 
     private const string PersonaCategory = "Player 1";
-    private const string PersonaLabelTemplate = "Current Persona: <b>{0}</b>";
+    private const string PersonaLabelTemplate =
+        "Current Persona:\n<b>{0}</b>\n\n<size=80%>Your persona changes based on your choices.</size>";
 
     [Header("Quest Tree")]
     [SerializeField] private RectTransform questTreeArea;

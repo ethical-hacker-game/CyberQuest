@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q34_t04_reader_advisory",
+  "parentQuestID": "ismg6860_u01_q34",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The capture has a reference the incident team can find again. Give recipients two sentences that help them preserve the same kind of trail for the bank alert.",
+      "taskInstructions": "Use the Arcadia capture as the example of why to preserve evidence. Apply the same principle to the separate Summit Trust case. Its published <b>Report Phishing</b> page tells recipients to forward suspicious messages as an attachment to the bank's security team.",
+      "taskQuestion": "Which two-sentence advisory should recipients receive?",
+      "taskCompleteText": "<b>Aisha:</b> That gives the bank's security team the original message and its headers through the published channel.",
+      "answers": [
+        "Use the bank's published reporting channel. Preserve the original message and forward it as an attachment for review.",
+        "Reply to the alert to ask where to report it. Preserve the original message for review.",
+        "Use the bank's published reporting channel. Replace the original with a screenshot before reporting.",
+        "Use the reporting link inside the alert. Forward the original as an attachment if the page requests it."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The archive citation stays with the comparison. Give the desk two sentences a reader can use when the next bank alert lands.",
+      "taskInstructions": "Use the Arcadia capture as the example of why to preserve evidence. Apply the same principle to the separate Summit Trust case. Its published <b>Report Phishing</b> page tells recipients to forward suspicious messages as an attachment to the bank's security team.",
+      "taskQuestion": "Which two-sentence advisory should recipients receive?",
+      "taskCompleteText": "<b>Shade:</b> The guidance is ready for copy. Readers have a reporting route they can verify and know what evidence to keep.",
+      "answers": [
+        "Reply to the alert to ask where to report it. Preserve the original message for review.",
+        "Use the reporting link inside the alert. Forward the original as an attachment if the page requests it.",
+        "Use the bank's published reporting channel. Replace the original with a screenshot before reporting.",
+        "Use the bank's published reporting channel. Preserve the original message and forward it as an attachment for review."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Close the advisory with two actions readers can take before a suspicious message disappears from their inbox.",
+      "taskInstructions": "Use the Arcadia capture as the example of why to preserve evidence. Apply the same principle to the separate Summit Trust case. Its published <b>Report Phishing</b> page tells recipients to forward suspicious messages as an attachment to the bank's security team.",
+      "taskQuestion": "Which two-sentence advisory should recipients receive?",
+      "taskCompleteText": "<b>Riley:</b> Use the bank's published channel and keep the original intact. That gives recipients a concrete way to help the review.",
+      "answers": [
+        "Use the reporting link inside the alert. Forward the original as an attachment if the page requests it.",
+        "Use the bank's published reporting channel. Replace the original with a screenshot before reporting.",
+        "Use the bank's published reporting channel. Preserve the original message and forward it as an attachment for review.",
+        "Reply to the alert to ask where to report it. Preserve the original message for review."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

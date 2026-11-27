@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q41_t02_process_owner_source",
+  "parentQuestID": "ismg6860_u01_q41",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket has a process ID. The asset owner needs to know which program held that socket when the table was captured.",
+      "taskInstructions": "In the game's <b>Terminal</b>, reopen `netstat -ano` and find the <b>PID</b> for `203.0.113.45:80`. Compare the desk excerpts: ping got four replies from `198.51.100.7`, both displays of the Shadowtrace network trace reached `198.51.100.42`, and the September 29, 2024 Nmap report listed 8084/tcp as open on `10.7.3.12`. The desk has no capture dates for the ping, route or socket excerpts. A PID is a local process identifier and can be reused later.",
+      "taskQuestion": "Which evidence and follow-up could identify the program that held the socket?",
+      "taskCompleteText": "<b>Aisha:</b> Use the Netstat PID to look up the process in records from that workstation at capture time. Ask the asset owner for those records.",
+      "answers": [
+        "Match the route's final hop to its hostname to identify the program.",
+        "Match the lab report's service label to the foreign port in the socket table.",
+        "Match the Netstat PID to a process record from the same workstation and capture time.",
+        "Match the Netstat PID to the process list from the workstation today."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants a program name beside that connection. Find the evidence that could put a name behind the number in the table.",
+      "taskInstructions": "In the game's <b>Terminal</b>, reopen `netstat -ano` and find the <b>PID</b> for `203.0.113.45:80`. Compare the desk excerpts: ping got four replies from `198.51.100.7`, both displays of the Shadowtrace network trace reached `198.51.100.42`, and the September 29, 2024 Nmap report listed 8084/tcp as open on `10.7.3.12`. The desk has no capture dates for the ping, route or socket excerpts. A PID is a local process identifier and can be reused later.",
+      "taskQuestion": "Which evidence and follow-up could identify the program that held the socket?",
+      "taskCompleteText": "<b>Shade:</b> The desk can cite the Netstat PID now. Get a process record from the same workstation and time before printing a program name.",
+      "answers": [
+        "Match the Netstat PID to a process record from the same workstation and capture time.",
+        "Match the route's final hop to its hostname to identify the program.",
+        "Match the Netstat PID to the process list from the workstation today.",
+        "Match the lab report's service label to the foreign port in the socket table."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction needs a source for any program name we print. Check what the socket table can contribute and which record the owner would need to check.",
+      "taskInstructions": "In the game's <b>Terminal</b>, reopen `netstat -ano` and find the <b>PID</b> for `203.0.113.45:80`. Compare the desk excerpts: ping got four replies from `198.51.100.7`, both displays of the Shadowtrace network trace reached `198.51.100.42`, and the September 29, 2024 Nmap report listed 8084/tcp as open on `10.7.3.12`. The desk has no capture dates for the ping, route or socket excerpts. A PID is a local process identifier and can be reused later.",
+      "taskQuestion": "Which evidence and follow-up could identify the program that held the socket?",
+      "taskCompleteText": "<b>Riley:</b> The socket table gives readers a local PID to check. The owner can match it to a process record from the same workstation and time.",
+      "answers": [
+        "Match the Netstat PID to the process list from the workstation today.",
+        "Match the Netstat PID to a process record from the same workstation and capture time.",
+        "Match the lab report's service label to the foreign port in the socket table.",
+        "Match the route's final hop to its hostname to identify the program."
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

@@ -3,9 +3,9 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Mara Voss:</b> Review how the portal handles input in its resident-facing search feature.",
-      "taskInstructions": "Run <b>acunetix scan citizen-portal</b>. In the Vulnerabilities table, compare the vulnerability name, confidence, and affected item.",
+      "taskInstructions": "Run `acunetix scan citizen-portal`. In the Vulnerabilities table, compare the vulnerability name, confidence, and affected item.",
       "taskQuestion": "Which application-level issue was confirmed?",
-      "taskCompleteText": "<b>Mara Voss:</b> Correct. Acunetix confirms reflected cross-site scripting on /services/search.",
+      "taskCompleteText": "<b>Mara Voss:</b> Correct. Acunetix confirms reflected cross-site scripting on `/services/search`.",
       "answers": [
         "Confirmed Cross-Site Scripting (Reflected) on /services/search",
         "Possible SQL injection on /account/login",
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> Find the confirmed input-handling weakness on the public portal.",
-      "taskInstructions": "Run <b>acunetix scan citizen-portal</b>. In the Vulnerabilities table, compare the vulnerability name, confidence, and affected item.",
+      "taskInstructions": "Run `acunetix scan citizen-portal`. In the Vulnerabilities table, compare the vulnerability name, confidence, and affected item.",
       "taskQuestion": "Which application-level issue was confirmed?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. The public search endpoint reflects input without sufficient output encoding.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> Identify the confirmed weakness in the resident-facing search function without extending the claim beyond the report.",
-      "taskInstructions": "Run <b>acunetix scan citizen-portal</b>. In the Vulnerabilities table, compare the vulnerability name, confidence, and affected item.",
+      "taskInstructions": "Run `acunetix scan citizen-portal`. In the Vulnerabilities table, compare the vulnerability name, confidence, and affected item.",
       "taskQuestion": "Which application-level issue was confirmed?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. Reflected XSS is confirmed on the public search endpoint.",
       "answers": [

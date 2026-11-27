@@ -6,6 +6,8 @@
   "taskIDs": [
     "ismg6860_u03_q22_t00_finale",
     "ismg6860_u03_q22_t01",
+    "ismg6860_u03_q22_t01_evidence_graph",
+    "ismg6860_u03_q22_t01_attribution",
     "ismg6860_u03_q22_t02",
     "ismg6860_u03_q22_t03"
   ],
@@ -20,7 +22,7 @@
       "questDescription": "Review the final debrief, confirm the boundary for ethical awareness testing, and distinguish marker-linked evidence from related findings with open attribution.",
       "questCompleteText": "<b>Asha Moreno:</b> The debrief preserves the evidence, protects staff, and records what is confirmed, suspected, and still open.",
       "questCharacterID": "u03_asha_moreno",
-      "appScenarioID": ""
+      "appScenarioID": "maltego_blue_lantern_evidence"
     },
     {
       "persona": "Blackhat Hacker",
@@ -28,7 +30,7 @@
       "questDescription": "Review the evidence boundaries, controlled testing rules, and unresolved attribution before the Blue Lantern debrief is filed.",
       "questCompleteText": "<b>Felix Rane:</b> The report keeps useful patterns, measured results, and unresolved links separate instead of forcing a cleaner story.",
       "questCharacterID": "u03_felix_rane",
-      "appScenarioID": ""
+      "appScenarioID": "maltego_blue_lantern_evidence"
     },
     {
       "persona": "Hacktivist",
@@ -36,7 +38,7 @@
       "questDescription": "Review a redacted debrief that supports public warnings while protecting targeted people and sensitive access details.",
       "questCompleteText": "<b>Imani Vale:</b> The final warning is specific enough to help the public and disciplined enough to protect the people in the evidence.",
       "questCharacterID": "u03_imani_vale",
-      "appScenarioID": ""
+      "appScenarioID": "maltego_blue_lantern_evidence"
     }
   ]
 }

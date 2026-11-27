@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q01_t01b_open_commission",
+  "parentQuestID": "ismg6860_u01_q01",
+  "TaskType": "Action",
+  "points": 5,
+  "mailsOnStart": [
+    "u01_correction_commission"
+  ],
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "actionType": "mail_opened",
+      "actionTag": "u01_correction_commission",
+      "taskMessage": "<b>Samira:</b> Open my message ‘Morning edition — Nova correction brief’ in your inbox. It records the source we need and when the correction is due.",
+      "taskInstructions": "",
+      "taskQuestion": "Open Samira Linton’s correction brief.",
+      "taskCompleteText": "<b>Samira:</b> Start with George Wilkerson in CyberSearch. Find the GoalPost report and give me its title and publisher."
+    }
+  ]
+}

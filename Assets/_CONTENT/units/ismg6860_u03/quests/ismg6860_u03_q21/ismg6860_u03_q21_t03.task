@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Asha Moreno:</b> Choose the observation that directly establishes inconsistent name resolution on affected clients.",
-      "taskInstructions": "Compare the hostname, approved baseline, independent resolver answers, and affected-client answer in the mail.",
+      "taskInstructions": "In <b>Wireshark</b>, compare the approved baseline, independent resolver answers, and affected-client answer for the same hostname.",
       "taskQuestion": "Which clue best supports the DNS anomaly finding?",
       "taskCompleteText": "<b>Asha Moreno:</b> Correct. Affected clients return an address that disagrees with the baseline and independent resolvers.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> Choose the measurable resolver discrepancy rather than inferring coordination from the other reports.",
-      "taskInstructions": "Compare the hostname, approved baseline, independent resolver answers, and affected-client answer in the mail.",
+      "taskInstructions": "In <b>Wireshark</b>, compare the approved baseline, independent resolver answers, and affected-client answer for the same hostname.",
       "taskQuestion": "Which detail establishes the DNS anomaly?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. The affected-client answer diverges from all three trusted comparison values.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> Choose the comparison that supports a precise public warning without blaming users or overstating the other reports.",
-      "taskInstructions": "Compare the hostname, approved baseline, independent resolver answers, and affected-client answer in the mail.",
+      "taskInstructions": "In <b>Wireshark</b>, compare the approved baseline, independent resolver answers, and affected-client answer for the same hostname.",
       "taskQuestion": "Which clue most clearly establishes the DNS discrepancy?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. The verified resolver disagreement supports a calm, specific warning.",
       "answers": [

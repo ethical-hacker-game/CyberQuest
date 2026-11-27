@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q05_t03_caption",
+  "parentQuestID": "ismg6860_u01_q05",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Samira's draft says Nova owns both companies. Which caption could the duty engineer defend from the records?",
+      "taskInstructions": "Open **Terminal** and run `nslookup 198.51.100.24`. Compare the reply with the ARTEX A records from 1 November 2026. Both `www.novasolutions.com` and `meridianworks.example` pointed to `198.51.100.24` that day.\n\nThe Scope Guard card labels Meridian Works as context only and leaves ownership unverified.",
+      "taskQuestion": "Which caption does the evidence support?",
+      "taskCompleteText": "<b>Aisha:</b> I'll attach the dated observation. The ownership field stays open.",
+      "answers": [
+        "On 1 November 2026, the shared address 198.51.100.24 identified Nova as the owner of both domains.",
+        "On 1 November 2026, both hostnames pointed to 198.51.100.24. Their ownership remains unverified.",
+        "On 1 November 2026, only Nova used 198.51.100.24. Meridian had already moved to another host."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The buyer wants to run 'Nova owns both companies.' What can I put under the diagram and still stand by tomorrow?",
+      "taskInstructions": "Open **Terminal** and run `nslookup 198.51.100.24`. Compare the reply with the ARTEX A records from 1 November 2026. Both `www.novasolutions.com` and `meridianworks.example` pointed to `198.51.100.24` that day.\n\nThe Scope Guard card labels Meridian Works as context only and leaves ownership unverified.",
+      "taskQuestion": "Which caption does the evidence support?",
+      "taskCompleteText": "<b>Shade:</b> That's a caption I can sell with the records attached.",
+      "answers": [
+        "On 1 November 2026, the shared address 198.51.100.24 identified Nova as the owner of both domains.",
+        "On 1 November 2026, both hostnames pointed to 198.51.100.24. Their ownership remains unverified.",
+        "On 1 November 2026, only Nova used 198.51.100.24. Meridian had already moved to another host."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Someone reading 'Nova owns both companies' might repeat it as fact. Which caption should go to print?",
+      "taskInstructions": "Open **Terminal** and run `nslookup 198.51.100.24`. Compare the reply with the ARTEX A records from 1 November 2026. Both `www.novasolutions.com` and `meridianworks.example` pointed to `198.51.100.24` that day.\n\nThe Scope Guard card labels Meridian Works as context only and leaves ownership unverified.",
+      "taskQuestion": "Which caption does the evidence support?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check the shared address and see which question remains open.",
+      "answers": [
+        "On 1 November 2026, the shared address 198.51.100.24 identified Nova as the owner of both domains.",
+        "On 1 November 2026, both hostnames pointed to 198.51.100.24. Their ownership remains unverified.",
+        "On 1 November 2026, only Nova used 198.51.100.24. Meridian had already moved to another host."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

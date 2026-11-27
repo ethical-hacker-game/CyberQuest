@@ -1,0 +1,38 @@
+{
+  "taskID": "ismg6860_u01_q12_t02_mx_hostname",
+  "parentQuestID": "ismg6860_u01_q12",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs the hostname shown beside the <link=\"u01_dns_intelligence\"><u>MX record type</u></link> for this exhibit.",
+      "taskInstructions": "In DNS Dumpster, select <b>Start Test</b>, then <b>Records Table</b>. Find the MX row and read its <b>Host</b>.\n\n<i>Portal closed? Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal.</i>",
+      "taskQuestion": "Which hostname appears in the snapshot's MX row?",
+      "taskCompleteText": "<b>Aisha:</b> DNS Dumpster lists `mail.datasequence.com` in the DataSequence snapshot. Keep that source beside the hostname.",
+      "correctAnswers": [
+        "mail.datasequence.com"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Read the <link=\"u01_dns_intelligence\"><u>MX row</u></link> before the desk calls anything a mail host.",
+      "taskInstructions": "In DNS Dumpster, select <b>Start Test</b>, then <b>Records Table</b>. Find the MX row and read its <b>Host</b>.\n\n<i>Portal closed? Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal.</i>",
+      "taskQuestion": "Which hostname appears in the snapshot's MX row?",
+      "taskCompleteText": "<b>Shade:</b> The MX row gives us `mail.datasequence.com` for the precedent. That's the caption I can defend.",
+      "correctAnswers": [
+        "mail.datasequence.com"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers the hostname from the <link=\"u01_dns_intelligence\"><u>MX row</u></link> so they can find the same entry.",
+      "taskInstructions": "In DNS Dumpster, select <b>Start Test</b>, then <b>Records Table</b>. Find the MX row and read its <b>Host</b>.\n\n<i>Portal closed? Search CyberSearch for <b>DNS Dumpster passive</b> and open the DNS Dumpster portal.</i>",
+      "taskQuestion": "Which hostname appears in the snapshot's MX row?",
+      "taskCompleteText": "<b>Riley:</b> Readers can verify `mail.datasequence.com` in the MX row of the DataSequence snapshot.",
+      "correctAnswers": [
+        "mail.datasequence.com"
+      ]
+    }
+  ]
+}

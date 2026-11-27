@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q01_t04_citation",
+  "parentQuestID": "ismg6860_u01_q01",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> If an editor asks where the story ran, I need two things from that listing. One identifies the article. The other tells me whose copy we should check.",
+      "taskInstructions": "Use the headline and publisher on the open article.\n\n<i>Tab closed? Search CyberSearch for <b>George Wilkerson</b> and open the GoalPost report.</i>",
+      "taskQuestion": "Which citation pairs the article title with its publisher?",
+      "taskCompleteText": "<b>Samira:</b> Keep that article open. I need the wording of the correction.",
+      "answers": [
+        "“DataSequence Reviews Executive Impersonation Incident” — GoalPost",
+        "“DataSequence Reviews Executive Impersonation Incident” — CyberSearch",
+        "“George Wilkerson: SocialLoop Profile” — GoalPost"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

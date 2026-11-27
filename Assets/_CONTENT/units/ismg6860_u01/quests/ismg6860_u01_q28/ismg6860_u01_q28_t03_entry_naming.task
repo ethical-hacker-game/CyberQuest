@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q28_t03_entry_naming",
+  "parentQuestID": "ismg6860_u01_q28",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The reviewer needs to know what the title segments mean before using them as evidence.",
+      "taskInstructions": "In <b>Vault-Archive</b>, compare the first three card titles with their timestamps.\n\n<i>Archive closed? Reopen the address from <b>HiddenForum — archive brief</b> and return to <b>Vault-Archive</b>. If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "What do the two segments after VLT represent?",
+      "taskCompleteText": "<b>Aisha:</b> The eight digits match the calendar date. The final three digits give the entry's sequence for that date.",
+      "answers": [
+        "An eight-digit checksum and a three-digit display order.",
+        "An eight-digit date and a three-digit hour in UTC.",
+        "An eight-digit date and a three-digit sequence for that date.",
+        "An eight-digit record ID and a three-digit revision number."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give the copy desk a label for those numbers it can defend against the entry rows.",
+      "taskInstructions": "In <b>Vault-Archive</b>, compare the first three card titles with their timestamps.\n\n<i>Archive closed? Reopen the address from <b>HiddenForum — archive brief</b> and return to <b>Vault-Archive</b>. If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "What do the two segments after VLT represent?",
+      "taskCompleteText": "<b>Shade:</b> The date stays the same across the July 18 pair. The suffix changes because it counts entries within that date.",
+      "answers": [
+        "An eight-digit checksum and a three-digit display order.",
+        "An eight-digit date and a three-digit hour in UTC.",
+        "An eight-digit date and a three-digit sequence for that date.",
+        "An eight-digit record ID and a three-digit revision number."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Explain the title pattern in the methods note so a reader can check it against the dates.",
+      "taskInstructions": "In <b>Vault-Archive</b>, compare the first three card titles with their timestamps.\n\n<i>Archive closed? Reopen the address from <b>HiddenForum — archive brief</b> and return to <b>Vault-Archive</b>. If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "What do the two segments after VLT represent?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check the date against the timestamps and see the sequence restart on a different date.",
+      "answers": [
+        "An eight-digit checksum and a three-digit display order.",
+        "An eight-digit date and a three-digit hour in UTC.",
+        "An eight-digit date and a three-digit sequence for that date.",
+        "An eight-digit record ID and a three-digit revision number."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

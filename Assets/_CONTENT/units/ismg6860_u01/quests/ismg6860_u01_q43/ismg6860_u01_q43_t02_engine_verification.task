@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q43_t02_engine_verification",
+  "parentQuestID": "ismg6860_u01_q43",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> I can send the service owner a precise verification request. What would let the duty engineer close the engine field?",
+      "taskInstructions": "If the replay was closed, reopen AI-RECON and run the Nova replay with Smart. If a detail panel is open, select <b>Back to results</b>. Open <b>OpenAI-compatible API</b>, then select <b>Back to results</b> and open <b>Engine</b>. Read why the app reports <b>Unknown</b>.",
+      "taskQuestion": "Which additional record would support naming the engine?",
+      "taskCompleteText": "<b>Aisha:</b> Ask for a deployment record the duty engineer can verify for this service. Until then the ticket keeps Engine marked Unknown.",
+      "answers": [
+        "A second tool's compatibility label for the same reply",
+        "A repeat of the model-list response from Nova",
+        "A verifiable deployment record naming the engine for this service",
+        "A provider name inferred from the model identifier"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk needs a source that will hold up if we print an engine name. See which evidence would settle it.",
+      "taskInstructions": "If the replay was closed, reopen AI-RECON and run the Nova replay with Smart. If a detail panel is open, select <b>Back to results</b>. Open <b>OpenAI-compatible API</b>, then select <b>Back to results</b> and open <b>Engine</b>. Read why the app reports <b>Unknown</b>.",
+      "taskQuestion": "Which additional record would support naming the engine?",
+      "taskCompleteText": "<b>Shade:</b> A verifiable deployment record would give the desk a source for the engine name. Keep the headline on hold until we have one.",
+      "answers": [
+        "A verifiable deployment record naming the engine for this service",
+        "A provider name inferred from the model identifier",
+        "A second tool's compatibility label for the same reply",
+        "A repeat of the model-list response from Nova"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can see the model ID in the response. What could we cite to support a claim about the engine itself?",
+      "taskInstructions": "If the replay was closed, reopen AI-RECON and run the Nova replay with Smart. If a detail panel is open, select <b>Back to results</b>. Open <b>OpenAI-compatible API</b>, then select <b>Back to results</b> and open <b>Engine</b>. Read why the app reports <b>Unknown</b>.",
+      "taskQuestion": "Which additional record would support naming the engine?",
+      "taskCompleteText": "<b>Riley:</b> A verifiable deployment record would give readers a source for the claim. For now the correction can say the engine is unknown.",
+      "answers": [
+        "A provider name inferred from the model identifier",
+        "A second tool's compatibility label for the same reply",
+        "A repeat of the model-list response from Nova",
+        "A verifiable deployment record naming the engine for this service"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q13_t01_crawl_boundary",
+  "parentQuestID": "ismg6860_u01_q13",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Use the <link=\"u01_web_crawling_and_mirroring\"><u>crawl results</u></link> to record which external URL Nova linked from its home page and what the crawler observed.",
+      "taskInstructions": "Read the home-page link note in <b>Output</b>. To see the link, select <b>/</b> in <b>Crawl View</b> and open <b>Page links</b>.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "What can the report tell us about a link on Nova's site that points to another host?",
+      "taskCompleteText": "<b>Aisha:</b> Record the external link as a discovery. The crawl stays inside Nova's site.",
+      "answers": [
+        "The crawler fetches the external page if Nova links to it.",
+        "The crawler can record the link without fetching the external page.",
+        "The crawler includes the first external page in its internal results.",
+        "The crawler drops the link and its destination from all results."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Before I quote the <link=\"u01_web_crawling_and_mirroring\"><u>crawl results</u></link>, check what we can say about the link to the other host.",
+      "taskInstructions": "Read the home-page link note in <b>Output</b>. To see the link, select <b>/</b> in <b>Crawl View</b> and open <b>Page links</b>.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "What can the report tell us about a link on Nova's site that points to another host?",
+      "taskCompleteText": "<b>Shade:</b> We can cite a link on Nova's page. The page at its other end is outside the crawl.",
+      "answers": [
+        "The crawler fetches the external page if Nova links to it.",
+        "The crawler can record the link without fetching the external page.",
+        "The crawler includes the first external page in its internal results.",
+        "The crawler drops the link and its destination from all results."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Use the <link=\"u01_web_crawling_and_mirroring\"><u>crawl results</u></link> to show readers where the crawl stopped.",
+      "taskInstructions": "Read the home-page link note in <b>Output</b>. To see the link, select <b>/</b> in <b>Crawl View</b> and open <b>Page links</b>.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "What can the report tell us about a link on Nova's site that points to another host?",
+      "taskCompleteText": "<b>Riley:</b> A reader can verify that Nova linked out. The crawl gives us no observation of the external page itself.",
+      "answers": [
+        "The crawler fetches the external page if Nova links to it.",
+        "The crawler can record the link without fetching the external page.",
+        "The crawler includes the first external page in its internal results.",
+        "The crawler drops the link and its destination from all results."
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_web_crawling_and_mirroring"
+}

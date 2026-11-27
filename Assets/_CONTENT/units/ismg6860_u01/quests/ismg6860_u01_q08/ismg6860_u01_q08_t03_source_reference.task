@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q08_t03_source_reference",
+  "parentQuestID": "ismg6860_u01_q08",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the duty engineer a date and URL for the VPN hostname entry. The date should tell them when the observation was collected.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Under <b>Local run record</b>, find the `crtsh` row for `vpn.novasolutions.com`. Read the collection date and source URL at the end of that same row.",
+      "taskQuestion": "Which citation matches the saved VPN hostname observation?",
+      "taskCompleteText": "<b>Aisha:</b> The ticket now cites the November 1 crt.sh observation. That gives the engineer a specific record to review.",
+      "answers": [
+        "2026-10-31 | https://crt.sh/?q=%25.novasolutions.com",
+        "2026-11-01 | https://api.certspotter.com/v1/issuances?domain=novasolutions.com",
+        "2026-11-01 | https://crt.sh/?q=%25.novasolutions.com"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give me the dated reference for the VPN hostname before I put it in the brief.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Under <b>Local run record</b>, find the `crtsh` row for `vpn.novasolutions.com`. Read the collection date and source URL at the end of that same row.",
+      "taskQuestion": "Which citation matches the saved VPN hostname observation?",
+      "taskCompleteText": "<b>Shade:</b> The November 1 crt.sh row is the reference I can defend for this hostname.",
+      "answers": [
+        "2026-10-31 | https://crt.sh/?q=%25.novasolutions.com",
+        "2026-11-01 | https://api.certspotter.com/v1/issuances?domain=novasolutions.com",
+        "2026-11-01 | https://crt.sh/?q=%25.novasolutions.com"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers the date and URL of the record behind the VPN hostname label.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Under <b>Local run record</b>, find the `crtsh` row for `vpn.novasolutions.com`. Read the collection date and source URL at the end of that same row.",
+      "taskQuestion": "Which citation matches the saved VPN hostname observation?",
+      "taskCompleteText": "<b>Riley:</b> Readers can trace the hostname to the November 1 crt.sh observation.",
+      "answers": [
+        "2026-10-31 | https://crt.sh/?q=%25.novasolutions.com",
+        "2026-11-01 | https://api.certspotter.com/v1/issuances?domain=novasolutions.com",
+        "2026-11-01 | https://crt.sh/?q=%25.novasolutions.com"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

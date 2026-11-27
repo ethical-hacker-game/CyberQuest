@@ -5,6 +5,8 @@ using UnityEngine;
 
 public class WindowWebBrowser : WindowBase
 {
+    private const float ResizeSettleTime = 0.1f;
+
     [Header("Web Browser")]
     [SerializeField] private StandaloneGameBrowser standaloneBrowser;
     [SerializeField] private RectTransform browserArea;
@@ -14,6 +16,12 @@ public class WindowWebBrowser : WindowBase
 
     private IGameBrowser gameBrowser;
     private bool browserInitialized = false;
+    private readonly Vector3[] browserCorners = new Vector3[4];
+    private Canvas browserCanvas;
+    private bool resizing;
+    private Vector2Int measuredSize;
+    private Vector2Int requestedSize;
+    private float sizeChangedAt;
 
     private bool preventClosing = false;
 
@@ -72,6 +80,7 @@ public class WindowWebBrowser : WindowBase
     protected override void Awake()
     {
         gameBrowser = standaloneBrowser;
+        browserCanvas = browserArea.GetComponentInParent<Canvas>(true)?.rootCanvas;
         base.Awake();
     }
 
@@ -92,6 +101,7 @@ public class WindowWebBrowser : WindowBase
 
     private void OnDisable()
     {
+        resizing = false;
         gameBrowser?.SetVisible(false);
     }
 
@@ -117,24 +127,21 @@ public class WindowWebBrowser : WindowBase
         gameBrowser.LoadStarted += UpdateUrl;
         gameBrowser.LoadFinished += UpdateUrl;
 
-        // Dragging and resizing disable browser input, then restore it and resync the view.
-        WindowFlexibilityComponent.OnDraggingStartEvent.AddListener(DisableBrowserInteraction);
-        WindowFlexibilityComponent.OnDraggingEndEvent.AddListener(RestoreBrowserInteraction);
-        WindowFlexibilityComponent.OnResizeingStartEvent.AddListener(DisableBrowserInteraction);
-        WindowFlexibilityComponent.OnResizeingEndEvent.AddListener(RestoreBrowserInteraction);
+        WindowFlexibilityComponent.OnResizeingStartEvent.AddListener(BeginResize);
+        WindowFlexibilityComponent.OnResizeingEndEvent.AddListener(EndResize);
 
         browserInitialized = true;
     }
 
-    private void DisableBrowserInteraction()
+    private void BeginResize()
     {
-        gameBrowser.SetInteractive(false);
+        resizing = true;
     }
 
-    private void RestoreBrowserInteraction()
+    private void EndResize()
     {
-        gameBrowser.SetInteractive(true);
-        SyncBrowserBounds();
+        resizing = false;
+        sizeChangedAt = Time.unscaledTime;
     }
 
     private bool IsTopmostWindow()
@@ -175,16 +182,37 @@ public class WindowWebBrowser : WindowBase
         SetHeader("AnonSurf - Web Browser");
     }
 
-    private void SyncBrowserBounds()
+    private void LateUpdate()
     {
-        gameBrowser.SetBounds(GetBrowserScreenRect());
+        if (!browserInitialized || resizing)
+            return;
+
+        Vector2Int size = Vector2Int.RoundToInt(GetBrowserPixelSize());
+
+        if (size != measuredSize)
+        {
+            measuredSize = size;
+            sizeChangedAt = Time.unscaledTime;
+        }
+
+        if (size.x < 1 || size.y < 1 || size == requestedSize ||
+            Time.unscaledTime - sizeChangedAt < ResizeSettleTime)
+            return;
+
+        gameBrowser.SetBounds(new Rect(0, 0, size.x, size.y));
+        requestedSize = size;
     }
 
-    private Rect GetBrowserScreenRect()
+    private Vector2 GetBrowserPixelSize()
     {
-        Vector3[] corners = new Vector3[4];
-        browserArea.GetWorldCorners(corners);
-        return Rect.MinMaxRect(corners[0].x, corners[0].y, corners[2].x, corners[2].y);
+        if (browserCanvas == null || browserCanvas.renderMode == RenderMode.ScreenSpaceOverlay)
+            return browserArea.TransformVector(browserArea.rect.size);
+
+        browserArea.GetWorldCorners(browserCorners);
+        Camera camera = browserCanvas.worldCamera;
+        Vector2 bottomLeft = RectTransformUtility.WorldToScreenPoint(camera, browserCorners[0]);
+        Vector2 topRight = RectTransformUtility.WorldToScreenPoint(camera, browserCorners[2]);
+        return topRight - bottomLeft;
     }
 
     private void ClientLoadURL(string urlToOpen)

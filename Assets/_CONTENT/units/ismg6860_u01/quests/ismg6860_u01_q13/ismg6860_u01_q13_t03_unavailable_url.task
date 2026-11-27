@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q13_t03_unavailable_url",
+  "parentQuestID": "ismg6860_u01_q13",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs the source of the broken link as well as the status the crawler received.",
+      "taskInstructions": "In <b>Crawl View</b>, select <b>/news/2025/</b>. Read <b>HTTP Status Code</b> and <b>Referrer URL</b> in <b>Properties</b>.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "What does this row establish about the news URL?",
+      "taskCompleteText": "<b>Aisha:</b> The home page is the referrer. Record the 404 as an unavailable URL at the time of collection.",
+      "answers": [
+        "Nova's home page linked to it, and it returned 404 during the crawl.",
+        "Nova's home page linked to it, and it redirected during the crawl.",
+        "Nova's Resources page linked to it, and it returned 404 during the crawl.",
+        "Nova's home page linked to it, and the crawl settings skipped it."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants to call the news page deleted. Check what the crawl actually recorded.",
+      "taskInstructions": "In <b>Crawl View</b>, select <b>/news/2025/</b>. Read <b>HTTP Status Code</b> and <b>Referrer URL</b> in <b>Properties</b>.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "What does this row establish about the news URL?",
+      "taskCompleteText": "<b>Shade:</b> We can print that the home page linked to a URL that returned 404. The crawl gives us no date or reason for any removal.",
+      "answers": [
+        "Nova's home page linked to it, and it returned 404 during the crawl.",
+        "Nova's home page linked to it, and it redirected during the crawl.",
+        "Nova's Resources page linked to it, and it returned 404 during the crawl.",
+        "Nova's home page linked to it, and the crawl settings skipped it."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader should be able to trace the news link and see what happened when the crawler followed it.",
+      "taskInstructions": "In <b>Crawl View</b>, select <b>/news/2025/</b>. Read <b>HTTP Status Code</b> and <b>Referrer URL</b> in <b>Properties</b>.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "What does this row establish about the news URL?",
+      "taskCompleteText": "<b>Riley:</b> The home page still carried the link on November 1. The 404 tells readers what was available that day.",
+      "answers": [
+        "Nova's home page linked to it, and it returned 404 during the crawl.",
+        "Nova's home page linked to it, and it redirected during the crawl.",
+        "Nova's Resources page linked to it, and it returned 404 during the crawl.",
+        "Nova's home page linked to it, and the crawl settings skipped it."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

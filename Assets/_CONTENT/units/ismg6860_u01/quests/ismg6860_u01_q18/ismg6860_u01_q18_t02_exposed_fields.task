@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q18_t02_exposed_fields",
+  "parentQuestID": "ismg6860_u01_q18",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the owner enough detail to identify the affected export. The field categories are sufficient.",
+      "taskInstructions": "Read the header row of the NexaCore image. To reopen it, search CyberSearch for <b>Q4NexList filetype:jpg</b> and open the result.",
+      "taskQuestion": "Which categories belong in the exposure report?",
+      "taskCompleteText": "<b>Aisha:</b> The field list gives NexaCore enough to identify the export without receiving a copy of any client row.",
+      "answers": ["Client, contact, payment reference, and amount", "Client, invoice date, currency, and amount", "Client, contact, deal size, and status", "Client, project code, deal owner, and notes"],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I need a caption the copy desk can check against the header row. Leave the individual entries out of it.",
+      "taskInstructions": "Read the header row of the NexaCore image. To reopen it, search CyberSearch for <b>Q4NexList filetype:jpg</b> and open the result.",
+      "taskQuestion": "Which categories belong in the exposure report?",
+      "taskCompleteText": "<b>Shade:</b> The caption can say the image pairs client contacts with deal sizes and statuses.",
+      "answers": ["Client, contact, deal size, and status", "Client, project code, deal owner, and notes", "Client, contact, payment reference, and amount", "Client, invoice date, currency, and amount"],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> People should know what was visible. We can describe the fields without repeating anyone's details.",
+      "taskInstructions": "Read the header row of the NexaCore image. To reopen it, search CyberSearch for <b>Q4NexList filetype:jpg</b> and open the result.",
+      "taskQuestion": "Which categories belong in the exposure report?",
+      "taskCompleteText": "<b>Riley:</b> That tells readers what was exposed while keeping the individual records out of circulation.",
+      "answers": ["Client, invoice date, currency, and amount", "Client, contact, deal size, and status", "Client, project code, deal owner, and notes", "Client, contact, payment reference, and amount"],
+      "correctAnswer": 1
+    }
+  ]
+}

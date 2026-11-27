@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q19_t02_entry_count",
+  "parentQuestID": "ismg6860_u01_q19",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_crawling_and_mirroring",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give me the number the <link=\"u01_web_crawling_and_mirroring\"><u>crawl report</u></link> can reproduce. The ticket needs to say what the tool counted.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Leave <b>Charisse Morgangood</b> in <b>Search seed</b> and select <b>Search</b>. After it finishes, compare the result banner with the final line in <b>Raw Log</b> and the URL column in <b>Sample Results</b>.",
+      "taskQuestion": "Which caption accurately describes the count?",
+      "taskCompleteText": "<b>Aisha:</b> The log reports 75 public entries. The sample mixes pages, images and documents. Establishing how many contain sensitive material would take a separate review.",
+      "answers": ["75 distinct people mentioned in the results.", "75 public resources reported by the crawl.", "75 confidential documents found in the results.", "75 different hosts shown in the results."],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants a number for the caption. Read the <link=\"u01_web_crawling_and_mirroring\"><u>crawl report</u></link> and tell me what that number can support.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Leave <b>Charisse Morgangood</b> in <b>Search seed</b> and select <b>Search</b>. After it finishes, compare the result banner with the final line in <b>Raw Log</b> and the URL column in <b>Sample Results</b>.",
+      "taskQuestion": "Which caption accurately describes the count?",
+      "taskCompleteText": "<b>Shade:</b> WebScrape reports 75 public entries. The URLs point to several kinds of resources, so the tally gives us no headcount.",
+      "answers": ["75 distinct people mentioned in the results.", "75 confidential documents found in the results.", "75 different hosts shown in the results.", "75 public resources reported by the crawl."],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check the unit behind the <link=\"u01_web_crawling_and_mirroring\"><u>crawl count</u></link> before we use it to describe the size of the exposure.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Leave <b>Charisse Morgangood</b> in <b>Search seed</b> and select <b>Search</b>. After it finishes, compare the result banner with the final line in <b>Raw Log</b> and the URL column in <b>Sample Results</b>.",
+      "taskQuestion": "Which caption accurately describes the count?",
+      "taskCompleteText": "<b>Riley:</b> The 75 entries count public resources. A single person can be associated with several URLs, and some entries may contain no sensitive information.",
+      "answers": ["75 distinct people mentioned in the results.", "75 confidential documents found in the results.", "75 public resources reported by the crawl.", "75 different hosts shown in the results."],
+      "correctAnswer": 2
+    }
+  ]
+}

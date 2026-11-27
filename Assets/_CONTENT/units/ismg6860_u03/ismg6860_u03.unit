@@ -35,11 +35,14 @@
     "ismg6860_u03_q22"
   ],
   "questsAreaSize": {
-    "x": 11200.0,
+    "x": 5500.0,
     "y": 900.0
   },
   "questTreeOffset": 100.0,
-  "appIDs": [],
+  "appIDs": [
+    "wireshark",
+    "maltego"
+  ],
   "personas": [
     {
       "personaID": "whitehat",

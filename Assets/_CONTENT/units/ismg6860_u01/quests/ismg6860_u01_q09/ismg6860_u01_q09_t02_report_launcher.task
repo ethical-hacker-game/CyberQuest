@@ -1,0 +1,44 @@
+{
+  "taskID": "ismg6860_u01_q09_t02_report_launcher",
+  "parentQuestID": "ismg6860_u01_q09",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket will also need a date for any hosting claim. Identify the view that keeps those observations.",
+      "taskInstructions": "In Terminal, run `netcraft --help` and read what each launcher option opens.",
+      "taskQuestion": "Which explicit launcher option opens the view with dated hosting observations?",
+      "taskCompleteText": "<b>Aisha:</b> Site Report is the route to Hosting History. We'll use it when we check the provider date.",
+      "answers": [
+        "netcraft search",
+        "netcraft report"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor also wants to say who hosted the site. Find the entry point we can use to put a date on that claim.",
+      "taskInstructions": "In Terminal, run `netcraft --help` and read what each launcher option opens.",
+      "taskQuestion": "Which explicit launcher option opens the view with dated hosting observations?",
+      "taskCompleteText": "<b>Shade:</b> Site Report gives us a place to check the provider claim against a date.",
+      "answers": [
+        "netcraft search",
+        "netcraft report"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should be able to see when a provider was observed. Find the view that can give them that date.",
+      "taskInstructions": "In Terminal, run `netcraft --help` and read what each launcher option opens.",
+      "taskQuestion": "Which explicit launcher option opens the view with dated hosting observations?",
+      "taskCompleteText": "<b>Riley:</b> Site Report is where we'll find the date to print beside a hosting observation.",
+      "answers": [
+        "netcraft search",
+        "netcraft report"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

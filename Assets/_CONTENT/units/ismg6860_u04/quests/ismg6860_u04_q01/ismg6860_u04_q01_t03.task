@@ -3,7 +3,7 @@
     {
       "persona": "Universal Persona Content",
       "taskMessage": "<b>Mara Voss:</b> We have the permission listing, but no file contents or access logs. Record what this evidence supports.",
-      "taskInstructions": "Use the listing and the <link=\"u04_file_permissions\"><u>file permissions</u></link> explanation. To view the evidence again, run <b>permcheck northbridge-docs</b> in the terminal.",
+      "taskInstructions": "Use the listing and the <link=\"u04_file_permissions\"><u>file permissions</u></link> explanation. To view the evidence again, run `permcheck northbridge-docs` in the terminal.",
       "taskQuestion": "Which conclusion is supported by the evidence?",
       "taskCompleteText": "<b>Mara Voss:</b> Correct. Record the excessive read permission and recommend restricting access to accounts that need it. Confirming what the file contains or who accessed it needs further authorized evidence.",
       "answers": [

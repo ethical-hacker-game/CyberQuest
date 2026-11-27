@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_q06_t02_authority",
+  "parentQuestID": "ismg6860_u01_q06",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "articleID": "u01_dns_authority_caches_and_history",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The engineer will ask whether that reply came from the zone's server. Find the evidence in the headers.",
+      "taskInstructions": "In Terminal, run `dig novasolutions.com NS` and `dig novasolutions.com A`. Compare the header flags and the SERVER lines. Read about an <link=\"u01_dns_authority_caches_and_history\"><u>authoritative answer</u></link> for the flag definitions.",
+      "taskQuestion": "Which response is authoritative, and what shows it?",
+      "taskCompleteText": "<b>Aisha:</b> I'll cite the NS reply as authoritative and put the recursive resolver on its own line.",
+      "answers": [
+        "The A response, because its header includes ra.",
+        "The NS response, because its record type is NS.",
+        "The NS response, because its header includes aa."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I can quote either reply, but the buyer will ask which one came from the authority for the zone.",
+      "taskInstructions": "In Terminal, run `dig novasolutions.com NS` and `dig novasolutions.com A`. Compare the header flags and the SERVER lines. Read about an <link=\"u01_dns_authority_caches_and_history\"><u>authoritative answer</u></link> for the flag definitions.",
+      "taskQuestion": "Which response is authoritative, and what shows it?",
+      "taskCompleteText": "<b>Shade:</b> The aa flag is the part I can cite. The address reply came through a resolver.",
+      "answers": [
+        "The A response, because its header includes ra.",
+        "The NS response, because its record type is NS.",
+        "The NS response, because its header includes aa."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Both replies look official on a screenshot. Give readers one field they can use to tell them apart.",
+      "taskInstructions": "In Terminal, run `dig novasolutions.com NS` and `dig novasolutions.com A`. Compare the header flags and the SERVER lines. Read about an <link=\"u01_dns_authority_caches_and_history\"><u>authoritative answer</u></link> for the flag definitions.",
+      "taskQuestion": "Which response is authoritative, and what shows it?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check aa in the NS header and find the responding server on its SERVER line.",
+      "answers": [
+        "The A response, because its header includes ra.",
+        "The NS response, because its record type is NS.",
+        "The NS response, because its header includes aa."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q26_t03_exposed_data_category",
+  "parentQuestID": "ismg6860_u01_q26",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs a description of the exposed fields. Keep individual entries out of the public summary.",
+      "taskInstructions": "Stay in <b>Preview</b> and identify the types of fields shown.\n\n<i>Paste closed? Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>.</i>",
+      "taskQuestion": "Which pair of fields is visible in the account entries?",
+      "taskCompleteText": "<b>Aisha:</b> Log account identifiers and roles as the exposed fields. Keep the source reference in the ticket.",
+      "answers": [
+        "Usernames and passwords",
+        "Email addresses and team names",
+        "Session identifiers and login times",
+        "Account identifiers and roles"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give the copy desk a short description of what was exposed. It can run without reproducing the rows.",
+      "taskInstructions": "Stay in <b>Preview</b> and identify the types of fields shown.\n\n<i>Paste closed? Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>.</i>",
+      "taskQuestion": "Which pair of fields is visible in the account entries?",
+      "taskCompleteText": "<b>Shade:</b> The copy desk can say the preview exposed account identifiers and roles.",
+      "answers": [
+        "Usernames and passwords",
+        "Email addresses and team names",
+        "Session identifiers and login times",
+        "Account identifiers and roles"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction needs the category of data people could see. Keep the account names out of the copy.",
+      "taskInstructions": "Stay in <b>Preview</b> and identify the types of fields shown.\n\n<i>Paste closed? Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>.</i>",
+      "taskQuestion": "Which pair of fields is visible in the account entries?",
+      "taskCompleteText": "<b>Riley:</b> We can describe the exposure as account identifiers and roles without repeating the entries.",
+      "answers": [
+        "Usernames and passwords",
+        "Email addresses and team names",
+        "Session identifiers and login times",
+        "Account identifiers and roles"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

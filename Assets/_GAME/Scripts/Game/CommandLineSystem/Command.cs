@@ -15,6 +15,10 @@ public class Command : IValidateContent
     public string action;
     public string actionInfo;
 
+    // Optional parameterized implementation and unit-local evidence file.
+    public string handler;
+    public string dataFile;
+
     /// <summary>
     /// Optional Lab skill ID. When set, the terminal verb stays locked until
     /// <see cref="SkillsManager.IsUnlocked"/> reports that skill as unlocked.
@@ -50,8 +54,11 @@ public class Command : IValidateContent
         if (errorSub.IsNullOrEmpty())
             issues.Add("Error subcommand is empty.");
 
-        if (subcommands.IsNullOrEmpty())
+        if (subcommands.IsNullOrEmpty() && string.IsNullOrEmpty(handler))
             issues.Add("<color=#ffb300>(possible issue) Command has no subcommands.</color>");
+
+        if (string.IsNullOrEmpty(handler) == false && string.IsNullOrWhiteSpace(dataFile))
+            issues.Add("Parameterized command data file is empty.");
 
         if (requiredSkillID.IsNullOrEmpty() == false
             && SkillsManager.GetSkillByID(requiredSkillID) == null)

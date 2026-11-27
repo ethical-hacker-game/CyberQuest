@@ -1,0 +1,39 @@
+{
+  "taskID": "ismg6860_u01_q38_t02_first_hop",
+  "parentQuestID": "ismg6860_u01_q38",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket also needs the first observed hop. Give the duty engineer the address from that row so they can check the entry against the trace.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_route_measurement\"><u>Reading a Route Measurement</u></link> in Cyberpedia.\n\nIn the game's <b>Terminal</b>, enter `tracert www.ctf.shadowtrace.net` to display the saved exercise. Find row <b>1</b> below the header and read the IPv4 address after the three time measurements.",
+      "taskQuestion": "What IPv4 address is listed at hop 1?",
+      "taskCompleteText": "<b>Aisha:</b> Row 1 lists `10.0.0.1` after the three timings. Put it in the first-hop field.",
+      "correctAnswers": [
+        "10.0.0.1"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We've quoted the address from the header. Now give me the address the desk can cite from the first numbered row.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_route_measurement\"><u>Reading a Route Measurement</u></link> in Cyberpedia.\n\nIn the game's <b>Terminal</b>, enter `tracert www.ctf.shadowtrace.net` to display the saved exercise. Find row <b>1</b> below the header and read the IPv4 address after the three time measurements.",
+      "taskQuestion": "What IPv4 address is listed at hop 1?",
+      "taskCompleteText": "<b>Shade:</b> The first row gives us `10.0.0.1`. Cite the row number with the address.",
+      "correctAnswers": [
+        "10.0.0.1"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Point readers to the first observation on the route. The row number will help them find it among the timings.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_route_measurement\"><u>Reading a Route Measurement</u></link> in Cyberpedia.\n\nIn the game's <b>Terminal</b>, enter `tracert www.ctf.shadowtrace.net` to display the saved exercise. Find row <b>1</b> below the header and read the IPv4 address after the three time measurements.",
+      "taskQuestion": "What IPv4 address is listed at hop 1?",
+      "taskCompleteText": "<b>Riley:</b> A reader can find `10.0.0.1` at the right end of row 1.",
+      "correctAnswers": [
+        "10.0.0.1"
+      ]
+    }
+  ],
+  "articleID": "u01_reading_a_route_measurement"
+}

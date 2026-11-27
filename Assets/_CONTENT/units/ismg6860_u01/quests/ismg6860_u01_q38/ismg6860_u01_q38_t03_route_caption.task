@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q38_t03_route_caption",
+  "parentQuestID": "ismg6860_u01_q38",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs a caption that assigns each address its observed role. The duty engineer should be able to check both fields against the same transcript.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `tracert www.ctf.shadowtrace.net` to display the saved exercise. Compare the address in row <b>1</b> with the header and final numbered row. An IPv4 address beginning with <b>10.</b> is in a private range.",
+      "taskQuestion": "Which caption correctly identifies the first hop and destination?",
+      "taskCompleteText": "<b>Aisha:</b> The private address `10.0.0.1` appears at hop 1. The trace header and the last row both give `198.51.100.42` as the destination.",
+      "answers": [
+        "Private first hop: 10.0.0.1. Destination: 198.51.100.42.",
+        "Private first hop: 172.16.0.1. Destination: 198.51.100.42.",
+        "Private first hop: 10.0.0.1. Destination: 198.51.100.40.",
+        "First hop: 198.51.100.42. Private destination: 10.0.0.1."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft describes the private address as the destination. Check which caption will stand when someone compares the first row with the header.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `tracert www.ctf.shadowtrace.net` to display the saved exercise. Compare the address in row <b>1</b> with the header and final numbered row. An IPv4 address beginning with <b>10.</b> is in a private range.",
+      "taskQuestion": "Which caption correctly identifies the first hop and destination?",
+      "taskCompleteText": "<b>Shade:</b> The caption can name `10.0.0.1` as the private first hop and cite `198.51.100.42` as the destination.",
+      "answers": [
+        "Private first hop: 172.16.0.1. Destination: 198.51.100.42.",
+        "First hop: 198.51.100.42. Private destination: 10.0.0.1.",
+        "Private first hop: 10.0.0.1. Destination: 198.51.100.42.",
+        "Private first hop: 10.0.0.1. Destination: 198.51.100.40."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers a caption that tells them which address comes from the first row and which identifies the target of the trace.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `tracert www.ctf.shadowtrace.net` to display the saved exercise. Compare the address in row <b>1</b> with the header and final numbered row. An IPv4 address beginning with <b>10.</b> is in a private range.",
+      "taskQuestion": "Which caption correctly identifies the first hop and destination?",
+      "taskCompleteText": "<b>Riley:</b> The first row shows the private address `10.0.0.1`. Readers can check the destination, `198.51.100.42`, in both the header and the last row.",
+      "answers": [
+        "Private first hop: 10.0.0.1. Destination: 198.51.100.40.",
+        "First hop: 198.51.100.42. Private destination: 10.0.0.1.",
+        "Private first hop: 172.16.0.1. Destination: 198.51.100.42.",
+        "Private first hop: 10.0.0.1. Destination: 198.51.100.42."
+      ],
+      "correctAnswer": 3
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

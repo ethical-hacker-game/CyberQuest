@@ -1,0 +1,39 @@
+{
+  "taskID": "ismg6860_u01_q04_t03_address",
+  "parentQuestID": "ismg6860_u01_q04",
+  "TaskType": "Input",
+  "articleID": "u01_address_allocation_and_shared_hosting",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket has room for an observed address. Check both hostnames before you enter it.",
+      "taskInstructions": "For background, read <link=\"u01_address_allocation_and_shared_hosting\"><u>Address Allocation and Shared Hosting</u></link> in Cyberpedia.\n\nIn ARTEX, compare the two A records in the Sessions worker. Choose Test assets, then Assets in the sidebar. Under Subdomains, open the `www.novasolutions.com` row and check its Record value against the worker’s Meridian Works entry.",
+      "taskQuestion": "Which IPv4 address occurs in both records?",
+      "taskCompleteText": "<b>Aisha:</b> Both A records give the engineer the same address to cite.",
+      "correctAnswers": [
+        "198.51.100.24"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Two companies at one address is the pitch. Show me the number that appears twice.",
+      "taskInstructions": "For background, read <link=\"u01_address_allocation_and_shared_hosting\"><u>Address Allocation and Shared Hosting</u></link> in Cyberpedia.\n\nIn ARTEX, compare the two A records in the Sessions worker. Choose Test assets, then Assets in the sidebar. Under Subdomains, open the `www.novasolutions.com` row and check its Record value against the worker’s Meridian Works entry.",
+      "taskQuestion": "Which IPv4 address occurs in both records?",
+      "taskCompleteText": "<b>Shade:</b> That number holds up in both rows. The ownership claim still needs a source.",
+      "correctAnswers": [
+        "198.51.100.24"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Let’s give readers the part of that headline they could check in the table.",
+      "taskInstructions": "For background, read <link=\"u01_address_allocation_and_shared_hosting\"><u>Address Allocation and Shared Hosting</u></link> in Cyberpedia.\n\nIn ARTEX, compare the two A records in the Sessions worker. Choose Test assets, then Assets in the sidebar. Under Subdomains, open the `www.novasolutions.com` row and check its Record value against the worker’s Meridian Works entry.",
+      "taskQuestion": "Which IPv4 address occurs in both records?",
+      "taskCompleteText": "<b>Riley:</b> We can put the shared address in the caption with the observation date.",
+      "correctAnswers": [
+        "198.51.100.24"
+      ]
+    }
+  ]
+}

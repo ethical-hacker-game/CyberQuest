@@ -122,10 +122,10 @@
         "attackerStepEvery": 5
       },
       "persona": "Whitehat Hacker",
-      "taskMessage": "<b>Dana Osei:</b> Trace only the relationship the logs establish: a svc_bridgeworks session on <b>FORGE-HIST01</b> sourced from 198.51.100.77. Treat the IKE, directory, SNMP, and VoIP observations as context unless a tested link connects them.",
+      "taskMessage": "<b>Dana Osei:</b> Trace only the relationship the logs establish: a svc_bridgeworks session on <b>FORGE-HIST01</b> sourced from `198.51.100.77`. Treat the IKE, directory, SNMP, and VoIP observations as context unless a tested link connects them.",
       "taskInstructions": "Trace the single evidence-backed route to the historian. Links marked as untested context cannot be traversed. Once you reach the target, cut the verified session path to isolate it.",
       "taskQuestion": "Trace and isolate the verified external-source session path.",
-      "taskCompleteText": "<b>Dana Osei:</b> The session record directly connects 198.51.100.77 to svc_bridgeworks on the historian. No multi-hop tunnel route was demonstrated."
+      "taskCompleteText": "<b>Dana Osei:</b> The session record directly connects `198.51.100.77` to svc_bridgeworks on the historian. No multi-hop tunnel route was demonstrated."
     },
     {
       "minigameType": "TraceIntruder",

@@ -3,7 +3,7 @@
     {
       "persona": "Universal Persona Content",
       "taskMessage": "<b>Asha Moreno:</b> Staff received a badge-lockout threat from <b>HV-Badge</b>. Its shortened <b>SMS link</b> hides the destination, so inspect it without entering any badge details.",
-      "taskInstructions": "Run <b>lantern preview sms</b> in the terminal. Open the reported URL in the browser.",
+      "taskInstructions": "Run `lantern preview sms` in the terminal. Open the reported URL in the browser.",
       "taskQuestion": "Open the smishing landing page staff were sent to.",
       "taskCompleteText": "<b>Asha Moreno:</b> The page imitates LanternPass, but its address is outside Harborview's services. Preserve that difference.",
       "correctAnswer": "lanternpass-alerts.com/alerts/revalidate.html"

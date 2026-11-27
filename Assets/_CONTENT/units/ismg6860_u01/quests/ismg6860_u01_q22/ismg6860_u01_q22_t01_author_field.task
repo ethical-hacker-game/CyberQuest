@@ -1,0 +1,38 @@
+{
+  "taskID": "ismg6860_u01_q22_t01_author_field",
+  "parentQuestID": "ismg6860_u01_q22",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Maltego cross-link belongs in the source notes. I need the exact Author value from the report for the evidence ticket.",
+      "taskInstructions": "Open the in-game Terminal and enter `exiftool annual_report_2023.pdf`. Read the <b>Author</b> line. If the file does not appear, check the underscores and the <b>.pdf</b> extension, then retry.",
+      "taskQuestion": "What name is recorded in the Author field?",
+      "taskCompleteText": "<b>Aisha:</b> Record John Doe under Author as a value displayed by ExifTool. Keep the verified identity field open.",
+      "correctAnswers": [
+        "John Doe"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The cross-link made the profile worth checking. See whose name the report actually carries before the editor writes a byline.",
+      "taskInstructions": "Open the in-game Terminal and enter `exiftool annual_report_2023.pdf`. Read the <b>Author</b> line. If the file does not appear, check the underscores and the <b>.pdf</b> extension, then retry.",
+      "taskQuestion": "What name is recorded in the Author field?",
+      "taskCompleteText": "<b>Shade:</b> John Doe is the name in the field. I still need a source before I put that name in print.",
+      "correctAnswers": [
+        "John Doe"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The profile comparison left the attribution open. Check the report privately before we decide what belongs in the correction.",
+      "taskInstructions": "Open the in-game Terminal and enter `exiftool annual_report_2023.pdf`. Read the <b>Author</b> line. If the file does not appear, check the underscores and the <b>.pdf</b> extension, then retry.",
+      "taskQuestion": "What name is recorded in the Author field?",
+      "taskCompleteText": "<b>Riley:</b> Keep the recorded value, John Doe, with the desk's source notes so we can review the claim without publishing the name.",
+      "correctAnswers": [
+        "John Doe"
+      ]
+    }
+  ]
+}

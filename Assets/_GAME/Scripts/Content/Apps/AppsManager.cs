@@ -53,10 +53,6 @@ public class AppsManager : GameSystemComponent
             return allAvailableScenarios;
         }
 
-        set 
-        { 
-            AvailableAppsScenarios = value; 
-        }
     }
 
     public AppCore GetAppByID(string appID)
@@ -127,19 +123,45 @@ public class AppsManager : GameSystemComponent
             return;
         }
 
-        if (AvailableAppsScenarios.ContainsKey(appID))
+        if (availableAppsScenarios.ContainsKey(appID))
         {
-            Debug.LogError($"App {appID} already has a scenario. Overwriting with {scenarioID}.");
+            Debug.LogError($"App {appID} already has a registered scenario.");
             return;
         }
 
-        if (GetAppScenarioByID(scenarioID) == null)
+        if (GetAppScenarioByID(scenarioID)?.appID != appID)
         {
             Debug.LogError($"Scenario with ID {scenarioID} does not exist. Cannot add to app {appID}.");
             return;
         }
 
-        AvailableAppsScenarios.Add(appID, scenarioID);
+        availableAppsScenarios.Add(appID, scenarioID);
+    }
+
+    public OpenAppStatus OpenStandaloneScenario(string scenarioID)
+    {
+        AppScenario scenario = GetAppScenarioByID(scenarioID);
+        if (scenario == null || !scenario.standalone || GetAppByID(scenario.appID) == null)
+            return OpenAppStatus.Error;
+
+        AppReferences opened = GetAppReferencesByAppID(scenario.appID);
+        // Quest-bound windows retain their current scenario and progress.
+        if (opened != null && opened.appScenario != null && !opened.appScenario.standalone)
+            return OpenAppStatus.Error;
+
+        availableAppsScenarios[scenario.appID] = scenarioID;
+        if (opened != null)
+        {
+            if (opened.info != null)
+                RemoveAppInfo(opened);
+            opened.appScenario = scenario;
+            opened.appWindow.SetupAppWindow(opened);
+            opened.appWindow.WindowFlexibilityComponent.MaximizeWindow();
+            AddAppInfo(opened);
+            return OpenAppStatus.AlreadyOpenedAddedScenario;
+        }
+
+        return OpenApp(scenario.appID);
     }
 
     public OpenAppStatus OpenApp(string appID)
@@ -223,7 +245,7 @@ public class AppsManager : GameSystemComponent
     {
         RemoveAppInfo(appReferences);
         openedApps.Remove(appReferences);
-        AvailableAppsScenarios.Remove(appReferences.appID);
+        availableAppsScenarios.Remove(appReferences.appID);
     }
 
     public AppReferences GetAppReferencesByAppID(string appID)

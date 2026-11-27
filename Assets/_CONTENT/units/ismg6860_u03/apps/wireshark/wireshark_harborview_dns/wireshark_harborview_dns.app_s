@@ -1,0 +1,111 @@
+{
+  "appID": "wireshark",
+  "scenarioID": "wireshark_harborview_dns",
+  "header": "Wireshark",
+  "extension": "png",
+  "size": {
+    "x": 900,
+    "y": 620
+  },
+  "margin": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 0
+  },
+  "stages": [
+    {
+      "stageID": "dns_reference",
+      "frames": [
+        {
+          "imageName": "dns_reference",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "dns_affected",
+          "linkPoistion": {
+            "x": 10,
+            "y": 538
+          },
+          "linkSize": {
+            "x": 140,
+            "y": 28
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "dns_affected",
+      "frames": [
+        {
+          "imageName": "dns_affected",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "dns_reference",
+          "linkPoistion": {
+            "x": 10,
+            "y": 538
+          },
+          "linkSize": {
+            "x": 140,
+            "y": 28
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "dns_comparison",
+          "linkPoistion": {
+            "x": 158,
+            "y": 538
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 28
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "dns_comparison",
+      "frames": [
+        {
+          "imageName": "dns_comparison",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "dns_reference",
+          "linkPoistion": {
+            "x": 10,
+            "y": 538
+          },
+          "linkSize": {
+            "x": 140,
+            "y": 28
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 158,
+            "y": 538
+          },
+          "linkSize": {
+            "x": 150,
+            "y": 28
+          }
+        }
+      ]
+    }
+  ]
+}

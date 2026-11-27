@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q04_t02_source",
+  "parentQuestID": "ismg6860_u01_q04",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Someone on the next shift will need to find the evidence behind this ticket.",
+      "taskInstructions": "In ARTEX choose Tasks → New task. Use the name <b>Nova Solutions DNS review</b> and the goal <b>Review the saved DNS snapshot and identify records outside novasolutions.com.</b> Link Nova Solutions, choose Create, then open the new row. In Sessions, open the worker and check its Read entry and direct host request count.",
+      "taskQuestion": "Where did the worker get the records?",
+      "taskCompleteText": "<b>Aisha:</b> I can point the next shift to the saved snapshot.",
+      "answers": [
+        "A live query sent to each host",
+        "The saved U01 DNS snapshot",
+        "A company ownership register"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> If Nova challenges the story, I need to know exactly what we looked at.",
+      "taskInstructions": "In ARTEX choose Tasks → New task. Use the name <b>Nova Solutions DNS review</b> and the goal <b>Review the saved DNS snapshot and identify records outside novasolutions.com.</b> Link Nova Solutions, choose Create, then open the new row. In Sessions, open the worker and check its Read entry and direct host request count.",
+      "taskQuestion": "Where did the worker get the records?",
+      "taskCompleteText": "<b>Shade:</b> The worker read a file. I can defend that description of the evidence.",
+      "answers": [
+        "A live query sent to each host",
+        "The saved U01 DNS snapshot",
+        "A company ownership register"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Our methods note needs to say how the desk obtained these records.",
+      "taskInstructions": "In ARTEX choose Tasks → New task. Use the name <b>Nova Solutions DNS review</b> and the goal <b>Review the saved DNS snapshot and identify records outside novasolutions.com.</b> Link Nova Solutions, choose Create, then open the new row. In Sessions, open the worker and check its Read entry and direct host request count.",
+      "taskQuestion": "Where did the worker get the records?",
+      "taskCompleteText": "<b>Riley:</b> We can tell readers that the worker read saved records and sent zero host requests.",
+      "answers": [
+        "A live query sent to each host",
+        "The saved U01 DNS snapshot",
+        "A company ownership register"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

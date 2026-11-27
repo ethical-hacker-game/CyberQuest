@@ -1,0 +1,41 @@
+{
+  "taskID": "ismg6860_u01_q04_t05_mail",
+  "parentQuestID": "ismg6860_u01_q04",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The engineer asked for the mail destination as a separate field on the ticket.",
+      "taskInstructions": "Open <b>Nova DNS snapshot — mail routing</b> in your inbox. In the MX row, read the destination after the preference number.",
+      "taskQuestion": "Which hostname receives mail for the domain?",
+      "taskCompleteText": "<b>Aisha:</b> The MX value supplies the hostname for the mail field.",
+      "correctAnswers": [
+        "mail.novasolutions.com"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk put the web address in the mail column. Check the routing record before this goes to copy.",
+      "taskInstructions": "Open <b>Nova DNS snapshot — mail routing</b> in your inbox. In the MX row, read the destination after the preference number.",
+      "taskQuestion": "Which hostname receives mail for the domain?",
+      "taskCompleteText": "<b>Shade:</b> I can label the mail route and keep the web address in its own row.",
+      "correctAnswers": [
+        "mail.novasolutions.com"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Our diagram needs a label for where Nova’s mail goes. Read the row that names the destination.",
+      "taskInstructions": "Open <b>Nova DNS snapshot — mail routing</b> in your inbox. In the MX row, read the destination after the preference number.",
+      "taskQuestion": "Which hostname receives mail for the domain?",
+      "taskCompleteText": "<b>Riley:</b> Readers can trace the mail label back to the MX row.",
+      "correctAnswers": [
+        "mail.novasolutions.com"
+      ]
+    }
+  ],
+  "mailsOnStart": [
+    "u01_nova_dns_snapshot"
+  ]
+}

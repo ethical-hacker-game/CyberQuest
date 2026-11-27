@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q07",
-  "cityIndex": 3685,
-  "questIconID": "quest_icon_dns_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q07_t01",
-    "ismg6860_u01_q07_t02",
-    "ismg6860_u01_q07_t03"
+    "ismg6860_u01_q07_t01_zone_name",
+    "ismg6860_u01_q07_t02_record_roles",
+    "ismg6860_u01_q07_t03_mail_destination"
   ],
-  "requiredQuestID": "ismg6860_u01_q06",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "DNS Footprint",
-      "questDescription": "DataSequence has requested a passive review of its public DNS relationships. Identify an externally hosted authoritative server, interpret the report within its evidentiary limits, and practice the difference between DNS inventory and network-path mapping.",
-      "questCompleteText": "<b>George:</b> You identified a public DNS dependency, treated provider and GeoIP data as clues rather than proof, and completed a separate path-mapping exercise without presenting its generated route as our real topology.",
-      "questCharacterID": "u01_george_wilkerson",
-      "appScenarioID": ""
+      "questName": "Read the Zone Summary",
+      "questDescription": "Use DNSRecon to give the duty engineer Nova's zone name, its mail destination and the record that describes zone administration.",
+      "questCompleteText": "<b>Aisha:</b> The ticket has Nova's zone, the mail destination from the MX row and the SOA reference. Next, we need a source and date for each finding we hand off.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Zone Summary",
+      "questDescription": "Use DNSRecon to back the chart's mail and zone administration labels with rows from the Nova report.",
+      "questCompleteText": "<b>Shade:</b> The chart has a row I can cite for each label. Before the buyer sees it, I want a source and date for every finding.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Zone Summary",
+      "questDescription": "Use DNSRecon to show readers which zone the report covers, where the record directs mail and which row describes zone administration.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the mail destination and zone administration in separate rows. Next, let's show how to trace a finding back to its source and date.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

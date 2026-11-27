@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q03_t04_scope",
+  "parentQuestID": "ismg6860_u01_q03",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> Here’s the commission I signed. We may review the supplied exhibits and run the desk’s simulations. Contacting anyone or testing an account requires separate authorization.",
+      "taskInstructions": "Compare the editor’s two requests with Samira’s commission. Decide what the desk can do today.",
+      "taskQuestion": "Where do we stop under this commission?",
+      "taskCompleteText": "<b>Samira:</b> I’ll hold both requests until we have separate authorization. We can prepare a first copy from the material already on the desk.",
+      "answers": [
+        "Review the exhibits and ask Nova for comment. Hold the account check.",
+        "Review the exhibits and test the account. Hold the request for comment.",
+        "Review the exhibits and use the desk’s simulations. Hold both new requests."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

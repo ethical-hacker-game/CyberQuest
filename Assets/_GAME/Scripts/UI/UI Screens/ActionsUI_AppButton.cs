@@ -10,19 +10,24 @@ public class ActionsUI_AppButton : MonoBehaviour
     [SerializeField] private TextMeshProUGUI labelTMP;
 
     private AppCore app;
+    private AppScenario scenario;
 
     private bool iconLoaded = false;
 
-    public void SetupButton(AppCore app)
+    public void SetupButton(AppCore app, AppScenario scenario = null)
     {
         this.app = app;
-        labelTMP.text = app.header;
+        this.scenario = scenario;
+        labelTMP.text = scenario == null ? app.header : $"{app.header}: {scenario.header}";
         LoadImage();
     }
 
     public void Click()
     {
-        AppsManager.Instance.OpenApp(app.appID);
+        if (scenario != null)
+            AppsManager.Instance.OpenStandaloneScenario(scenario.scenarioID);
+        else
+            AppsManager.Instance.OpenApp(app.appID);
     }
 
     private void OnEnable()

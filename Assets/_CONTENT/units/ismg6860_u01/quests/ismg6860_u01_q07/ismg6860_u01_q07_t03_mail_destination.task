@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q07_t03_mail_destination",
+  "parentQuestID": "ismg6860_u01_q07",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the engineer the destination listed for mail to the domain on the scope card.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. In the <b>MX</b> row for Nova, read the hostname after the preference number and before <b>TTL</b>. The desk's approved scope is `novasolutions.com`.",
+      "taskQuestion": "Which host should go in the mail destination field for that scope?",
+      "taskCompleteText": "<b>Aisha:</b> The MX row lists `mail.novasolutions.com` as Nova's mail destination. Include the record type in the ticket.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "mail.novasolutions.com",
+        "hostmaster.novasolutions.com"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I have room for one hostname under mail routing. Give me the one the report lists for the approved domain.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. In the <b>MX</b> row for Nova, read the hostname after the preference number and before <b>TTL</b>. The desk's approved scope is `novasolutions.com`.",
+      "taskQuestion": "Which host should go in the mail destination field for that scope?",
+      "taskCompleteText": "<b>Shade:</b> I can cite `mail.novasolutions.com` as the listed destination for Nova mail in this report.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "mail.novasolutions.com",
+        "hostmaster.novasolutions.com"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers a mail destination they can check against the record for the approved domain.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. In the <b>MX</b> row for Nova, read the hostname after the preference number and before <b>TTL</b>. The desk's approved scope is `novasolutions.com`.",
+      "taskQuestion": "Which host should go in the mail destination field for that scope?",
+      "taskCompleteText": "<b>Riley:</b> Readers can verify `mail.novasolutions.com` in the MX row for `novasolutions.com`.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "mail.novasolutions.com",
+        "hostmaster.novasolutions.com"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

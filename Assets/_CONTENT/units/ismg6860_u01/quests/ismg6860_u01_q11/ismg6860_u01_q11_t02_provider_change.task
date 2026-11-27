@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q11_t02_provider_change",
+  "parentQuestID": "ismg6860_u01_q11",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The draft says Nova changed hands. Check what the report can actually support before that goes in the ticket.",
+      "taskInstructions": "In <b>Hosting History</b>, compare both <b>Netblock Owner</b> entries and their <b>Last seen</b> dates.\n\n<i>Report closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Which conclusion do the two Hosting History rows support?",
+      "taskCompleteText": "<b>Aisha:</b> The rows support a change in observed hosting provider. The ticket can send that history to the duty engineer for verification.",
+      "answers": [
+        "Nova's corporate ownership changed between the two observations.",
+        "The two observations name different hosting providers for Nova.",
+        "Both providers hosted Nova on the later observation date."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants to run with a change in ownership. Read the row labels before we put that in print.",
+      "taskInstructions": "In <b>Hosting History</b>, compare both <b>Netblock Owner</b> entries and their <b>Last seen</b> dates.\n\n<i>Report closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Which conclusion do the two Hosting History rows support?",
+      "taskCompleteText": "<b>Shade:</b> The desk can defend a change in observed hosting provider. Leave corporate ownership unverified.",
+      "answers": [
+        "Nova's corporate ownership changed between the two observations.",
+        "The two observations name different hosting providers for Nova.",
+        "Both providers hosted Nova on the later observation date."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A provider's name is easy to mistake for the company behind the site. Check what each owner cell describes.",
+      "taskInstructions": "In <b>Hosting History</b>, compare both <b>Netblock Owner</b> entries and their <b>Last seen</b> dates.\n\n<i>Report closed? In Terminal, run `netcraft report`. In Site Report, enter `novasolutions.com` and select <b>Look up</b>.</i>",
+      "taskQuestion": "Which conclusion do the two Hosting History rows support?",
+      "taskCompleteText": "<b>Riley:</b> We can publish which providers appear on the two dates and leave the ownership of Nova unresolved.",
+      "answers": [
+        "Nova's corporate ownership changed between the two observations.",
+        "The two observations name different hosting providers for Nova.",
+        "Both providers hosted Nova on the later observation date."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

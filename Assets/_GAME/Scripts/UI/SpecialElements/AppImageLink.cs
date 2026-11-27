@@ -29,6 +29,9 @@ public class AppImageLink : MonoBehaviour
 
         if (requiresInput)
         {
+            inputField.lineType = link.multilineInput
+                ? TMP_InputField.LineType.MultiLineNewline
+                : TMP_InputField.LineType.SingleLine;
             inputField.placeholder.GetComponent<TextMeshProUGUI>().text = link.textToInput;
             backgroundText.SetText(link.textToInput);
             inputField.SetTextWithoutNotify("");
@@ -51,7 +54,13 @@ public class AppImageLink : MonoBehaviour
 
     public void InputText(string value)
     {
-        if(value != link.textToInput)
+        string expected = link.textToInput;
+        if (link.multilineInput)
+        {
+            value = value.Replace("\r\n", "\n").TrimEnd('\n');
+            expected = expected.Replace("\r\n", "\n").TrimEnd('\n');
+        }
+        if(value != expected)
             return;
 
         appImage.StartStage(link.nextStageID);

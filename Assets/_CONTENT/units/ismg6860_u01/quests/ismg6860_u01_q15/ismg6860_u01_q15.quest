@@ -1,26 +1,38 @@
 {
   "questID": "ismg6860_u01_q15",
-  "cityIndex": 4298,
-  "questIconID": "quest_icon_websitemirroring_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q15_t00_unlock_sitemirror",
-    "ismg6860_u01_q15_t01",
-    "ismg6860_u01_q15_t02"
+    "ismg6860_u01_q15_t01_baseline",
+    "ismg6860_u01_q15_t02_service_hours",
+    "ismg6860_u01_q15_t03_filter_target",
+    "ismg6860_u01_q15_t04_dated_correction"
   ],
-  "requiredQuestID": "ismg6860_u01_q14",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Site Mirror Audit",
-      "questDescription": "Kateryna Bondarenko authorizes a controlled mirror of GreenNet's public website. Complete the guided WinHTTrack run, then identify which type of finding would require urgent handling if it appeared in the collected pages. The completed run alone does not establish that sensitive files were exposed.",
-      "questCompleteText": "<b>Kateryna Bondarenko:</b> The guided mirror run finished. You identified the kind of backup that would require immediate review and credential rotation if found; the run has not established that GreenNet published one.",
-      "questCharacterID": "u01_kateryna_bondarenko",
-      "appScenarioID": "winhttrack_quest_15_1"
+      "questName": "Find the Change That Matters",
+      "questDescription": "Use WebSite-Watcher to document when Nova's published service desk hours changed and whether they changed again.",
+      "questCompleteText": "<b>Aisha:</b> The comparison puts the new hours on the November 2 capture. They held on November 3. Samira can use those dates when the desk reviews the wording.",
+      "questCharacterID": "u01_aisha_karim",
+      "appScenarioID": "websitewatcher_public_page"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Find the Change That Matters",
+      "questDescription": "Use WebSite-Watcher to pin down the change Nova's news page actually shows before the editor commits to a headline.",
+      "questCompleteText": "<b>Shade:</b> We can defend one change to the posted hours across the three captures. Samira has the comparison for the headline review.",
+      "questCharacterID": "u01_shade",
+      "appScenarioID": "websitewatcher_public_page"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Find the Change That Matters",
+      "questDescription": "Use WebSite-Watcher to give readers a dated comparison of Nova's service desk hours.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the longer hours on November 2 and see the same hours on November 3. Let's give Samira those two dates for the correction.",
+      "questCharacterID": "u01_riley_park",
+      "appScenarioID": "websitewatcher_public_page"
     }
   ]
 }

@@ -1,29 +1,34 @@
 {
   "questID": "ismg6860_u01_q27",
-  "cityIndex": 3153,
-  "questIconID": "quest_icon_phishing_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q27_t01",
-    "ismg6860_u01_q27_t02",
-    "ismg6860_u01_q27_t03",
-    "ismg6860_u01_q27_t04",
-    "ismg6860_u01_q27_t06_strength_forge",
-    "ismg6860_u01_q27_t05"
+    "ismg6860_u01_q27_t01_stated_purpose",
+    "ismg6860_u01_q27_t02_owner_response",
+    "ismg6860_u01_q27_t03_production_evidence"
   ],
-  "requiredQuestID": "ismg6860_u01_q26",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Phishing Recon",
-      "questDescription": "Marcus Hale is investigating messages that imitate SecureFund. Review the evidence for reused public details, a look-alike sender and login page, and domain-registration signals before recommending proportionate defenses.",
-      "questCompleteText": "You documented the message and domain indicators, treated the reported password entry as exposed, and recommended controls that reduce phishing risk without claiming to eliminate it.",
-      "questCharacterID": "u01_marcus_hale",
-      "appScenarioID": ""
+      "questName": "Assess the Repository Exhibit",
+      "questDescription": "Classify the NorthTec CodeNest repository and recommend how its owner should handle the possible exposure.",
+      "questCompleteText": "<b>Aisha:</b> The ticket lists the repository as a test exhibit and asks the owner to review the exposure. Production access is still unverified. Keep that evidence standard for the next exhibit, an archive index.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Assess the Repository Exhibit",
+      "questDescription": "Give the copy desk a defensible line about the NorthTec repository and a response the owner can act on.",
+      "questCompleteText": "<b>Shade:</b> The desk can print that CodeNest hosted a test exhibit. The owner gets the exposure question, and the break-in claim stays out. The next exhibit is an archive index.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Assess the Repository Exhibit",
+      "questDescription": "Explain what the NorthTec repository shows and how its owner can respond without publishing sensitive values.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the project description and the file list. The owner can review the exposure privately. Next, we'll use the same limits when we read an archive index.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

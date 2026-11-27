@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q13_t00_open_crawl_results",
+  "parentQuestID": "ismg6860_u01_q13",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The DNS chart keeps DataSequence's mail record in its own file. Before you run the Nova <link=\"u01_web_crawling_and_mirroring\"><u>crawl</u></link>, check where it can make requests.",
+      "actionType": "app_stage_completed",
+      "actionTag": "completed",
+      "taskInstructions": "Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps. In <b>Crawl a Site...</b>, enter `https://novasolutions.com/`. Check the external-site restriction under <b>Show options</b> → <b>Advanced Settings</b>, then select <b>Crawl</b>.\n\n<i>Results already open? Use <b>Crawling</b> → <b>Crawl a Site...</b> to run it again.</i>",
+      "taskQuestion": "Open the completed Nova public-site crawl.",
+      "taskCompleteText": "<b>Aisha:</b> The saved Nova crawl has finished. The results are ready to inspect."
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The chart keeps the DataSequence exhibit separate. Before I quote Nova's <link=\"u01_web_crawling_and_mirroring\"><u>crawl</u></link>, find out how far it goes.",
+      "actionType": "app_stage_completed",
+      "actionTag": "completed",
+      "taskInstructions": "Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps. In <b>Crawl a Site...</b>, enter `https://novasolutions.com/`. Check the external-site restriction under <b>Show options</b> → <b>Advanced Settings</b>, then select <b>Crawl</b>.\n\n<i>Results already open? Use <b>Crawling</b> → <b>Crawl a Site...</b> to run it again.</i>",
+      "taskQuestion": "Open the completed Nova public-site crawl.",
+      "taskCompleteText": "<b>Shade:</b> The saved Nova crawl has finished. The results are ready to inspect."
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> DataSequence's mail record has its own source. Readers should also be able to see where the Nova <link=\"u01_web_crawling_and_mirroring\"><u>crawl</u></link> stops.",
+      "actionType": "app_stage_completed",
+      "actionTag": "completed",
+      "taskInstructions": "Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps. In <b>Crawl a Site...</b>, enter `https://novasolutions.com/`. Check the external-site restriction under <b>Show options</b> → <b>Advanced Settings</b>, then select <b>Crawl</b>.\n\n<i>Results already open? Use <b>Crawling</b> → <b>Crawl a Site...</b> to run it again.</i>",
+      "taskQuestion": "Open the completed Nova public-site crawl.",
+      "taskCompleteText": "<b>Riley:</b> The saved Nova crawl has finished. The results are ready to inspect."
+    }
+  ]
+}

@@ -5,7 +5,7 @@
       "taskMessage": "<b>Dr. Mira Sen:</b> Every boundary in this engagement comes from written authorization. Asterlink approved one CIDR block for the first pass. Traffic outside it would be unauthorized and could create an incident.",
       "taskInstructions": "Open the scope sheet email and type the approved CIDR, including its prefix length.",
       "taskQuestion": "What CIDR range is authorized for the first scan?",
-      "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. 10.42.18.0/24 is the approved range for the first scan.",
+      "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. `10.42.18.0/24` is the approved range for the first scan.",
       "correctAnswers": [
         "10.42.18.0/24"
       ]

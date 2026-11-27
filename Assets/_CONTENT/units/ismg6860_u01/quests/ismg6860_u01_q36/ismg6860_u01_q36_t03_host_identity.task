@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q36_t03_host_identity",
+  "parentQuestID": "ismg6860_u01_q36",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> One device answered without a listed name. Check what identity information the ticket can support.",
+      "taskInstructions": "If the Zenmap result is already open, return to that window. Otherwise select <b>Zenmap: Local host discovery</b> in <b>Apps</b>. From a blank window, enter `192.168.56.0/29` in <b>Target</b> and choose <b>Profile → Ping scan</b>. In the simulated <b>Command</b> field, enter `nmap -sn -PR 192.168.56.0/29` and select <b>Scan</b> to replay the lab result. In the sidebar under <b>Hosts</b>, select `192.168.56.5` and open <b>Host Details</b>. Compare <b>Host Status</b>, <b>Addresses</b>, and <b>Hostnames</b>.",
+      "taskQuestion": "What can the desk establish about this host from those fields?",
+      "taskCompleteText": "<b>Aisha:</b> State is up and the address is recorded. The empty Hostnames section leaves ownership open. Use the asset inventory to verify an owner.",
+      "answers": [
+        "The host replied, and its owner remains unidentified.",
+        "The host replied, and the MAC identifies its owner.",
+        "The host replied, and the target range identifies its owner.",
+        "The host was offline because it had no hostname."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft puts a company name next to the unnamed address. See what the details actually identify.",
+      "taskInstructions": "If the Zenmap result is already open, return to that window. Otherwise select <b>Zenmap: Local host discovery</b> in <b>Apps</b>. From a blank window, enter `192.168.56.0/29` in <b>Target</b> and choose <b>Profile → Ping scan</b>. In the simulated <b>Command</b> field, enter `nmap -sn -PR 192.168.56.0/29` and select <b>Scan</b> to replay the lab result. In the sidebar under <b>Hosts</b>, select `192.168.56.5` and open <b>Host Details</b>. Compare <b>Host Status</b>, <b>Addresses</b>, and <b>Hostnames</b>.",
+      "taskQuestion": "What can the desk establish about this host from those fields?",
+      "taskCompleteText": "<b>Shade:</b> The lab result supports a responding address. Ownership stays open until a separate source establishes it.",
+      "answers": [
+        "The host replied, and the MAC identifies its owner.",
+        "The host replied, and its owner remains unidentified.",
+        "The host replied, and the target range identifies its owner.",
+        "The host was offline because it had no hostname."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check whether the exhibit gives readers enough information to name the owner of the last host.",
+      "taskInstructions": "If the Zenmap result is already open, return to that window. Otherwise select <b>Zenmap: Local host discovery</b> in <b>Apps</b>. From a blank window, enter `192.168.56.0/29` in <b>Target</b> and choose <b>Profile → Ping scan</b>. In the simulated <b>Command</b> field, enter `nmap -sn -PR 192.168.56.0/29` and select <b>Scan</b> to replay the lab result. In the sidebar under <b>Hosts</b>, select `192.168.56.5` and open <b>Host Details</b>. Compare <b>Host Status</b>, <b>Addresses</b>, and <b>Hostnames</b>.",
+      "taskQuestion": "What can the desk establish about this host from those fields?",
+      "taskCompleteText": "<b>Riley:</b> The status and address identify a reply in the exhibit. A missing hostname and a locally administered MAC leave the owner unknown.",
+      "answers": [
+        "The host replied, and the MAC identifies its owner.",
+        "The host replied, and the target range identifies its owner.",
+        "The host replied, and its owner remains unidentified.",
+        "The host was offline because it had no hostname."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

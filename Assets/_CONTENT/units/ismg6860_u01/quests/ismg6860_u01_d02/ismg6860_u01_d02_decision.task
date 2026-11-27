@@ -1,35 +1,34 @@
 {
+  "taskID": "ismg6860_u01_d02_decision",
+  "parentQuestID": "ismg6860_u01_d02",
+  "TaskType": "Decision",
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> The editor wants to say Nova <i>concealed</i> a change. WebSite-Watcher captured longer service desk hours on November 2 and the same hours on November 3. Those captures show what the page said. What should we do about the claim of intent?",
+      "taskInstructions": "Choose one editorial recommendation for the morning edition.",
+      "taskQuestion": "What should the desk do with the comparison?",
+      "taskCompleteText": "<b>Samira:</b> I've recorded your recommendation. Our evidence is the dated comparison of the published hours."
+    }
+  ],
   "decisions": [
     {
-      "decisionText": "Deliver the documented DNS findings privately to George and DataSequence for inventory review and remediation.",
+      "decisionText": "Ask Nova's site owner for a dated clarification through the desk.",
       "personaIndex": 0,
       "personaValueChange": 10
     },
     {
-      "decisionText": "Package the DNS inventory and sell it to an outside buyer for personal profit.",
+      "decisionText": "Hold the stronger wording until the desk can defend it under challenge.",
       "personaIndex": 1,
       "personaValueChange": 10
     },
     {
-      "decisionText": "Publish the complete DNS inventory publicly to pressure DataSequence into reviewing its exposure.",
+      "decisionText": "Release a redacted before-and-after comparison so readers can judge the change.",
       "personaIndex": 2,
       "personaValueChange": 10
     }
-  ],
-  "variants": [
-    {
-      "persona": "Universal Persona Content",
-      "taskMessage": "<b>Samira:</b> The passive DNS report organizes public records into a useful client inventory. Public availability does not remove our obligations to DataSequence, and the generated network trace was a learning exercise rather than verified company topology. We need to decide who receives the documented findings.",
-      "taskInstructions": "Choose how to distribute the DNS inventory. Consider the client’s authorization, the value added by correlating public records, and the harm that wider disclosure could create.",
-      "taskQuestion": "How will you handle DataSequence’s DNS findings?",
-      "taskCompleteText": "<b>Samira:</b> Your distribution decision has been recorded. The report remains an inventory of public DNS observations, not proof of compromise or a verified internal network map."
-    }
-  ],
-  "taskID": "ismg6860_u01_d02_decision",
-  "parentQuestID": "ismg6860_u01_d02",
-  "articleID": null,
-  "mailsOnStart": [],
-  "mailsOnEnd": [],
-  "universalPersonaContent": true,
-  "TaskType": "Decision"
+  ]
 }

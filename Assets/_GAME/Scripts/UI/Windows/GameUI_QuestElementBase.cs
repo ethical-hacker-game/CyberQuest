@@ -31,7 +31,8 @@ public class GameUI_QuestElementBase : MonoBehaviour
     {
         QuestRef = _questRef;
         TaskRef = _taskRef;
-        SetHeader(QuestRef.data.GetQuestNameWithProgress(_taskRef.taskID, QuestRef.info.persona));
+        SetQuestProgress(QuestRef.data.GetQuestProgress(_taskRef.taskID, QuestRef.info.persona));
+        SetHeader(QuestRef.data.GetQuestName(QuestRef.info.persona));
         SetIcon(QuestRef.data.GetIcon());
         DescriptionTMP.text = CyberpediaManager.FormatWithArticleLinks(_taskRef.data.GetTaskDescription());
         QuestionLineTMP.text = _taskRef.data.GetTaskQuestion();
@@ -61,6 +62,12 @@ public class GameUI_QuestElementBase : MonoBehaviour
     {
         uiElementsComponent.SetHeader(header);
     }
+
+    public void SetQuestProgress(string progress)
+    {
+        uiElementsComponent.SetQuestProgress(progress);
+    }
+
     public void SetIcon(Sprite icon)
     {
         uiElementsComponent.SetIcon(icon);
@@ -80,7 +87,7 @@ public class GameUI_QuestElementBase : MonoBehaviour
 
     public void SkipTask()
     {
-        if (PlayerController.Instance.ActiveTask != TaskRef)
+        if (PlayerController.Instance.ActiveTask != TaskRef || !TaskRef.data.CanSkip)
             return;
 
         string taskID = TaskRef.taskID;
@@ -148,9 +155,10 @@ public class GameUI_QuestElementBase : MonoBehaviour
             CompleteLabelTMP.text = labelText;
         }
 
+        bool canSkip = !questCompleted && TaskRef.data.CanSkip;
         for (int i = 0; i < SkipElements.Count; i++)
         {
-            SkipElements[i].SetActiveOptimized(!questCompleted);
+            SkipElements[i].SetActiveOptimized(canSkip);
         }
     }
 

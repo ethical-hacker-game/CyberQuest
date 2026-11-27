@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q16_t00_unlock_archivelens",
+  "parentQuestID": "ismg6860_u01_q16",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Samira has the dated Nova comparison. The editor has a second claim about missing files. Start a separate record for the GoalPost exhibit and prepare Archive Lens.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Archive Lens</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Archive Lens.",
+      "taskCompleteText": "<b>Aisha:</b> Archive Lens is ready. Pull the GoalPost capture for the record.",
+      "actionType": "skill_unlocked",
+      "actionTag": "archivelens"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We have dates for the Nova change. Now the editor says a missing file could never have been public. Get Archive Lens and pull Samira's GoalPost exhibit.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Archive Lens</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Archive Lens.",
+      "taskCompleteText": "<b>Shade:</b> Archive Lens is ready. Let's see what dates the archive can give us.",
+      "actionType": "skill_unlocked",
+      "actionTag": "archivelens"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The dates make the Nova comparison easy to follow. Samira has a GoalPost exhibit that can help readers understand what happens when a draft disappears from a site.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Archive Lens</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Archive Lens.",
+      "taskCompleteText": "<b>Riley:</b> Archive Lens is ready. We'll document what the archive preserved.",
+      "actionType": "skill_unlocked",
+      "actionTag": "archivelens"
+    }
+  ],
+  "requiredForProgress": true
+}

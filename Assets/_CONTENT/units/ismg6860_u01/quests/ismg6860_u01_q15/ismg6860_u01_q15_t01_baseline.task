@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q15_t01_baseline",
+  "parentQuestID": "ismg6860_u01_q15",
+  "TaskType": "Action",
+  "articleID": "u01_monitoring_public_changes",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The November 1 WinHTTrack log gives us six downloaded files. For the incident ticket, start a separate record with the first observation of Nova's news page.",
+      "taskInstructions": "For background, read <link=\"u01_monitoring_public_changes\"><u>Monitoring Public Changes</u></link> in Cyberpedia.\n\nOpen <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Check the initial timestamp. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison. To replay from an existing view, select <b>Reset</b> and repeat the sequence.",
+      "taskQuestion": "Open the November 1–2 comparison.",
+      "taskCompleteText": "<b>Aisha:</b> The comparison is open. Its baseline is November 1, 2026 at 09:00 UTC.",
+      "actionType": "app_stage_completed",
+      "actionTag": "comparison"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The November 1 WinHTTrack log counts six downloaded files. The headline needs a date for the page itself. Find the first check of Nova's news bookmark.",
+      "taskInstructions": "For background, read <link=\"u01_monitoring_public_changes\"><u>Monitoring Public Changes</u></link> in Cyberpedia.\n\nOpen <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Check the initial timestamp. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison. To replay from an existing view, select <b>Reset</b> and repeat the sequence.",
+      "taskQuestion": "Open the November 1–2 comparison.",
+      "taskCompleteText": "<b>Shade:</b> The comparison is open. Its baseline is November 1, 2026 at 09:00 UTC.",
+      "actionType": "app_stage_completed",
+      "actionTag": "comparison"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The November 1 WinHTTrack log lists six downloaded files. Now find the earliest version of Nova's news page in the bookmark so readers have a date to compare against.",
+      "taskInstructions": "For background, read <link=\"u01_monitoring_public_changes\"><u>Monitoring Public Changes</u></link> in Cyberpedia.\n\nOpen <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Check the initial timestamp. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison. To replay from an existing view, select <b>Reset</b> and repeat the sequence.",
+      "taskQuestion": "Open the November 1–2 comparison.",
+      "taskCompleteText": "<b>Riley:</b> The comparison is open. Its baseline is November 1, 2026 at 09:00 UTC.",
+      "actionType": "app_stage_completed",
+      "actionTag": "comparison"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "questID": "ismg6860_u01_unlock_redactionpreview",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_unlock_redactionpreview_t01_unlock",
+    "ismg6860_u01_unlock_redactionpreview_t02_review"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Preview the Sidebar",
+      "questDescription": "The privacy review needs a source trail and a public sidebar. Prepare a preview with both audiences in mind.",
+      "questCompleteText": "<b>Aisha:</b> Carry the public preview into the sidebar review and retain the internal reference.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Preview the Sidebar",
+      "questDescription": "The desk needs enough source detail to defend the story. Prepare a separate sidebar for publication.",
+      "questCompleteText": "<b>Shade:</b> The publication candidate is ready for the desk. Check its case labels before sign-off.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Preview the Sidebar",
+      "questDescription": "Readers can verify the employee's public role. Prepare a preview that keeps family material out of their copy.",
+      "questCompleteText": "<b>Riley:</b> Carry the redacted version into the sidebar and keep the role citation visible.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

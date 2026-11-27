@@ -2,10 +2,10 @@
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "taskMessage": "<b>Mara Voss:</b> Open NB-FIN-07 and identify its only Critical security issue.",
+      "taskMessage": "<b>Mara Voss:</b> Open `NB-FIN-07` and identify its only Critical security issue.",
       "taskInstructions": "In the <b>Security Issues</b> table, compare the Severity and Finding columns.",
       "taskQuestion": "What is the main host-based issue?",
-      "taskCompleteText": "<b>Mara Voss:</b> Correct. Three Critical security updates are missing from NB-FIN-07.",
+      "taskCompleteText": "<b>Mara Voss:</b> Correct. Three Critical security updates are missing from `NB-FIN-07`.",
       "answers": [
         "Missing critical patches",
         "Weak service permissions",
@@ -16,7 +16,7 @@
     },
     {
       "persona": "Blackhat Hacker",
-      "taskMessage": "<b>Felix Rane:</b> Open NB-FIN-07 and find the issue carrying the Critical severity badge.",
+      "taskMessage": "<b>Felix Rane:</b> Open `NB-FIN-07` and find the issue carrying the Critical severity badge.",
       "taskInstructions": "In the <b>Security Issues</b> table, compare the Severity and Finding columns.",
       "taskQuestion": "What is the main host-based issue?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. Missing Critical patches create the strongest immediate opening on this host.",
@@ -30,7 +30,7 @@
     },
     {
       "persona": "Hacktivist",
-      "taskMessage": "<b>Imani Vale:</b> Open NB-FIN-07 and identify the finding with the highest severity.",
+      "taskMessage": "<b>Imani Vale:</b> Open `NB-FIN-07` and identify the finding with the highest severity.",
       "taskInstructions": "In the <b>Security Issues</b> table, compare the Severity and Finding columns.",
       "taskQuestion": "What is the main host-based issue?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. Missing Critical patches are the most urgent issue on the finance endpoint.",

@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_unlock_scopeguard_t02_review",
+  "parentQuestID": "ismg6860_u01_unlock_scopeguard",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Check Meridian's row on the approved Nova scope card.",
+      "taskInstructions": "In <b>Terminal</b>, run `scope-guard nova` and inspect the saved case material. Review the authorized scope and stop conditions in <link=\"u01_ethical_reconnaissance\"><u>Ethical Reconnaissance</u></link>.",
+      "taskQuestion": "Which scope label belongs beside Meridian Works?",
+      "taskCompleteText": "<b>Aisha:</b> The chart has scope labels. Use it to qualify the reverse lookup.",
+      "answers": [
+        "Approved for Nova's review",
+        "Context only for the Nova review",
+        "Covered by a separate approval"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Read Meridian's label before the desk assigns it a role in the story.",
+      "taskInstructions": "In <b>Terminal</b>, run `scope-guard nova` and inspect the saved case material. Review the authorized scope and stop conditions in <link=\"u01_ethical_reconnaissance\"><u>Ethical Reconnaissance</u></link>.",
+      "taskQuestion": "Which scope label belongs beside Meridian Works?",
+      "taskCompleteText": "<b>Shade:</b> The shared address is still usable. Carry its scope label into the caption.",
+      "answers": [
+        "Approved for Nova's review",
+        "Context only for the Nova review",
+        "Covered by a separate approval"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check how the card keeps Meridian visible without widening the commission.",
+      "taskInstructions": "In <b>Terminal</b>, run `scope-guard nova` and inspect the saved case material. Review the authorized scope and stop conditions in <link=\"u01_ethical_reconnaissance\"><u>Ethical Reconnaissance</u></link>.",
+      "taskQuestion": "Which scope label belongs beside Meridian Works?",
+      "taskCompleteText": "<b>Riley:</b> The scope card shows why Meridian appears. Carry it into the reverse lookup.",
+      "answers": [
+        "Approved for Nova's review",
+        "Context only for the Nova review",
+        "Covered by a separate approval"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_ethical_reconnaissance"
+}

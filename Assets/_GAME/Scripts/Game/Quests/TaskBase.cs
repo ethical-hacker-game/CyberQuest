@@ -11,6 +11,8 @@ public abstract class TaskBase : IValidateContent
     [LockedField] public string parentQuestID;
     [JsonProperty] public abstract TASK_TYPE TaskType { get; }
     public string articleID;
+    public bool requiredForProgress;
+    [JsonIgnore] public bool CanSkip => !requiredForProgress && TaskType != TASK_TYPE.Decision;
     [UnityEngine.Tooltip("Learning points. Zero uses the default for this task type.")]
     public int points;
 

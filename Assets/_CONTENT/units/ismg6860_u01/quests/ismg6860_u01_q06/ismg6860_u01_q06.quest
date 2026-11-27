@@ -1,25 +1,34 @@
 {
   "questID": "ismg6860_u01_q06",
-  "cityIndex": 3694,
-  "questIconID": "quest_icon_webspidering_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q06_t01",
-    "ismg6860_u01_q06_t02"
+    "ismg6860_u01_q06_t01_name_server",
+    "ismg6860_u01_q06_t02_authority",
+    "ismg6860_u01_q06_t03_ttl"
   ],
-  "requiredQuestID": "ismg6860_u01_q05",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Web Spidering",
-      "questDescription": "Journalist Charisse Morgangood has authorized a controlled crawl using her name. Review the reported public entries, interpret the count carefully, and recommend controls that protect sensitive content instead of relying on indexing directives alone.",
-      "questCompleteText": "<b>Charisse:</b> You reported the crawl count without treating every result as sensitive or conclusive. Your recommendation protects the content itself through removal or authorization while reserving robots.txt for cooperative index management.",
-      "questCharacterID": "u01_charisse_morgangood",
-      "appScenarioID": ""
+      "questName": "Who Answered the Question?",
+      "questDescription": "The shared address goes in the ticket as a dated observation. Use dig to identify the name server, the resolver and the cache lifetime behind the DNS replies.",
+      "questCompleteText": "<b>Aisha:</b> The ticket has separate entries for the authoritative server and the resolver. Next, check which records explain mail routing and zone administration.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Who Answered the Question?",
+      "questDescription": "The shared-address caption is ready. Use dig to check the sources behind the DNS labels before the buyer sees the chart.",
+      "questCompleteText": "<b>Shade:</b> The chart now separates who publishes the zone records from who relayed the address. I still need records for mail routing and zone administration.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Who Answered the Question?",
+      "questDescription": "Readers have a dated shared-address caption. Use dig to give them enough detail to verify who answered and how long the address could be cached.",
+      "questCompleteText": "<b>Riley:</b> Readers can see who returned each reply. Next, give them a record they can cite for mail routing and another for zone administration.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

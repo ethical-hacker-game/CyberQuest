@@ -1,0 +1,38 @@
+{
+  "taskID": "ismg6860_u01_q04_t06_alias",
+  "parentQuestID": "ismg6860_u01_q04",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Support is the last entry on the ticket. I need the hostname the alias points to.",
+      "taskInstructions": "In ARTEX, finish the Meridian review with Out of scope. From the resulting inventory select Subdomains. Find `support.novasolutions.com`, check that its Record type is CNAME, and copy its Record value.",
+      "taskQuestion": "Which hostname is the target of the support alias?",
+      "taskCompleteText": "<b>Aisha:</b> I’ll label that hostname as a support dependency.",
+      "correctAnswers": [
+        "helpdesk.servicecloud.example"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> There’s another company-looking name in the support row. What does the record actually name?",
+      "taskInstructions": "In ARTEX, finish the Meridian review with Out of scope. From the resulting inventory select Subdomains. Find `support.novasolutions.com`, check that its Record type is CNAME, and copy its Record value.",
+      "taskQuestion": "Which hostname is the target of the support alias?",
+      "taskCompleteText": "<b>Shade:</b> That gives me an alias target. A claim about who owns the service would need another source.",
+      "correctAnswers": [
+        "helpdesk.servicecloud.example"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> For the diagram, follow the support alias one step. Where should its arrow end?",
+      "taskInstructions": "In ARTEX, finish the Meridian review with Out of scope. From the resulting inventory select Subdomains. Find `support.novasolutions.com`, check that its Record type is CNAME, and copy its Record value.",
+      "taskQuestion": "Which hostname is the target of the support alias?",
+      "taskCompleteText": "<b>Riley:</b> The arrow now shows exactly where the support name points.",
+      "correctAnswers": [
+        "helpdesk.servicecloud.example"
+      ]
+    }
+  ]
+}

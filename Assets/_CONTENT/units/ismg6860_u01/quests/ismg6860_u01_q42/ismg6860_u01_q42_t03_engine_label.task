@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q42_t03_engine_label",
+  "parentQuestID": "ismg6860_u01_q42",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_reviewing_automated_findings",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The model-list response supplies a compatibility field for the ticket. Check whether it identifies the software behind the API.",
+      "taskInstructions": "For background, read <link=\"u01_reviewing_automated_findings\"><u>Reviewing Automated Findings</u></link> in Cyberpedia.\n\nIn the AI-RECON terminal session, enter <b>evidence</b>, then <b>engine</b>. Read the explanation below the engine label. To reopen the case from the terminal prompt, run `ai-recon -t www.novasolutions.com`.",
+      "taskQuestion": "Which engine note is supported by the saved reply?",
+      "taskCompleteText": "<b>Aisha:</b> Record Unknown. Compatible implementations can share this format. Ask the service owner for a record that identifies the engine.",
+      "answers": [
+        "Unknown. Compatible engines can return this format.",
+        "OpenAI. The response follows its model-list format.",
+        "Nova's own engine. The model ID carries Nova's name.",
+        "Single-model engine. The reply lists one model."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We can print compatibility. The engine name is the part someone will challenge. Tell me what we can put in its place.",
+      "taskInstructions": "For background, read <link=\"u01_reviewing_automated_findings\"><u>Reviewing Automated Findings</u></link> in Cyberpedia.\n\nIn the AI-RECON terminal session, enter <b>evidence</b>, then <b>engine</b>. Read the explanation below the engine label. To reopen the case from the terminal prompt, run `ai-recon -t www.novasolutions.com`.",
+      "taskQuestion": "Which engine note is supported by the saved reply?",
+      "taskCompleteText": "<b>Shade:</b> Leave the engine unknown. Any engine name in the proof needs evidence beyond this shared reply format.",
+      "answers": [
+        "OpenAI. The response follows its model-list format.",
+        "Single-model engine. The reply lists one model.",
+        "Unknown. Compatible engines can return this format.",
+        "Nova's own engine. The model ID carries Nova's name."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can check the compatibility label against the model list. Give them an engine note that explains the gap in the record.",
+      "taskInstructions": "For background, read <link=\"u01_reviewing_automated_findings\"><u>Reviewing Automated Findings</u></link> in Cyberpedia.\n\nIn the AI-RECON terminal session, enter <b>evidence</b>, then <b>engine</b>. Read the explanation below the engine label. To reopen the case from the terminal prompt, run `ai-recon -t www.novasolutions.com`.",
+      "taskQuestion": "Which engine note is supported by the saved reply?",
+      "taskCompleteText": "<b>Riley:</b> Mark the engine unknown and say why. Different implementations can return the same kind of model list.",
+      "answers": [
+        "Nova's own engine. The model ID carries Nova's name.",
+        "Unknown. Compatible engines can return this format.",
+        "Single-model engine. The reply lists one model.",
+        "OpenAI. The response follows its model-list format."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

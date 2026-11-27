@@ -1,0 +1,202 @@
+{
+  "source": "commands/data/footprinting.json",
+  "sourceSha256": "5468555571b00f67d65bc22811465fb1450398bc0c7e7553e097542e6df6058c",
+  "zones": [
+    {
+      "domain": "novasolutions.com",
+      "organization": "Nova Solutions",
+      "observed": "2026-11-01",
+      "records": [
+        {
+          "owner": "novasolutions.com",
+          "type": "SOA",
+          "ttl": 300,
+          "value": "ns1.novasolutions.com hostmaster.novasolutions.com 2026110101 3600 900 1209600 300",
+          "preference": 0
+        },
+        {
+          "owner": "novasolutions.com",
+          "type": "NS",
+          "ttl": 86400,
+          "value": "ns1.novasolutions.com",
+          "preference": 0
+        },
+        {
+          "owner": "novasolutions.com",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.24",
+          "preference": 0
+        },
+        {
+          "owner": "novasolutions.com",
+          "type": "AAAA",
+          "ttl": 300,
+          "value": "2001:db8:10::24",
+          "preference": 0
+        },
+        {
+          "owner": "novasolutions.com",
+          "type": "MX",
+          "ttl": 300,
+          "value": "mail.novasolutions.com",
+          "preference": 10
+        },
+        {
+          "owner": "ns1.novasolutions.com",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.30",
+          "preference": 0
+        },
+        {
+          "owner": "mail.novasolutions.com",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.31",
+          "preference": 0
+        },
+        {
+          "owner": "www.novasolutions.com",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.24",
+          "preference": 0
+        },
+        {
+          "owner": "vpn.novasolutions.com",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.32",
+          "preference": 0
+        },
+        {
+          "owner": "support.novasolutions.com",
+          "type": "CNAME",
+          "ttl": 300,
+          "value": "helpdesk.servicecloud.example",
+          "preference": 0
+        }
+      ]
+    },
+    {
+      "domain": "meridianworks.example",
+      "organization": "Meridian Works",
+      "observed": "2026-11-01",
+      "records": [
+        {
+          "owner": "meridianworks.example",
+          "type": "SOA",
+          "ttl": 300,
+          "value": "ns1.meridianworks.example hostmaster.meridianworks.example 2026110101 3600 900 1209600 300",
+          "preference": 0
+        },
+        {
+          "owner": "meridianworks.example",
+          "type": "NS",
+          "ttl": 300,
+          "value": "ns1.meridianworks.example",
+          "preference": 0
+        },
+        {
+          "owner": "meridianworks.example",
+          "type": "MX",
+          "ttl": 300,
+          "value": "mail.meridianworks.example",
+          "preference": 20
+        },
+        {
+          "owner": "meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.24",
+          "preference": 0
+        },
+        {
+          "owner": "ns1.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "203.0.113.53",
+          "preference": 0
+        },
+        {
+          "owner": "mail.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "203.0.113.25",
+          "preference": 0
+        },
+        {
+          "owner": "www.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "198.51.100.24",
+          "preference": 0
+        },
+        {
+          "owner": "*.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "203.0.113.80",
+          "preference": 0
+        }
+      ]
+    },
+    {
+      "domain": "lab.meridianworks.example",
+      "organization": "Meridian Works",
+      "observed": "2026-11-01",
+      "records": [
+        {
+          "owner": "lab.meridianworks.example",
+          "type": "SOA",
+          "ttl": 300,
+          "value": "ns1.lab.meridianworks.example hostmaster.lab.meridianworks.example 2026110101 3600 900 1209600 300",
+          "preference": 0
+        },
+        {
+          "owner": "lab.meridianworks.example",
+          "type": "NS",
+          "ttl": 300,
+          "value": "ns1.lab.meridianworks.example",
+          "preference": 0
+        },
+        {
+          "owner": "lab.meridianworks.example",
+          "type": "MX",
+          "ttl": 300,
+          "value": "mail.lab.meridianworks.example",
+          "preference": 10
+        },
+        {
+          "owner": "lab.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "203.0.113.90",
+          "preference": 0
+        },
+        {
+          "owner": "ns1.lab.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "203.0.113.54",
+          "preference": 0
+        },
+        {
+          "owner": "mail.lab.meridianworks.example",
+          "type": "A",
+          "ttl": 300,
+          "value": "203.0.113.91",
+          "preference": 0
+        },
+        {
+          "owner": "www.lab.meridianworks.example",
+          "type": "AAAA",
+          "ttl": 300,
+          "value": "2001:db8:20::90",
+          "preference": 0
+        }
+      ]
+    }
+  ]
+}

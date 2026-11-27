@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q08_t01_collection_source",
+  "parentQuestID": "ismg6860_u01_q08",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The DNSRecon exhibit gave us Nova's mail destination and zone administration record. For the next ticket entry, tell me where the support hostname came from.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Find `support.novasolutions.com` under <b>Local run record</b> and read the first column of that row.",
+      "taskQuestion": "Which source supplied the support hostname in this run?",
+      "taskCompleteText": "<b>Aisha:</b> The support hostname came from certspotter. Put that source beside the hostname in the ticket.",
+      "answers": [
+        "crtsh",
+        "certspotter",
+        "novasolutions.com"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The DNSRecon exhibit gave me a mail destination and a zone administration record. Before I cite the support hostname, show me who supplied it.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Find `support.novasolutions.com` under <b>Local run record</b> and read the first column of that row.",
+      "taskQuestion": "Which source supplied the support hostname in this run?",
+      "taskCompleteText": "<b>Shade:</b> Certspotter supplied the support hostname. I can cite the provider listed in the row.",
+      "answers": [
+        "crtsh",
+        "certspotter",
+        "novasolutions.com"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The DNSRecon exhibit gave readers separate rows for mail routing and zone administration. Give them a source they can trace for the support hostname.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Find `support.novasolutions.com` under <b>Local run record</b> and read the first column of that row.",
+      "taskQuestion": "Which source supplied the support hostname in this run?",
+      "taskCompleteText": "<b>Riley:</b> The support row names certspotter. Readers can see where the observation came from.",
+      "answers": [
+        "crtsh",
+        "certspotter",
+        "novasolutions.com"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

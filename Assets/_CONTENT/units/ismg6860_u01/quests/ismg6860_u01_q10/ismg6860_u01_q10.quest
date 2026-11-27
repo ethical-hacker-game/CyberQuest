@@ -1,25 +1,34 @@
 {
   "questID": "ismg6860_u01_q10",
-  "cityIndex": 377,
-  "questIconID": "quest_icon_trainingacademy_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q10_t01",
-    "ismg6860_u01_q10_t02"
+    "ismg6860_u01_q10_t01_search_restriction",
+    "ismg6860_u01_q10_t02_nova_results",
+    "ismg6860_u01_q10_t03_chart_citation"
   ],
-  "requiredQuestID": "ismg6860_u01_q09",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Host Discovery Demo",
-      "questDescription": "Samira asks {player} to run an authorized Zenmap host-discovery check against the academy's sandbox target. Review the result, then distinguish evidence that a host responded from claims about its ports, services, vulnerabilities, ownership, or physical location.",
-      "questCompleteText": "<b>Samira:</b> You confirmed that the sandbox target responded to the approved discovery probe. Because this check did not scan ports or services, those remain unknown until a separately authorized assessment tests them.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": "zenmap_quest_10_1"
+      "questName": "Put a Hostname on the Chart",
+      "questDescription": "Check Nova's hostname index and give the duty engineer a source and observation date for the support entry.",
+      "questCompleteText": "<b>Aisha:</b> I'll cite Search DNS beside the support entry and keep the VPN hostname under its certificate source. Next, I need a dated hosting observation for the ticket.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Put a Hostname on the Chart",
+      "questDescription": "Check Nova's hostname index and write a caption the desk can defend before it prints the chart.",
+      "questCompleteText": "<b>Shade:</b> The desk can print the support entry with its index date. Keep the VPN citation with the certificate evidence. Next, find a date we can use for the hosting claim.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Put a Hostname on the Chart",
+      "questDescription": "Check Nova's hostname index and choose a chart label readers can trace to its source.",
+      "questCompleteText": "<b>Riley:</b> Readers can trace the support entry to Search DNS and the VPN entry to the certificate record. Next, we'll check what date belongs beside the hosting claim.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

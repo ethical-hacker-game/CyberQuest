@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q42_t02_api_compatibility",
+  "parentQuestID": "ismg6860_u01_q42",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The incident ticket needs one service label. Use what the duty engineer can verify from the saved model list.",
+      "taskInstructions": "In the AI-RECON terminal session, enter <b>evidence</b> and read the line below the JSON response. To reopen the case from the terminal prompt, run `ai-recon -t www.novasolutions.com`.",
+      "taskQuestion": "Which service classification does the response format support?",
+      "taskCompleteText": "<b>Aisha:</b> Record OpenAI-compatible API. Before we fill in the engine field, check what the record says about the implementation.",
+      "answers": [
+        "OpenAI-operated API",
+        "OpenAI-style chat completion",
+        "OpenAI-compatible API",
+        "OpenAI model download"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The proof needs a service label I can defend from the reply alone. Read the model list before we put a name on the service.",
+      "taskInstructions": "In the AI-RECON terminal session, enter <b>evidence</b> and read the line below the JSON response. To reopen the case from the terminal prompt, run `ai-recon -t www.novasolutions.com`.",
+      "taskQuestion": "Which service classification does the response format support?",
+      "taskCompleteText": "<b>Shade:</b> Compatibility holds up. The named engine is a separate claim. Check what the brief has for that.",
+      "answers": [
+        "OpenAI model download",
+        "OpenAI-compatible API",
+        "OpenAI-style chat completion",
+        "OpenAI-operated API"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader can check the shape of the reply. Give them a label that says what that format establishes.",
+      "taskInstructions": "In the AI-RECON terminal session, enter <b>evidence</b> and read the line below the JSON response. To reopen the case from the terminal prompt, run `ai-recon -t www.novasolutions.com`.",
+      "taskQuestion": "Which service classification does the response format support?",
+      "taskCompleteText": "<b>Riley:</b> OpenAI-compatible API describes the format readers can see. Now check how we should label the engine.",
+      "answers": [
+        "OpenAI-style chat completion",
+        "OpenAI-operated API",
+        "OpenAI model download",
+        "OpenAI-compatible API"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

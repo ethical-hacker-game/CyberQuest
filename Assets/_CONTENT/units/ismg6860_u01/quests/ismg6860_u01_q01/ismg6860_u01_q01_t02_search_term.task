@@ -1,0 +1,16 @@
+{
+  "taskID": "ismg6860_u01_q01_t02_search_term",
+  "parentQuestID": "ismg6860_u01_q01",
+  "TaskType": "Website",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> Find the original coverage so I can give the editor a source.",
+      "taskInstructions": "Open your browser and search CyberSearch for <b>George Wilkerson</b>. Open the GoalPost report on the impersonation incident and check the task with the article open.",
+      "taskQuestion": "Open the GoalPost report on the DataSequence incident.",
+      "taskCompleteText": "<b>Samira:</b> Now tell me which source the desk can cite.",
+      "correctAnswer": "goalpost.net/business/briefs/2025-06-09-impersonation-notice"
+    }
+  ]
+}

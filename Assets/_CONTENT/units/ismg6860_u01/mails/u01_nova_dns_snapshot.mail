@@ -1,0 +1,31 @@
+{
+  "mailID": "u01_nova_dns_snapshot",
+  "parentTaskID": "ismg6860_u01_q04_t05_mail",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "author": "Evidence Desk",
+      "subject": "Nova DNS snapshot — mail routing",
+      "shortSummary": "Saved DNS records for the Nova inventory.",
+      "body": "Here are the saved Nova records from November 1, 2026. Use the MX record to fill the mail-routing field in the inventory.\n\n<b>Owner / TTL / Type / Value</b>\nnovasolutions.com  300  A  198.51.100.24\nnovasolutions.com  300  MX  10  mail.novasolutions.com\nmail.novasolutions.com  300  A  198.51.100.31",
+      "attachements": []
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "author": "Evidence Desk",
+      "subject": "Nova DNS snapshot — mail routing",
+      "shortSummary": "Saved DNS records for the Nova inventory.",
+      "body": "Here are the saved Nova records from November 1, 2026. Use the MX record to fill the mail-routing field in the inventory.\n\n<b>Owner / TTL / Type / Value</b>\nnovasolutions.com  300  A  198.51.100.24\nnovasolutions.com  300  MX  10  mail.novasolutions.com\nmail.novasolutions.com  300  A  198.51.100.31",
+      "attachements": []
+    },
+    {
+      "persona": "Hacktivist",
+      "author": "Evidence Desk",
+      "subject": "Nova DNS snapshot — mail routing",
+      "shortSummary": "Saved DNS records for the Nova inventory.",
+      "body": "Here are the saved Nova records from November 1, 2026. Use the MX record to fill the mail-routing field in the inventory.\n\n<b>Owner / TTL / Type / Value</b>\nnovasolutions.com  300  A  198.51.100.24\nnovasolutions.com  300  MX  10  mail.novasolutions.com\nmail.novasolutions.com  300  A  198.51.100.31",
+      "attachements": []
+    }
+  ]
+}

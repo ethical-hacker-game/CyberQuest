@@ -5,7 +5,7 @@
   "extension": "png",
   "size": {
     "x": 800,
-    "y": 672
+    "y": 700
   },
   "margin": {
     "x": 71.0,
@@ -32,12 +32,12 @@
           "textToInput": "nmap -sn -PR",
           "nextStageID": "stage2",
           "linkPoistion": {
-            "x": 150.0,
-            "y": 91.0
+            "x": 150,
+            "y": 93
           },
           "linkSize": {
-            "x": 120.0,
-            "y": 20.0
+            "x": 500,
+            "y": 23
           }
         }
       ]
@@ -60,12 +60,12 @@
           "textToInput": "185.254.57.124",
           "nextStageID": "stage3",
           "linkPoistion": {
-            "x": 130.0,
-            "y": 63.0
+            "x": 126,
+            "y": 63
           },
           "linkSize": {
-            "x": 130.0,
-            "y": 20.0
+            "x": 178,
+            "y": 25
           }
         }
       ]
@@ -84,12 +84,12 @@
           "textToInput": "",
           "nextStageID": "stage4",
           "linkPoistion": {
-            "x": 555.0,
-            "y": 60.0
+            "x": 558,
+            "y": 64
           },
           "linkSize": {
-            "x": 40.0,
-            "y": 30.0
+            "x": 34,
+            "y": 23
           }
         }
       ]

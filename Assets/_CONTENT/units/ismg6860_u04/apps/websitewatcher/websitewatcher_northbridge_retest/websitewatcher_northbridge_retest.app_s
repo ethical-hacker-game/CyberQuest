@@ -1,0 +1,111 @@
+{
+  "appID": "websitewatcher",
+  "scenarioID": "websitewatcher_northbridge_retest",
+  "header": "WebSite-Watcher",
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 0
+  },
+  "stages": [
+    {
+      "stageID": "portal_baseline",
+      "frames": [
+        {
+          "imageName": "portal_baseline",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "portal_staging",
+          "linkPoistion": {
+            "x": 12,
+            "y": 43
+          },
+          "linkSize": {
+            "x": 180,
+            "y": 34
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "portal_staging",
+      "frames": [
+        {
+          "imageName": "portal_staging",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "portal_baseline",
+          "linkPoistion": {
+            "x": 12,
+            "y": 43
+          },
+          "linkSize": {
+            "x": 180,
+            "y": 34
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "portal_comparison",
+          "linkPoistion": {
+            "x": 200,
+            "y": 43
+          },
+          "linkSize": {
+            "x": 180,
+            "y": 34
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "portal_comparison",
+      "frames": [
+        {
+          "imageName": "portal_comparison",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "portal_baseline",
+          "linkPoistion": {
+            "x": 12,
+            "y": 43
+          },
+          "linkSize": {
+            "x": 180,
+            "y": 34
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 200,
+            "y": 43
+          },
+          "linkSize": {
+            "x": 180,
+            "y": 34
+          }
+        }
+      ]
+    }
+  ]
+}

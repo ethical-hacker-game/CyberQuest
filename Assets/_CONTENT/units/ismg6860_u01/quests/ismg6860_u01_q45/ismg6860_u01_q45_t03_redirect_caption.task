@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q45_t03_redirect_caption",
+  "parentQuestID": "ismg6860_u01_q45",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The duty engineer needs a destination they can verify and a clear record of what still needs an owner check.",
+      "taskInstructions": "In <b>Terminal</b>, run `curl -sI https://expose.freepress.org`. Read <b>Location</b> for the complete destination and <b>Date</b> for the observation date. Use the recorded headers to evaluate each claim.",
+      "taskQuestion": "Which caption is supported by the July 14, 2025 response?",
+      "taskCompleteText": "<b>Aisha:</b> The headers record the full destination. Identifying who configured the redirect needs separate evidence.",
+      "answers": [
+        "Redirect to https://expose-login.freepress-check.com/login. Configuration responsibility is unresolved.",
+        "Redirect to https://expose-login.freepress-check.com/login. FreePress configured the redirect.",
+        "Redirect to https://expose-login.freepress-check.com. Configuration responsibility is unresolved.",
+        "Redirect to https://expose.freepress.org/login. The destination operator configured the redirect."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants to name whoever set up the redirect. Pick the caption I can defend from the captured headers.",
+      "taskInstructions": "In <b>Terminal</b>, run `curl -sI https://expose.freepress.org`. Read <b>Location</b> for the complete destination and <b>Date</b> for the observation date. Use the recorded headers to evaluate each claim.",
+      "taskQuestion": "Which caption is supported by the July 14, 2025 response?",
+      "taskCompleteText": "<b>Shade:</b> Keep the full destination in the proof. Naming whoever set it up takes another source.",
+      "answers": [
+        "Redirect to https://expose-login.freepress-check.com/login. FreePress configured the redirect.",
+        "Redirect to https://expose-login.freepress-check.com/login. Configuration responsibility is unresolved.",
+        "Redirect to https://expose.freepress.org/login. The destination operator configured the redirect.",
+        "Redirect to https://expose-login.freepress-check.com. Configuration responsibility is unresolved."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader should be able to match our caption to the header line and see which question still needs an answer.",
+      "taskInstructions": "In <b>Terminal</b>, run `curl -sI https://expose.freepress.org`. Read <b>Location</b> for the complete destination and <b>Date</b> for the observation date. Use the recorded headers to evaluate each claim.",
+      "taskQuestion": "Which caption is supported by the July 14, 2025 response?",
+      "taskCompleteText": "<b>Riley:</b> Readers can verify the full destination from Location. The caption leaves responsibility open.",
+      "answers": [
+        "Redirect to https://expose-login.freepress-check.com. Configuration responsibility is unresolved.",
+        "Redirect to https://expose.freepress.org/login. The destination operator configured the redirect.",
+        "Redirect to https://expose-login.freepress-check.com/login. FreePress configured the redirect.",
+        "Redirect to https://expose-login.freepress-check.com/login. Configuration responsibility is unresolved."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

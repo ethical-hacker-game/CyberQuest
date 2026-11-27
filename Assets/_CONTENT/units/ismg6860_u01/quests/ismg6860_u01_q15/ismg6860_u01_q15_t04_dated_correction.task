@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q15_t04_dated_correction",
+  "parentQuestID": "ismg6860_u01_q15",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Test the counter filter before relying on the result. The dated check should tell the duty engineer whether there is another schedule change to record.",
+      "taskInstructions": "From the comparison, select <b>Bookmark properties</b> > <b>Manual text filter</b> > <b>Test filter</b>. Confirm the preview keeps the hours. Select <b>OK</b> > <b>Check selected</b> and read the November 3 result.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison. Then apply the filter and run the November 3 check.",
+      "taskQuestion": "Which statement belongs in the correction after the November 3 check?",
+      "taskCompleteText": "<b>Aisha:</b> The November 3 result shows the counter at 1291 and the same hours as November 2.",
+      "answers": [
+        "Nova returned to its November 1 schedule on November 3.",
+        "The counter rose again on November 3 and the November 2 hours still held.",
+        "Nova expanded its service desk hours again on November 3.",
+        "The November 3 observation shows that the counter and hours both stayed fixed."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Check the next observation with the counter filtered. The editor is waiting to hear whether we have another schedule change to print.",
+      "taskInstructions": "From the comparison, select <b>Bookmark properties</b> > <b>Manual text filter</b> > <b>Test filter</b>. Confirm the preview keeps the hours. Select <b>OK</b> > <b>Check selected</b> and read the November 3 result.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison. Then apply the filter and run the November 3 check.",
+      "taskQuestion": "Which statement belongs in the correction after the November 3 check?",
+      "taskCompleteText": "<b>Shade:</b> The counter rose to 1291. The posted schedule still reads Monday-Saturday, 08:00-18:00 UTC.",
+      "answers": [
+        "Nova returned to its November 1 schedule on November 3.",
+        "The counter rose again on November 3 and the November 2 hours still held.",
+        "Nova expanded its service desk hours again on November 3.",
+        "The November 3 observation shows that the counter and hours both stayed fixed."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check the filter preview and then the latest result. Readers need to know how long the new schedule held in the observations we have.",
+      "taskInstructions": "From the comparison, select <b>Bookmark properties</b> > <b>Manual text filter</b> > <b>Test filter</b>. Confirm the preview keeps the hours. Select <b>OK</b> > <b>Check selected</b> and read the November 3 result.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison. Then apply the filter and run the November 3 check.",
+      "taskQuestion": "Which statement belongs in the correction after the November 3 check?",
+      "taskCompleteText": "<b>Riley:</b> The November 3 capture still shows Monday-Saturday, 08:00-18:00 UTC. Only the counter moved.",
+      "answers": [
+        "Nova returned to its November 1 schedule on November 3.",
+        "The counter rose again on November 3 and the November 2 hours still held.",
+        "Nova expanded its service desk hours again on November 3.",
+        "The November 3 observation shows that the counter and hours both stayed fixed."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

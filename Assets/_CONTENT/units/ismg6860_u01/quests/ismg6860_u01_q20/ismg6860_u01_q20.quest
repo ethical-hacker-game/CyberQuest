@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q20",
-  "cityIndex": 3132,
-  "questIconID": "quest_icon_dns_2",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q20_t01",
-    "ismg6860_u01_q20_t02",
-    "ismg6860_u01_q20_t03"
+    "ismg6860_u01_q20_t01_transfer_summary",
+    "ismg6860_u01_q20_t02_mirror_scope",
+    "ismg6860_u01_q20_t03_archive_response"
   ],
-  "requiredQuestID": "ismg6860_u01_q19",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "DNS Recon",
-      "questDescription": "Brandon asks you to investigate NovaSolutions' DNS records while his team examines unexplained traffic spikes. First complete a network-path exercise, then compare authoritative and recursive DNS replies and identify a /24 that contains two observed addresses. These observations do not establish the cause of the spikes or ownership of the full range.",
-      "questCompleteText": "<b>Brandon:</b> You completed the path exercise, distinguished an authoritative DNS reply, and grouped two observed addresses within the same /24. We still need traffic logs and asset records to connect those clues to the spikes.",
-      "questCharacterID": "u01_brandon_greeves",
-      "appScenarioID": ""
+      "questName": "Read the Transfer Receipt",
+      "questDescription": "Use wget to document what NorthTec's mirror saved. Compare its scope with the Nova mirror and prepare an owner handoff for the archived draft.",
+      "questCompleteText": "<b>Aisha:</b> The ticket has two scoped transfer counts and a separate owner action for the GoalPost draft. Next, check which public cross-links support the name in the draft.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Transfer Receipt",
+      "questDescription": "Check which mirroring figures the desk can defend, then settle what the editor should do about the archived draft.",
+      "questCompleteText": "<b>Shade:</b> I can defend both mirror counts with their own sources. Before a name goes in the copy, check the evidence that links it to the story.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Transfer Receipt",
+      "questDescription": "Use wget to explain what the NorthTec copy contains, then choose how to handle the archived draft without circulating it.",
+      "questCompleteText": "<b>Riley:</b> The caption now gives each count its source. Keep the captured draft in the restricted record while we check whether its public cross-links support the name.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

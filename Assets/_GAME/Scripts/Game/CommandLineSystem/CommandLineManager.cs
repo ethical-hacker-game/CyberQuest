@@ -72,6 +72,12 @@ public class CommandLineManager : GameSystemComponent
         if (TryGetLockedMessage(command, out string lockedMessage))
             return (lockedMessage, null);
 
+        if (command.isTool && command.command == AiReconTerminal.CommandName)
+            return AiReconTerminal.Start(commandElements, command);
+
+        if (string.IsNullOrEmpty(command.handler) == false)
+            return (FootprintingCommands.Execute(commandText, command), null);
+
         if (commandElements.Length == 1)
         {
             ExecuteAction(command.action, command.actionInfo);
@@ -102,6 +108,9 @@ public class CommandLineManager : GameSystemComponent
 
         if (TryGetLockedMessage(baseCommand, out string lockedMessage))
             return (lockedMessage, baseCommand);
+
+        if (baseCommand is AiReconTerminal.Session session)
+            return session.Execute(commandText.Trim());
 
         for (int i = 0; i < baseCommand.subcommands.Count; i++)
         {

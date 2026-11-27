@@ -10,6 +10,7 @@ namespace MainMenu
     public class UnitsUI_Button : MonoBehaviour
     {
         [SerializeField] private SpotButtonManager buttonManager;
+        [SerializeField] private TextMeshProUGUI titleText;
         [Space]
         [SerializeField] private string unlockedText = "Select Unit";
         [SerializeField] private string lockedText = "Locked";
@@ -26,6 +27,7 @@ namespace MainMenu
             grayscaleUI = GetComponent<GrayscaleUI>();
 
             buttonManager.SetTitle(unit.unitName);
+            titleText.SetText(unit.unitName);
 
             Sprite picture = unit.GetPicture();
 

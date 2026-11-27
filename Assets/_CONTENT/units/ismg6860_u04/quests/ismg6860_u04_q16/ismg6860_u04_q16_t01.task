@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Mara Voss:</b> Identify the confirmed host condition that could increase the privileges of an assumed low-privilege foothold.",
-      "taskInstructions": "Run <b>languard audit services</b>. Compare the Finding and Impact lines for NB-FIN-07.",
+      "taskInstructions": "Run `languard audit services`. Compare the Finding and Impact lines for `NB-FIN-07`.",
       "taskQuestion": "Which finding supports privilege escalation risk?",
       "taskCompleteText": "<b>Mara Voss:</b> Correct. Non-admin write access to a local service can create a privilege-escalation condition.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> Find the local host condition that could let limited access gain stronger privileges.",
-      "taskInstructions": "Run <b>languard audit services</b>. Compare the Finding and Impact lines for NB-FIN-07.",
+      "taskInstructions": "Run `languard audit services`. Compare the Finding and Impact lines for `NB-FIN-07`.",
       "taskQuestion": "Which finding supports privilege escalation risk?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. A service writable by non-admin accounts creates the escalation opportunity.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> Identify the host condition that could increase the impact of an initial low-privilege compromise.",
-      "taskInstructions": "Run <b>languard audit services</b>. Compare the Finding and Impact lines for NB-FIN-07.",
+      "taskInstructions": "Run `languard audit services`. Compare the Finding and Impact lines for `NB-FIN-07`.",
       "taskQuestion": "Which finding supports privilege escalation risk?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. Weak service permissions can let a limited compromise affect more of the host.",
       "answers": [

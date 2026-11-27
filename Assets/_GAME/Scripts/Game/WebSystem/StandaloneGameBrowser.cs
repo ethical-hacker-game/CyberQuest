@@ -14,9 +14,13 @@ public class StandaloneGameBrowser : MonoBehaviour, IGameBrowser
 
     private WebBrowserClient browserClient;
     private string currentUrl = "";
+    private string pendingUrl;
     private bool initialized = false;
 
-    public bool CanGoBack => true;
+    private bool IsConnected => initialized && !browserClient.HasDisposed &&
+                                browserClient.ReadySignalReceived && browserClient.IsConnected;
+
+    public bool CanGoBack => IsConnected;
     public string CurrentUrl => currentUrl;
 
     public void Initialize(GameBrowserContext context)
@@ -31,6 +35,7 @@ public class StandaloneGameBrowser : MonoBehaviour, IGameBrowser
         browserClient.OnUrlChanged += HandleUrlChanged;
         browserClient.OnLoadStart += HandleLoadStarted;
         browserClient.OnLoadFinish += HandleLoadFinished;
+        browserClient.OnClientConnected += LoadPendingUrl;
 
         browserView.gameObject.SetActiveOptimized(true);
         initialized = true;
@@ -41,12 +46,13 @@ public class StandaloneGameBrowser : MonoBehaviour, IGameBrowser
         if (initialized == false)
             return;
 
-        browserClient.LoadUrl(url);
+        pendingUrl = url;
+        LoadPendingUrl();
     }
 
     public void GoBack()
     {
-        if (initialized == false)
+        if (!IsConnected)
             return;
 
         browserClient.GoBack();
@@ -54,7 +60,7 @@ public class StandaloneGameBrowser : MonoBehaviour, IGameBrowser
 
     public void Reload()
     {
-        if (initialized == false)
+        if (!IsConnected)
             return;
 
         browserClient.Refresh();
@@ -77,16 +83,16 @@ public class StandaloneGameBrowser : MonoBehaviour, IGameBrowser
 
     public void SetBounds(Rect screenRect)
     {
-        if (initialized == false)
+        if (!initialized || browserClient.HasDisposed)
             return;
 
-        uint width = (uint)screenRect.width;
-        uint height = (uint)screenRect.height;
-
-        if (width == 0 || height == 0)
+        if (!(screenRect.width >= 1 && screenRect.height >= 1))
             return;
 
-        browserClient.Resize(new Resolution(width, height));
+        int limit = SystemInfo.maxTextureSize;
+        uint width = (uint)Mathf.RoundToInt(Mathf.Min(screenRect.width, limit));
+        uint height = (uint)Mathf.RoundToInt(Mathf.Min(screenRect.height, limit));
+        browserClient.RequestResize(new Resolution(width, height));
     }
 
     public void Dispose()
@@ -97,7 +103,18 @@ public class StandaloneGameBrowser : MonoBehaviour, IGameBrowser
         browserClient.OnUrlChanged -= HandleUrlChanged;
         browserClient.OnLoadStart -= HandleLoadStarted;
         browserClient.OnLoadFinish -= HandleLoadFinished;
+        browserClient.OnClientConnected -= LoadPendingUrl;
+        pendingUrl = null;
         initialized = false;
+    }
+
+    private void LoadPendingUrl()
+    {
+        if (!IsConnected || pendingUrl == null)
+            return;
+
+        browserClient.LoadUrl(pendingUrl);
+        pendingUrl = null;
     }
 
     private void HandleUrlChanged(string url)

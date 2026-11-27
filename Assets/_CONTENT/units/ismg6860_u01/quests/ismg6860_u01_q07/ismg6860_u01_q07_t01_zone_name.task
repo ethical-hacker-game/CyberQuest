@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q07_t01_zone_name",
+  "parentQuestID": "ismg6860_u01_q07",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The dig exhibit distinguishes Nova's name server from the recursive resolver. Put the zone itself at the top of the engineer's inventory.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. Check the heading that starts with <b>Performing std enumeration for</b> and compare it with the names in the record rows.",
+      "taskQuestion": "Which name identifies the zone covered by this report?",
+      "taskCompleteText": "<b>Aisha:</b> `novasolutions.com` is the zone under review. The rows below the heading describe records tied to that zone.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "mail.novasolutions.com",
+        "novasolutions.com"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The dig exhibit tells us who answered. Check the name that belongs at the top of the zone chart before I show it to the buyer.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. Check the heading that starts with <b>Performing std enumeration for</b> and compare it with the names in the record rows.",
+      "taskQuestion": "Which name identifies the zone covered by this report?",
+      "taskCompleteText": "<b>Shade:</b> The heading puts this chart under `novasolutions.com`. Now check what the individual rows can tell us.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "mail.novasolutions.com",
+        "novasolutions.com"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The dig exhibit separates the name server from the resolver. Give readers the zone name so they know what this report covers.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. Check the heading that starts with <b>Performing std enumeration for</b> and compare it with the names in the record rows.",
+      "taskQuestion": "Which name identifies the zone covered by this report?",
+      "taskCompleteText": "<b>Riley:</b> Readers can match `novasolutions.com` to the report heading and see which zone the exhibit covers.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "mail.novasolutions.com",
+        "novasolutions.com"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

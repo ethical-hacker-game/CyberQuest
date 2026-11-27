@@ -1,0 +1,296 @@
+{
+  "appID": "ai_recon",
+  "scenarioID": "ai_recon_identify_service",
+  "header": "Identify an AI Service",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 600
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "www.novasolutions.com",
+          "multilineInput": false,
+          "nextStageID": "target",
+          "linkPoistion": {
+            "x": 48.0,
+            "y": 131.0
+          },
+          "linkSize": {
+            "x": 474.0,
+            "y": 46.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "target",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "target",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 830.0,
+            "y": 22.0
+          },
+          "linkSize": {
+            "x": 142.0,
+            "y": 38.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "ready",
+          "linkPoistion": {
+            "x": 546.0,
+            "y": 131.0
+          },
+          "linkSize": {
+            "x": 212.0,
+            "y": 46.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "ready",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "ready",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 830.0,
+            "y": 22.0
+          },
+          "linkSize": {
+            "x": 142.0,
+            "y": 38.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "run_results",
+          "linkPoistion": {
+            "x": 782.0,
+            "y": 131.0
+          },
+          "linkSize": {
+            "x": 170.0,
+            "y": 46.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "run_results",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "running",
+          "delayMs": 950
+        },
+        {
+          "imageName": "results_pending",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 830.0,
+            "y": 22.0
+          },
+          "linkSize": {
+            "x": 142.0,
+            "y": 38.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "evidence",
+          "linkPoistion": {
+            "x": 48.0,
+            "y": 373.0
+          },
+          "linkSize": {
+            "x": 904.0,
+            "y": 52.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "results",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "results",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 830.0,
+            "y": 22.0
+          },
+          "linkSize": {
+            "x": 142.0,
+            "y": 38.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "evidence",
+          "linkPoistion": {
+            "x": 48.0,
+            "y": 373.0
+          },
+          "linkSize": {
+            "x": 904.0,
+            "y": 52.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "engine",
+          "linkPoistion": {
+            "x": 48.0,
+            "y": 442.0
+          },
+          "linkSize": {
+            "x": 904.0,
+            "y": 52.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "evidence",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "evidence",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 830.0,
+            "y": 22.0
+          },
+          "linkSize": {
+            "x": 142.0,
+            "y": 38.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "results",
+          "linkPoistion": {
+            "x": 744.0,
+            "y": 267.0
+          },
+          "linkSize": {
+            "x": 208.0,
+            "y": 40.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "engine",
+      "customHeader": "AI-RECON",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "engine",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 830.0,
+            "y": 22.0
+          },
+          "linkSize": {
+            "x": 142.0,
+            "y": 38.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "results",
+          "linkPoistion": {
+            "x": 744.0,
+            "y": 267.0
+          },
+          "linkSize": {
+            "x": 208.0,
+            "y": 40.0
+          }
+        }
+      ]
+    }
+  ]
+}

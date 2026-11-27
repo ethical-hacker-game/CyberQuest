@@ -1,0 +1,32 @@
+{
+  "questID": "ismg6860_u01_unlock_sitemirror",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_unlock_sitemirror_t01_unlock"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Prepare the Public Copy",
+      "questDescription": "The inventory records nine internal results. Set up a local copy so the engineer can see which resources were saved.",
+      "questCompleteText": "<b>Aisha:</b> Open WinHTTrack and confirm the mirror stays within its approved scope.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Prepare the Public Copy",
+      "questDescription": "The crawl gives us a list. Equip the site copier so we can defend the number of files the desk actually has.",
+      "questCompleteText": "<b>Shade:</b> The mirror is ready to review. Check the saved files and their exclusions.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Prepare the Public Copy",
+      "questDescription": "We can cite the public crawl. Prepare a local copy so readers can tell which material was preserved.",
+      "questCompleteText": "<b>Riley:</b> Use WinHTTrack to show what was saved from the approved public pages.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

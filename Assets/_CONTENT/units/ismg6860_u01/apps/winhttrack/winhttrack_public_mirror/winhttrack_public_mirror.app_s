@@ -1,0 +1,938 @@
+{
+  "appID": "winhttrack",
+  "scenarioID": "winhttrack_public_mirror",
+  "header": "Public Website Mirror",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 900,
+    "y": 620
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "welcome",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "welcome",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "project_name",
+          "linkPoistion": {
+            "x": 680.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "project_name",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "project_name",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "NovaPublicMirror",
+          "multilineInput": false,
+          "nextStageID": "project_destination",
+          "linkPoistion": {
+            "x": 390.0,
+            "y": 64.0
+          },
+          "linkSize": {
+            "x": 470.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 588.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "project_destination",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "project_destination",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "action",
+          "linkPoistion": {
+            "x": 680.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "destination",
+          "linkPoistion": {
+            "x": 865.0,
+            "y": 482.0
+          },
+          "linkSize": {
+            "x": 24.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "project_name",
+          "linkPoistion": {
+            "x": 588.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "destination",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "destination",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "project_destination",
+          "linkPoistion": {
+            "x": 625.0,
+            "y": 480.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 27.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "action",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "action",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "target_input",
+          "linkPoistion": {
+            "x": 350.0,
+            "y": 132.0
+          },
+          "linkSize": {
+            "x": 510.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "target_input",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "target_input",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "https://novasolutions.com/",
+          "multilineInput": false,
+          "nextStageID": "target_ready",
+          "linkPoistion": {
+            "x": 210.0,
+            "y": 212.0
+          },
+          "linkSize": {
+            "x": 650.0,
+            "y": 260.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "target_ready",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "target_ready",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "limits",
+          "linkPoistion": {
+            "x": 700.0,
+            "y": 492.0
+          },
+          "linkSize": {
+            "x": 160.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "project_destination",
+          "linkPoistion": {
+            "x": 588.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "limits",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "limits",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "3",
+          "multilineInput": false,
+          "nextStageID": "limits_set",
+          "linkPoistion": {
+            "x": 600.0,
+            "y": 184.0
+          },
+          "linkSize": {
+            "x": 80.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "limits_set",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "limits_set",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "rules",
+          "linkPoistion": {
+            "x": 291,
+            "y": 130
+          },
+          "linkSize": {
+            "x": 89,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "rules",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "rules",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "+novasolutions.com/* -*/downloads/*.zip -partners.example/*",
+          "multilineInput": false,
+          "nextStageID": "rules_set",
+          "linkPoistion": {
+            "x": 250.0,
+            "y": 280.0
+          },
+          "linkSize": {
+            "x": 550.0,
+            "y": 110.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "rules_set",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "rules_set",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "summary",
+          "linkPoistion": {
+            "x": 610.0,
+            "y": 480.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "limits_set",
+          "linkPoistion": {
+            "x": 380,
+            "y": 130
+          },
+          "linkSize": {
+            "x": 60,
+            "y": 27
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "summary",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "summary",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 680.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "limits_set",
+          "linkPoistion": {
+            "x": 700.0,
+            "y": 492.0
+          },
+          "linkSize": {
+            "x": 160.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "start",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "progress",
+          "linkPoistion": {
+            "x": 680.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "summary",
+          "linkPoistion": {
+            "x": 588.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "progress",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "transferring",
+          "delayMs": 1200
+        },
+        {
+          "imageName": "progress",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 680.0,
+            "y": 568.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "complete",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "complete",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "log",
+          "linkPoistion": {
+            "x": 210.0,
+            "y": 461.0
+          },
+          "linkSize": {
+            "x": 185.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "local_index",
+          "linkPoistion": {
+            "x": 210.0,
+            "y": 501.0
+          },
+          "linkSize": {
+            "x": 185.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "welcome",
+          "linkPoistion": {
+            "x": 10.0,
+            "y": 548.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "log",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "log",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 790.0,
+            "y": 13.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "local_index",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "local_index",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_home",
+          "linkPoistion": {
+            "x": 45.0,
+            "y": 165.0
+          },
+          "linkSize": {
+            "x": 400.0,
+            "y": 36.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 855.0,
+            "y": 4.0
+          },
+          "linkSize": {
+            "x": 35.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "mirror_home",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "mirror_home",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_about",
+          "linkPoistion": {
+            "x": 38,
+            "y": 318
+          },
+          "linkSize": {
+            "x": 68,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_resources",
+          "linkPoistion": {
+            "x": 193,
+            "y": 318
+          },
+          "linkSize": {
+            "x": 124,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "local_index",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 30.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 855.0,
+            "y": 4.0
+          },
+          "linkSize": {
+            "x": 35.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "mirror_about",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "mirror_about",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_resources",
+          "linkPoistion": {
+            "x": 148,
+            "y": 396
+          },
+          "linkSize": {
+            "x": 124,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_home",
+          "linkPoistion": {
+            "x": 38,
+            "y": 396
+          },
+          "linkSize": {
+            "x": 47,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_home",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 30.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 855.0,
+            "y": 4.0
+          },
+          "linkSize": {
+            "x": 35.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "mirror_resources",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "mirror_resources",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "winhttrack_public_mirror__document",
+          "linkPoistion": {
+            "x": 38,
+            "y": 239
+          },
+          "linkSize": {
+            "x": 212,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_home",
+          "linkPoistion": {
+            "x": 38,
+            "y": 509
+          },
+          "linkSize": {
+            "x": 47,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_home",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 30.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 855.0,
+            "y": 4.0
+          },
+          "linkSize": {
+            "x": 35.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "winhttrack_public_mirror__document",
+      "customHeader": "",
+      "frames": [
+        {
+          "imageName": "document",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "mirror_resources",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 30.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "complete",
+          "linkPoistion": {
+            "x": 855.0,
+            "y": 4.0
+          },
+          "linkSize": {
+            "x": 35.0,
+            "y": 25.0
+          }
+        }
+      ]
+    }
+  ]
+}

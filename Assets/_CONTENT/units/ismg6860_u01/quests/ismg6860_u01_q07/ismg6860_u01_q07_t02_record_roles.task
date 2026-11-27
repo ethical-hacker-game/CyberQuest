@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_q07_t02_record_roles",
+  "parentQuestID": "ismg6860_u01_q07",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "articleID": "u01_dns_intelligence",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs separate labels for mail delivery and zone administration. Use the DNS record roles to check the two rows before assigning them.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. Compare the record types and values in the <b>MX</b> and <b>SOA</b> rows.",
+      "taskQuestion": "How should the two records be labeled in the chart?",
+      "taskCompleteText": "<b>Aisha:</b> MX belongs under mail routing. SOA carries the zone's administrative information, including its serial number.",
+      "answers": [
+        "MX: mail routing. SOA: zone administration.",
+        "MX: mail routing. SOA: name server list.",
+        "MX: host alias. SOA: zone administration."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I need to defend both labels on this chart. Check the DNS record roles before you tell me what the rows support.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. Compare the record types and values in the <b>MX</b> and <b>SOA</b> rows.",
+      "taskQuestion": "How should the two records be labeled in the chart?",
+      "taskCompleteText": "<b>Shade:</b> The MX row supports the mail label. The SOA row supports the zone administration label.",
+      "answers": [
+        "MX: mail routing. SOA: zone administration.",
+        "MX: mail routing. SOA: name server list.",
+        "MX: host alias. SOA: zone administration."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader should be able to follow both entries back to the report. Use the DNS record roles to check what each row describes.",
+      "taskInstructions": "In Terminal, run `dnsrecon -d novasolutions.com -t std`. Compare the record types and values in the <b>MX</b> and <b>SOA</b> rows.",
+      "taskQuestion": "How should the two records be labeled in the chart?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check mail routing in MX and zone administration in SOA. The serial number belongs to the SOA row.",
+      "answers": [
+        "MX: mail routing. SOA: zone administration.",
+        "MX: mail routing. SOA: name server list.",
+        "MX: host alias. SOA: zone administration."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

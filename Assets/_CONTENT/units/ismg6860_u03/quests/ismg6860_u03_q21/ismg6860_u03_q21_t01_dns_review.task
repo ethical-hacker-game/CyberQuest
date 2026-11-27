@@ -1,0 +1,38 @@
+{
+  "parentQuestID": "ismg6860_u03_q21",
+  "articleID": null,
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": false,
+  "taskID": "ismg6860_u03_q21_t01_dns_review",
+  "TaskType": "Action",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Asha Moreno:</b> Harborview IT sent saved DNS responses from the affected phones and independent resolvers. Compare them before I route the DNS finding.",
+      "taskInstructions": "Open <b>Wireshark</b> from Apps. Review the <b>Affected capture</b>, then select <b>Compare responses</b>.",
+      "taskQuestion": "Compare the saved DNS responses.",
+      "taskCompleteText": "<b>Asha Moreno:</b> The comparison is ready. Record the answer the affected phones received.",
+      "actionType": "app_stage_changed",
+      "actionTag": "dns_comparison"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Felix Rane:</b> Harborview IT preserved the affected-client response and the reference captures. Compare the actual answers for the same hostname.",
+      "taskInstructions": "Open <b>Wireshark</b> from Apps. Review the <b>Affected capture</b>, then select <b>Compare responses</b>.",
+      "taskQuestion": "Compare the saved DNS responses.",
+      "taskCompleteText": "<b>Felix Rane:</b> The comparison is ready. Record the affected-client answer.",
+      "actionType": "app_stage_changed",
+      "actionTag": "dns_comparison"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Imani Vale:</b> Harborview IT supplied redacted DNS captures. Check the reference and affected answers before we describe this to staff.",
+      "taskInstructions": "Open <b>Wireshark</b> from Apps. Review the <b>Affected capture</b>, then select <b>Compare responses</b>.",
+      "taskQuestion": "Compare the saved DNS responses.",
+      "taskCompleteText": "<b>Imani Vale:</b> The comparison is ready. Record the affected-client answer for IT.",
+      "actionType": "app_stage_changed",
+      "actionTag": "dns_comparison"
+    }
+  ]
+}

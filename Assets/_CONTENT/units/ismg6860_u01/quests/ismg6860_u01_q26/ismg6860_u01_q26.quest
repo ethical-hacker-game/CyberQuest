@@ -1,28 +1,34 @@
 {
   "questID": "ismg6860_u01_q26",
-  "cityIndex": 6155,
-  "questIconID": "quest_icon_waybackmachine_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q26_t01",
-    "ismg6860_u01_q26_t01b_unlock_archivelens",
-    "ismg6860_u01_q26_t02",
-    "ismg6860_u01_q26_t03",
-    "ismg6860_u01_q26_t04"
+    "ismg6860_u01_q26_t01_reference_exhibit",
+    "ismg6860_u01_q26_t02_scope_of_evidence",
+    "ismg6860_u01_q26_t03_exposed_data_category"
   ],
-  "requiredQuestID": "ismg6860_u01_q25",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Archive Exposure",
-      "questDescription": "<b>Mara Kent:</b> Our published angles keep appearing in a rival's feed. We have no evidence of a breach, so first check whether an older public copy could explain the timing. Then recommend a proportionate response to any exposed draft you find.",
-      "questCompleteText": "<b>Mara Kent:</b> A GoalPost draft appeared in a dated archive snapshot. That confirms the archive captured the page; it does not show who viewed it or explain how it reached the rival. Recommend that the authorized owner request removal and review publication controls.",
-      "questCharacterID": "u01_mara_kent",
-      "appScenarioID": ""
+      "questName": "Classify the Exposed List",
+      "questDescription": "Classify the data visible in the NorthTec PastebinX exhibit for the incident ticket.",
+      "questCompleteText": "<b>Aisha:</b> The NorthTec ticket records a public account list and the exposed fields. Next, review the separate repository exhibit.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Classify the Exposed List",
+      "questDescription": "Check which claim the PastebinX source supports and give the copy desk a description of the exposed fields.",
+      "questCompleteText": "<b>Shade:</b> The desk has a source and a defensible line about the NorthTec list. The next exhibit is a separate repository.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Classify the Exposed List",
+      "questDescription": "Use the PastebinX exhibit to describe the NorthTec exposure without repeating individual entries.",
+      "questCompleteText": "<b>Riley:</b> The correction can describe what the NorthTec paste exposed. Next, check what the repository exhibit adds.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

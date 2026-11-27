@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_q06_t03_ttl",
+  "parentQuestID": "ismg6860_u01_q06",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_dns_authority_caches_and_history",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The engineer needs the cache value from the address reply to interpret a later lookup.",
+      "taskInstructions": "For background, read <link=\"u01_dns_authority_caches_and_history\"><u>DNS Authority, Caches and History</u></link> in Cyberpedia.\n\nIn Terminal, run `dig novasolutions.com A`. For DNS time to live, read the number between the domain name and <b>IN A</b> in ANSWER SECTION.",
+      "taskQuestion": "What remaining cache lifetime does the A reply show?",
+      "taskCompleteText": "<b>Aisha:</b> The ticket now records 300 seconds as the remaining TTL in this reply.",
+      "answers": [
+        "53 seconds",
+        "300 seconds",
+        "86,400 seconds"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Before I put the address under the chart, check how long the resolver can keep that answer.",
+      "taskInstructions": "For background, read <link=\"u01_dns_authority_caches_and_history\"><u>DNS Authority, Caches and History</u></link> in Cyberpedia.\n\nIn Terminal, run `dig novasolutions.com A`. For DNS time to live, read the number between the domain name and <b>IN A</b> in ANSWER SECTION.",
+      "taskQuestion": "What remaining cache lifetime does the A reply show?",
+      "taskCompleteText": "<b>Shade:</b> I'll keep the 300-second TTL with the captured reply.",
+      "answers": [
+        "53 seconds",
+        "300 seconds",
+        "86,400 seconds"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader may check the address later and see a different result. Record the cache value from our reply.",
+      "taskInstructions": "For background, read <link=\"u01_dns_authority_caches_and_history\"><u>DNS Authority, Caches and History</u></link> in Cyberpedia.\n\nIn Terminal, run `dig novasolutions.com A`. For DNS time to live, read the number between the domain name and <b>IN A</b> in ANSWER SECTION.",
+      "taskQuestion": "What remaining cache lifetime does the A reply show?",
+      "taskCompleteText": "<b>Riley:</b> I'll include the 300-second TTL with the reply so readers can interpret the observation.",
+      "answers": [
+        "53 seconds",
+        "300 seconds",
+        "86,400 seconds"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

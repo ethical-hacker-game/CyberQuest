@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q44_t03_report_correction",
+  "parentQuestID": "ismg6860_u01_q44",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> I need one correction for the incident ticket. Keep the observation dates and check what the records establish about ownership.",
+      "taskInstructions": "In <b>Evidence register</b>, compare the dates for <b>E-02</b> and <b>E-03</b> and read <b>Assessment limits</b>. Use <b>Report summary</b> to match each entry to its provider.\n\n<i>Register closed? In the approved workspace, select <b>Export Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.\n\nWorkspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>Hosting history</b>. In <b>Hosting observations</b>, select <b>Review the generated claim</b> → <b>Classify as historical</b> → <b>Prepare Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.</i>",
+      "taskQuestion": "Which correction does the evidence register support?",
+      "taskCompleteText": "<b>Aisha:</b> File both dated observations and leave current ownership unresolved.",
+      "answers": [
+        "Aspen was observed on 2025-08-19 and Ridgeway on 2026-11-01. Ridgeway is the current owner.",
+        "Aspen was observed on 2026-11-01 and Ridgeway on 2025-08-19. Current ownership is unresolved.",
+        "Aspen was observed on 2025-08-19 and Ridgeway on 2026-11-01. Current ownership is unresolved.",
+        "Ridgeway was observed on 2026-11-01. The DNS snapshot establishes Ridgeway as the current owner."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give the copy editor a replacement for that provider line. The proof has to survive a check against both source records.",
+      "taskInstructions": "In <b>Evidence register</b>, compare the dates for <b>E-02</b> and <b>E-03</b> and read <b>Assessment limits</b>. Use <b>Report summary</b> to match each entry to its provider.\n\n<i>Register closed? In the approved workspace, select <b>Export Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.\n\nWorkspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>Hosting history</b>. In <b>Hosting observations</b>, select <b>Review the generated claim</b> → <b>Classify as historical</b> → <b>Prepare Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.</i>",
+      "taskQuestion": "Which correction does the evidence register support?",
+      "taskCompleteText": "<b>Shade:</b> Use both dates in the proof. Leave the current owner out until the desk has a source for that claim.",
+      "answers": [
+        "Aspen was observed on 2025-08-19 and Ridgeway on 2026-11-01. Ridgeway is the current owner.",
+        "Aspen was observed on 2026-11-01 and Ridgeway on 2025-08-19. Current ownership is unresolved.",
+        "Ridgeway was observed on 2026-11-01. The DNS snapshot establishes Ridgeway as the current owner.",
+        "Aspen was observed on 2025-08-19 and Ridgeway on 2026-11-01. Current ownership is unresolved."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Choose wording that lets readers verify both observations and see where the ownership question stands.",
+      "taskInstructions": "In <b>Evidence register</b>, compare the dates for <b>E-02</b> and <b>E-03</b> and read <b>Assessment limits</b>. Use <b>Report summary</b> to match each entry to its provider.\n\n<i>Register closed? In the approved workspace, select <b>Export Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.\n\nWorkspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>Hosting history</b>. In <b>Hosting observations</b>, select <b>Review the generated claim</b> → <b>Classify as historical</b> → <b>Prepare Report</b>. Select <b>Open report preview</b> → <b>Evidence register</b>.</i>",
+      "taskQuestion": "Which correction does the evidence register support?",
+      "taskCompleteText": "<b>Riley:</b> The correction can cite both dates and tell readers that current ownership is still unresolved.",
+      "answers": [
+        "Aspen was observed on 2025-08-19 and Ridgeway on 2026-11-01. Current ownership is unresolved.",
+        "Aspen was observed on 2025-08-19 and Ridgeway on 2026-11-01. Ridgeway is the current owner.",
+        "Aspen was observed on 2026-11-01 and Ridgeway on 2025-08-19. Current ownership is unresolved.",
+        "Ridgeway was observed on 2026-11-01. The DNS snapshot establishes Ridgeway as the current owner."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

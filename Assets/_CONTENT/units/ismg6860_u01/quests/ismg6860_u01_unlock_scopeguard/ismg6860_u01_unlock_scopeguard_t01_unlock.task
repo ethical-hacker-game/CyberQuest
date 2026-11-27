@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_unlock_scopeguard_t01_unlock",
+  "parentQuestID": "ismg6860_u01_unlock_scopeguard",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Nova and Meridian share an address. Mark the limits of the Nova ticket before the duty engineer sees the chart.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Scope Guard</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Scope Guard.",
+      "taskCompleteText": "<b>Aisha:</b> Scope Guard is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "scopeguard"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> A shared address makes a strong lead. Mark which names the desk is authorized to investigate before the headline runs.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Scope Guard</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Scope Guard.",
+      "taskCompleteText": "<b>Shade:</b> Scope Guard is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "scopeguard"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Meridian belongs on the diagram for context. Mark the boundary so readers can see where the Nova commission ends.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Scope Guard</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Scope Guard.",
+      "taskCompleteText": "<b>Riley:</b> Scope Guard is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "scopeguard"
+    }
+  ],
+  "requiredForProgress": true
+}

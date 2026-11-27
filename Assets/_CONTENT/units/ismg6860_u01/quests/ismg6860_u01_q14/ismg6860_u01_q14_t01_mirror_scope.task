@@ -1,0 +1,33 @@
+{
+  "taskID": "ismg6860_u01_q14_t01_mirror_scope",
+  "parentQuestID": "ismg6860_u01_q14",
+  "TaskType": "TrueFalse",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The crawl gave us a URL inventory. Check the scope of the <link=\"u01_web_crawling_and_mirroring\"><u>site copier</u></link> before saving a local copy for the ticket.",
+      "taskInstructions": "Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. Check <b>Maximum external depth</b>.",
+      "taskQuestion": "With maximum external depth set to zero in this project, WinHTTrack skips resources hosted outside the target site.",
+      "taskCompleteText": "<b>Aisha:</b> Maximum external depth is 0, so this project skips resources hosted outside Nova's site. The transfer log records the skipped partner host.",
+      "correctAnswer": true
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We counted nine crawl results. Before the desk calls this a copy of the site, check where the <link=\"u01_web_crawling_and_mirroring\"><u>site copier</u></link> can go.",
+      "taskInstructions": "Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. Check <b>Maximum external depth</b>.",
+      "taskQuestion": "With maximum external depth set to zero in this project, WinHTTrack skips resources hosted outside the target site.",
+      "taskCompleteText": "<b>Shade:</b> Maximum external depth is 0, so this project skips resources hosted outside Nova's site. The transfer log records the skipped partner host.",
+      "correctAnswer": true
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should know how far the <link=\"u01_web_crawling_and_mirroring\"><u>site copier</u></link> can follow a link from Nova's page.",
+      "taskInstructions": "Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. Check <b>Maximum external depth</b>.",
+      "taskQuestion": "With maximum external depth set to zero in this project, WinHTTrack skips resources hosted outside the target site.",
+      "taskCompleteText": "<b>Riley:</b> Maximum external depth is 0, so this project skips resources hosted outside Nova's site. The transfer log records the skipped partner host.",
+      "correctAnswer": true
+    }
+  ],
+  "points": 5
+}

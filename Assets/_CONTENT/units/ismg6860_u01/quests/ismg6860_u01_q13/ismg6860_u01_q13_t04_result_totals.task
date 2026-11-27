@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q13_t04_result_totals",
+  "parentQuestID": "ismg6860_u01_q13",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the engineer a breakdown they can reproduce from the tree.",
+      "taskInstructions": "Open <b>Session</b> at the bottom of <b>Crawl View</b>. Check the date and compare <b>HTTP results</b> with the <b>HTTP</b> column.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "Which breakdown accounts for all nine internal URLs visited on November 1?",
+      "taskCompleteText": "<b>Aisha:</b> Six HTML pages and one PDF returned 200. The 301 and the 404 account for the other two rows.",
+      "answers": [
+        "Seven successful responses and two redirects.",
+        "Eight successful responses and one unavailable URL.",
+        "Seven successful responses, one redirect and one unavailable URL.",
+        "Six successful responses, one redirect and two unavailable URLs."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Check the totals before the desk turns nine crawl results into nine pages in print.",
+      "taskInstructions": "Open <b>Session</b> at the bottom of <b>Crawl View</b>. Check the date and compare <b>HTTP results</b> with the <b>HTTP</b> column.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "Which breakdown accounts for all nine internal URLs visited on November 1?",
+      "taskCompleteText": "<b>Shade:</b> The November 1 crawl gives us seven successes, a redirect and a 404. The PDF is one of the successes.",
+      "answers": [
+        "Seven successful responses and two redirects.",
+        "Eight successful responses and one unavailable URL.",
+        "Seven successful responses, one redirect and one unavailable URL.",
+        "Six successful responses, one redirect and two unavailable URLs."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need the dated count and enough detail to verify it from the rows.",
+      "taskInstructions": "Open <b>Session</b> at the bottom of <b>Crawl View</b>. Check the date and compare <b>HTTP results</b> with the <b>HTTP</b> column.\n\n<i>Crawl closed? Open <b>Visual SEO Studio: Public Website Crawl</b> from Apps and crawl `https://novasolutions.com/` again.</i>",
+      "taskQuestion": "Which breakdown accounts for all nine internal URLs visited on November 1?",
+      "taskCompleteText": "<b>Riley:</b> The nine rows include seven successes, a redirect and a 404. The PDF belongs in the success count.",
+      "answers": [
+        "Seven successful responses and two redirects.",
+        "Eight successful responses and one unavailable URL.",
+        "Seven successful responses, one redirect and one unavailable URL.",
+        "Six successful responses, one redirect and two unavailable URLs."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

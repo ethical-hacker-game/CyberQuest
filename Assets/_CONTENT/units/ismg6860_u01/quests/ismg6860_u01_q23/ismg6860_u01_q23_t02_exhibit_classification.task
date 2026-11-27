@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q23_t02_exhibit_classification",
+  "parentQuestID": "ismg6860_u01_q23",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> I have one line in the ticket for each source. Use the guide and the quoted project description to fill those lines.",
+      "taskInstructions": "Compare the NorthTec guide’s cover with this desk excerpt from the CodeNest project description: <i>sample authentication / test script referencing NorthTec test users. Intended for development/testing examples only (not production).</i>\n\n<i>Guide closed? Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>.</i>",
+      "taskQuestion": "Which assessment can the desk support from the guide and the quoted description?",
+      "taskCompleteText": "<b>Aisha:</b> Use separate labels: employee training and development example. Leave production credential validity unverified.",
+      "answers": [
+        "The guide is employee training and the project supplies production accounts. Together they confirm a working credential.",
+        "Both are employee training materials. The project's description confirms that every value in it is harmless.",
+        "The guide is employee training and the project is a development example. Neither verifies a working production credential.",
+        "Both are production account records. Their different formats provide independent confirmation of credential validity."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants to call the CodeNest exhibit a confirmed leak. Check what the description buys us.",
+      "taskInstructions": "Compare the NorthTec guide’s cover with this desk excerpt from the CodeNest project description: <i>sample authentication / test script referencing NorthTec test users. Intended for development/testing examples only (not production).</i>\n\n<i>Guide closed? Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>.</i>",
+      "taskQuestion": "Which assessment can the desk support from the guide and the quoted description?",
+      "taskCompleteText": "<b>Shade:</b> The description buys us a development example. Hold the claim that any credential works in production.",
+      "answers": [
+        "The guide is employee training and the project supplies production accounts. Together they confirm a working credential.",
+        "Both are employee training materials. The project's description confirms that every value in it is harmless.",
+        "Both are production account records. Their different formats provide independent confirmation of credential validity.",
+        "The guide is employee training and the project is a development example. Neither verifies a working production credential."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need to know what was visible and how we classified it. Compare the guide with the project description before we describe the exposure.",
+      "taskInstructions": "Compare the NorthTec guide’s cover with this desk excerpt from the CodeNest project description: <i>sample authentication / test script referencing NorthTec test users. Intended for development/testing examples only (not production).</i>\n\n<i>Guide closed? Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>.</i>",
+      "taskQuestion": "Which assessment can the desk support from the guide and the quoted description?",
+      "taskCompleteText": "<b>Riley:</b> We can describe the intended use of each source. A claim about working credentials still needs confirmation.",
+      "answers": [
+        "The guide is employee training and the project supplies production accounts. Together they confirm a working credential.",
+        "The guide is employee training and the project is a development example. Neither verifies a working production credential.",
+        "Both are employee training materials. The project's description confirms that every value in it is harmless.",
+        "Both are production account records. Their different formats provide independent confirmation of credential validity."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

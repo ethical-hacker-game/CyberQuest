@@ -1,0 +1,37 @@
+{
+  "taskID": "ismg6860_u01_q28_t00_unlock_anonsurf",
+  "parentQuestID": "ismg6860_u01_q28",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> CodeNest gives us a test exhibit and an open question about production access. For the separate HiddenForum exhibit, set up a sandbox environment and stay within the read-only index.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>AnonSurf</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock AnonSurf.",
+      "taskCompleteText": "<b>Aisha:</b> Use AnonSurf to open HiddenForum and identify the pinned archive.",
+      "actionType": "skill_unlocked",
+      "actionTag": "anonsurf"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk can stand behind the CodeNest test label. HiddenForum is a separate exhibit. Open it in a sandbox environment so the desk can evaluate the index on its own.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>AnonSurf</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock AnonSurf.",
+      "taskCompleteText": "<b>Shade:</b> AnonSurf is ready. Find the pinned thread that serves as the ledger.",
+      "actionType": "skill_unlocked",
+      "actionTag": "anonsurf"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The CodeNest correction can cite what the project page shows. Bring that same standard to HiddenForum. Open the index in a sandbox environment and leave the entries alone.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>AnonSurf</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock AnonSurf.",
+      "taskCompleteText": "<b>Riley:</b> AnonSurf is ready. Start with the pinned threads and find the public index.",
+      "actionType": "skill_unlocked",
+      "actionTag": "anonsurf"
+    }
+  ],
+  "articleID": "u01_safe_investigation_environments",
+  "requiredForProgress": true
+}

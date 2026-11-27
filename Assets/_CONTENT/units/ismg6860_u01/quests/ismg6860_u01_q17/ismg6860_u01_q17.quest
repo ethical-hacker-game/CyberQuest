@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01_q17",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_q17_t01_file_type_filter",
+    "ismg6860_u01_q17_t02_result_format",
+    "ismg6860_u01_q17_t03_source_link"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Find the Indexed Export",
+      "questDescription": "Use CyberSearch to locate the NexaCore export result and record the source link for a follow-up check.",
+      "questCompleteText": "<b>Aisha:</b> The ticket has the query and the NexaCore source link. Next we can check what the file actually shows.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Find the Indexed Export",
+      "questDescription": "Find the NexaCore export in CyberSearch and identify the file the copy desk should verify.",
+      "questCompleteText": "<b>Shade:</b> We can show the desk where CyberSearch pointed. Hold the claim about the export's contents until we've seen the image.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Find the Indexed Export",
+      "questDescription": "Trace the NexaCore export result to its source in CyberSearch without reproducing any of the file's contents.",
+      "questCompleteText": "<b>Riley:</b> We have the search result and its source link. When we review the image, keep the raw records out of the correction.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

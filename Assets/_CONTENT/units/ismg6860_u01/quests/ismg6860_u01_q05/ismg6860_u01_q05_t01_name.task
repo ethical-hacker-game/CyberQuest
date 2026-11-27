@@ -1,0 +1,39 @@
+{
+  "taskID": "ismg6860_u01_q05_t01_name",
+  "parentQuestID": "ismg6860_u01_q05",
+  "TaskType": "Input",
+  "articleID": "u01_address_allocation_and_shared_hosting",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The 1 November inventory has two names at one address. I need the name an engineer will see when they look it up in reverse.",
+      "taskInstructions": "For background, read <link=\"u01_address_allocation_and_shared_hosting\"><u>Address Allocation and Shared Hosting</u></link> in Cyberpedia.\n\nOpen **Terminal** and run `nslookup 198.51.100.24`. Read the Name field. Compare it with the ARTEX snapshot from 1 November 2026, which lists both `www.novasolutions.com` and `meridianworks.example` at this address.",
+      "taskQuestion": "Which name does the reverse lookup return?",
+      "taskCompleteText": "<b>Aisha:</b> I'll keep Meridian's forward record in the ticket. A reverse answer gives us the published name for this lookup, not an inventory of co-hosts.",
+      "correctAnswers": [
+        "novasolutions.com"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Meridian is in the inventory. Which name would a buyer actually see if they checked the address?",
+      "taskInstructions": "For background, read <link=\"u01_address_allocation_and_shared_hosting\"><u>Address Allocation and Shared Hosting</u></link> in Cyberpedia.\n\nOpen **Terminal** and run `nslookup 198.51.100.24`. Read the Name field. Compare it with the ARTEX snapshot from 1 November 2026, which lists both `www.novasolutions.com` and `meridianworks.example` at this address.",
+      "taskQuestion": "Which name does the reverse lookup return?",
+      "taskCompleteText": "<b>Shade:</b> Nova is the name a buyer will see. Meridian still appears in the forward records even though it is absent from this reply.",
+      "correctAnswers": [
+        "novasolutions.com"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Two hostnames share a line on our diagram. What will a reader see if they look up the address?",
+      "taskInstructions": "For background, read <link=\"u01_address_allocation_and_shared_hosting\"><u>Address Allocation and Shared Hosting</u></link> in Cyberpedia.\n\nOpen **Terminal** and run `nslookup 198.51.100.24`. Read the Name field. Compare it with the ARTEX snapshot from 1 November 2026, which lists both `www.novasolutions.com` and `meridianworks.example` at this address.",
+      "taskQuestion": "Which name does the reverse lookup return?",
+      "taskCompleteText": "<b>Riley:</b> The lookup returns one name. Readers need the dated forward records to see that Meridian shared the address.",
+      "correctAnswers": [
+        "novasolutions.com"
+      ]
+    }
+  ]
+}

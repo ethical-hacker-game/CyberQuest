@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q25_t01_role_source",
+  "parentQuestID": "ismg6860_u01_q25",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket has its source methods. Use the TechNova comparison record to show me what kind of source can support a job title.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Check the source label beside the role, then return to the question.",
+      "taskQuestion": "Which source is listed for Tunde's role?",
+      "taskCompleteText": "<b>Aisha:</b> Record the TechNova company announcement as the source for the role in this comparison.",
+      "answers": [
+        "A professional profile",
+        "A company announcement",
+        "A public event listing",
+        "A company project report"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The copy desk wants a source it can cite. Check the TechNova comparison before we decide what a role line needs.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Check the source label beside the role, then return to the question.",
+      "taskQuestion": "Which source is listed for Tunde's role?",
+      "taskCompleteText": "<b>Shade:</b> The TechNova announcement gives the copy desk a source line it can defend.",
+      "answers": [
+        "A professional profile",
+        "A company announcement",
+        "A public event listing",
+        "A company project report"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We have a method for checking public sources. In the TechNova comparison, find the source a reader could cite for a professional role.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Check the source label beside the role, then return to the question.",
+      "taskQuestion": "Which source is listed for Tunde's role?",
+      "taskCompleteText": "<b>Riley:</b> We can cite the TechNova announcement for the role and keep the source with the comparison.",
+      "answers": [
+        "A professional profile",
+        "A company announcement",
+        "A public event listing",
+        "A company project report"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

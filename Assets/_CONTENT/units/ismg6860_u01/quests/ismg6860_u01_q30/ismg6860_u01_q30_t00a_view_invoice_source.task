@@ -1,0 +1,40 @@
+{
+  "taskID": "ismg6860_u01_q30_t00a_view_invoice_source",
+  "parentQuestID": "ismg6860_u01_q30",
+  "points": 5,
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "Evidence Desk sent the preserved Invoice review header to your inbox.",
+      "taskInstructions": "Open <b>Invoice review — preserved header</b> in your inbox. In the message options, select <b>Copy message source</b> to display the source in the game. Find the original Invoice review header between the exhibit markers. The outer Evidence Desk message has its own delivery time and transport fields.",
+      "taskQuestion": "Display the message source and locate the preserved header.",
+      "taskCompleteText": "The source view shows the preserved Invoice review header inside the marked exhibit.",
+      "actionType": "mail_source_copied",
+      "actionTag": "u01_invoice_header_exhibit"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "Evidence Desk sent the preserved Invoice review header to your inbox.",
+      "taskInstructions": "Open <b>Invoice review — preserved header</b> in your inbox. In the message options, select <b>Copy message source</b> to display the source in the game. Find the original Invoice review header between the exhibit markers. The outer Evidence Desk message has its own delivery time and transport fields.",
+      "taskQuestion": "Display the message source and locate the preserved header.",
+      "taskCompleteText": "The source view shows the preserved Invoice review header inside the marked exhibit.",
+      "actionType": "mail_source_copied",
+      "actionTag": "u01_invoice_header_exhibit"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "Evidence Desk sent the preserved Invoice review header to your inbox.",
+      "taskInstructions": "Open <b>Invoice review — preserved header</b> in your inbox. In the message options, select <b>Copy message source</b> to display the source in the game. Find the original Invoice review header between the exhibit markers. The outer Evidence Desk message has its own delivery time and transport fields.",
+      "taskQuestion": "Display the message source and locate the preserved header.",
+      "taskCompleteText": "The source view shows the preserved Invoice review header inside the marked exhibit.",
+      "actionType": "mail_source_copied",
+      "actionTag": "u01_invoice_header_exhibit"
+    }
+  ],
+  "mailsOnStart": [
+    "u01_invoice_header_exhibit"
+  ],
+  "allowIdenticalPersonaBodies": true
+}

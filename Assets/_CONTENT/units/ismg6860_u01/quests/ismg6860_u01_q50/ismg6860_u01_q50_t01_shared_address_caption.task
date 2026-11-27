@@ -1,0 +1,53 @@
+{
+  "taskID": "ismg6860_u01_q50_t01_shared_address_caption",
+  "parentQuestID": "ismg6860_u01_q50",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Nova proof is in. Give the duty engineer a caption tied to the original inventory row.",
+      "taskInstructions": "In <b>Morning edition — correction proof</b> in your inbox, read <b>Address exhibit</b> and check what the dated ARTEX row supports.",
+      "taskQuestion": "Which caption can the desk use for the address exhibit?",
+      "taskCompleteText": "<b>Aisha:</b> The ticket can cite the shared address as a dated observation. The ownership field stays open.",
+      "answers": [
+        "ARTEX recorded both companies at 198.51.100.24 on November 2, 2026. Ownership remains unverified.",
+        "ARTEX recorded both companies at 198.51.100.24 on November 1, 2026. Ownership remains unverified.",
+        "ARTEX recorded both companies at 198.51.100.24 on November 1, 2026. The record establishes common ownership.",
+        "ARTEX recorded both companies at 198.51.100.24. The same address is still in use today."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I have the proof. Check what the address row buys us before I let that caption into the edition.",
+      "taskInstructions": "In <b>Morning edition — correction proof</b> in your inbox, read <b>Address exhibit</b> and check what the dated ARTEX row supports.",
+      "taskQuestion": "Which caption can the desk use for the address exhibit?",
+      "taskCompleteText": "<b>Shade:</b> Keep the address and the date. I have no ownership claim I can defend from that row.",
+      "answers": [
+        "ARTEX recorded both companies at 198.51.100.24 on November 1, 2026. The record establishes common ownership.",
+        "ARTEX recorded both companies at 198.51.100.24. The same address is still in use today.",
+        "ARTEX recorded both companies at 198.51.100.24 on November 2, 2026. Ownership remains unverified.",
+        "ARTEX recorded both companies at 198.51.100.24 on November 1, 2026. Ownership remains unverified."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The proof is ready. Check what a reader could establish from the cited address row.",
+      "taskInstructions": "In <b>Morning edition — correction proof</b> in your inbox, read <b>Address exhibit</b> and check what the dated ARTEX row supports.",
+      "taskQuestion": "Which caption can the desk use for the address exhibit?",
+      "taskCompleteText": "<b>Riley:</b> Readers can trace the shared address to November 1. The caption leaves ownership open.",
+      "answers": [
+        "ARTEX recorded both companies at 198.51.100.24 on November 1, 2026. Ownership remains unverified.",
+        "ARTEX recorded both companies at 198.51.100.24. The same address is still in use today.",
+        "ARTEX recorded both companies at 198.51.100.24 on November 2, 2026. Ownership remains unverified.",
+        "ARTEX recorded both companies at 198.51.100.24 on November 1, 2026. The record establishes common ownership."
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "mailsOnStart": [
+    "u01_correction_proof"
+  ]
+}

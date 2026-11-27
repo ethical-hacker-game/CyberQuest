@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q06_t01_name_server",
+  "parentQuestID": "ismg6860_u01_q06",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The 1 November 2026 ARTEX snapshot puts Nova and Meridian at one address. The engineer still needs to know which name server is listed for Nova's zone.",
+      "taskInstructions": "Open **Terminal** and run `dig novasolutions.com NS`. In ANSWER SECTION, read the hostname after <b>IN NS</b>.",
+      "taskQuestion": "Which name server belongs in the chart?",
+      "taskCompleteText": "<b>Aisha:</b> That hostname goes in the name-server field. Next, check whether it supplied the reply we have.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "novasolutions.com",
+        "mail.novasolutions.com"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The 1 November 2026 ARTEX snapshot puts Nova and Meridian at one address. Before the buyer sees our chart, check who is listed to serve Nova's zone.",
+      "taskInstructions": "Open **Terminal** and run `dig novasolutions.com NS`. In ANSWER SECTION, read the hostname after <b>IN NS</b>.",
+      "taskQuestion": "Which name server belongs in the chart?",
+      "taskCompleteText": "<b>Shade:</b> I have a name for the chart. Now show me what makes the reply worth citing.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "novasolutions.com",
+        "mail.novasolutions.com"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The 1 November 2026 ARTEX snapshot puts Nova and Meridian at one address. Give readers the name server the record lists for Nova's zone.",
+      "taskInstructions": "Open **Terminal** and run `dig novasolutions.com NS`. In ANSWER SECTION, read the hostname after <b>IN NS</b>.",
+      "taskQuestion": "Which name server belongs in the chart?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check the hostname in the NS row. Next, show them how to check who answered.",
+      "answers": [
+        "ns1.novasolutions.com",
+        "novasolutions.com",
+        "mail.novasolutions.com"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

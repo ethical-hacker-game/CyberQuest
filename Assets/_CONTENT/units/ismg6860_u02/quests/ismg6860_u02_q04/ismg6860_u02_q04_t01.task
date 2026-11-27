@@ -3,9 +3,9 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Dr. Mira Sen:</b> This discovery pass asks a limited question: which hosts respond inside the approved range? Compare the result with the expected inventory before drawing a conclusion.",
-      "taskInstructions": "Run <b>nmap -sn 10.42.18.0/24</b> in the terminal and compare the returned addresses against the inventory in the discovery notes.",
+      "taskInstructions": "Run `nmap -sn 10.42.18.0/24` in the terminal and compare the returned addresses against the inventory in the discovery notes.",
       "taskQuestion": "Which host label appears unexpectedly in the approved range?",
-      "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. ECHO-73 responded inside the approved range but does not appear in the expected inventory.",
+      "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. `ECHO-73` responded inside the approved range but does not appear in the expected inventory.",
       "correctAnswers": [
         "ECHO-73",
         "echo73",
@@ -17,9 +17,9 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Kade Mercer:</b> A discovery pass becomes interesting when its responses do not match the official inventory. Find the label attached to the extra host before anyone explains it away.",
-      "taskInstructions": "Run <b>nmap -sn 10.42.18.0/24</b> in the terminal and compare the returned addresses against the inventory in the discovery notes.",
+      "taskInstructions": "Run `nmap -sn 10.42.18.0/24` in the terminal and compare the returned addresses against the inventory in the discovery notes.",
       "taskQuestion": "Which host label appears unexpectedly in the approved range?",
-      "taskCompleteText": "<b>Kade Mercer:</b> ECHO-73 is the response the official inventory did not account for.",
+      "taskCompleteText": "<b>Kade Mercer:</b> `ECHO-73` is the response the official inventory did not account for.",
       "correctAnswers": [
         "ECHO-73",
         "echo73",
@@ -31,9 +31,9 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Lena Ortiz:</b> This discovery pass can establish whether the approved range contains a response missing from the expected inventory. Find its label so the city has a specific discrepancy to explain.",
-      "taskInstructions": "Run <b>nmap -sn 10.42.18.0/24</b> in the terminal and compare the returned addresses against the inventory in the discovery notes.",
+      "taskInstructions": "Run `nmap -sn 10.42.18.0/24` in the terminal and compare the returned addresses against the inventory in the discovery notes.",
       "taskQuestion": "Which host label appears unexpectedly in the approved range?",
-      "taskCompleteText": "<b>Lena Ortiz:</b> ECHO-73 is the undocumented response the city now has to explain.",
+      "taskCompleteText": "<b>Lena Ortiz:</b> `ECHO-73` is the undocumented response the city now has to explain.",
       "correctAnswers": [
         "ECHO-73",
         "echo73",

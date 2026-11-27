@@ -1,0 +1,673 @@
+{
+  "appID": "artex",
+  "scenarioID": "artex_asset_inventory",
+  "header": "Build an Asset Inventory",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1280,
+    "y": 800
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "company_name",
+          "linkPoistion": {
+            "x": 1137.73,
+            "y": 60.0
+          },
+          "linkSize": {
+            "x": 106.27,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "company_name",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "company_name",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "Nova Solutions",
+          "multilineInput": false,
+          "nextStageID": "company_scope",
+          "linkPoistion": {
+            "x": 884.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 372.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "company_scope",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "company_scope",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "novasolutions.com",
+          "multilineInput": false,
+          "nextStageID": "company_ready",
+          "linkPoistion": {
+            "x": 884.0,
+            "y": 272.0
+          },
+          "linkSize": {
+            "x": 372.0,
+            "y": 95.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "company_ready",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "company_ready",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "companies",
+          "linkPoistion": {
+            "x": 1182.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 74.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "companies",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "companies",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tasks",
+          "linkPoistion": {
+            "x": 19.0,
+            "y": 131.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 26.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "tasks",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "tasks",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "task_name",
+          "linkPoistion": {
+            "x": 1151.88,
+            "y": 125.0
+          },
+          "linkSize": {
+            "x": 74.12,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "task_name",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "task_name",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "Nova Solutions DNS review",
+          "multilineInput": false,
+          "nextStageID": "task_goal",
+          "linkPoistion": {
+            "x": 884.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 372.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tasks",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "task_goal",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "task_goal",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "Review the saved DNS snapshot and identify records outside novasolutions.com.",
+          "multilineInput": false,
+          "nextStageID": "task_scope",
+          "linkPoistion": {
+            "x": 884.0,
+            "y": 362.0
+          },
+          "linkSize": {
+            "x": 372.0,
+            "y": 72.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tasks",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "task_scope",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "task_scope",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "task_ready",
+          "linkPoistion": {
+            "x": 884.0,
+            "y": 489.0
+          },
+          "linkSize": {
+            "x": 372.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tasks",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "task_ready",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "task_ready",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tasks",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 70.0,
+            "y": 30.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tasks_created",
+          "linkPoistion": {
+            "x": 1182.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 74.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "tasks_created",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "tasks_created",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "sessions",
+          "linkPoistion": {
+            "x": 237.0,
+            "y": 201.0
+          },
+          "linkSize": {
+            "x": 1006.0,
+            "y": 36.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "sessions",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "replay_running",
+          "delayMs": 900
+        },
+        {
+          "imageName": "sessions",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "worker",
+          "linkPoistion": {
+            "x": 246.0,
+            "y": 430.5
+          },
+          "linkSize": {
+            "x": 212.0,
+            "y": 32.14
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "worker",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "worker",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "test_assets",
+          "linkPoistion": {
+            "x": 597.75,
+            "y": 60.0
+          },
+          "linkSize": {
+            "x": 62.03,
+            "y": 22.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "test_assets",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "test_assets",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "subdomains",
+          "linkPoistion": {
+            "x": 19.0,
+            "y": 261.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 26.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "subdomains",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "subdomains",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host_details",
+          "linkPoistion": {
+            "x": 237.0,
+            "y": 197.0
+          },
+          "linkSize": {
+            "x": 1006.0,
+            "y": 36.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host_details",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "host_details",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "subdomains_reviewed",
+          "linkPoistion": {
+            "x": 1182.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 74.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "subdomains_reviewed",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "subdomains_reviewed",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "ip",
+          "linkPoistion": {
+            "x": 443.64,
+            "y": 96.0
+          },
+          "linkSize": {
+            "x": 49.97,
+            "y": 22.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "ip",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "ip",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "review",
+          "linkPoistion": {
+            "x": 237.0,
+            "y": 197.0
+          },
+          "linkSize": {
+            "x": 1006.0,
+            "y": 36.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "review",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "review",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "inventory",
+          "linkPoistion": {
+            "x": 1101.0,
+            "y": 748.0
+          },
+          "linkSize": {
+            "x": 155.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "inventory",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "inventory",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "report",
+          "linkPoistion": {
+            "x": 19.0,
+            "y": 131.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 26.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "subdomains_reviewed",
+          "linkPoistion": {
+            "x": 498.0,
+            "y": 95.0
+          },
+          "linkSize": {
+            "x": 99.0,
+            "y": 24.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "report",
+      "customHeader": "ARTEX",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "report",
+          "delayMs": 1
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 1118.0,
+            "y": 744.0
+          },
+          "linkSize": {
+            "x": 139.0,
+            "y": 30.0
+          }
+        }
+      ]
+    }
+  ]
+}

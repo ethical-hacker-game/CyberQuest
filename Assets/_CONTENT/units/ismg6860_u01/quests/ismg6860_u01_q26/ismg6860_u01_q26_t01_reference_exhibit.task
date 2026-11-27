@@ -1,0 +1,32 @@
+{
+  "taskID": "ismg6860_u01_q26_t01_reference_exhibit",
+  "parentQuestID": "ismg6860_u01_q26",
+  "TaskType": "Website",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the incident reviewer the original source for the separate NorthTec exhibit.",
+      "taskInstructions": "Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>. Check the task with the paste open.",
+      "taskQuestion": "Open the public PastebinX exhibit for NorthTec.",
+      "taskCompleteText": "<b>Aisha:</b> We have the PastebinX source. The footer marks it as an anonymous public paste.",
+      "correctAnswer": "pastebinx.io/paste/nt-user-ref-4829"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The copy desk needs the source page before it can run a line on NorthTec.",
+      "taskInstructions": "Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>. Check the task with the paste open.",
+      "taskQuestion": "Open the public PastebinX exhibit for NorthTec.",
+      "taskCompleteText": "<b>Shade:</b> The PastebinX page is open. The footer gives the desk the source and its visibility.",
+      "correctAnswer": "pastebinx.io/paste/nt-user-ref-4829"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Find the public source for the NorthTec example so we can check what the record supports.",
+      "taskInstructions": "Search CyberSearch for <b>NorthTec user accounts</b> and open the PastebinX result <b>NorthTec user accounts: internal reference list</b>. Check the task with the paste open.",
+      "taskQuestion": "Open the public PastebinX exhibit for NorthTec.",
+      "taskCompleteText": "<b>Riley:</b> The original exhibit is open. Its footer records where it was visible.",
+      "correctAnswer": "pastebinx.io/paste/nt-user-ref-4829"
+    }
+  ]
+}

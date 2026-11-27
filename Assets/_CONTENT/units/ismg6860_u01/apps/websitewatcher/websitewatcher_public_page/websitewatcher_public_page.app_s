@@ -1,0 +1,602 @@
+{
+  "appID": "websitewatcher",
+  "scenarioID": "websitewatcher_public_page",
+  "header": "Monitor a public page",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "properties",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "properties",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "properties",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "check_options",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "check_options",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "check_options",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "ready",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "ready",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "ready",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "baseline",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "baseline",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "baseline",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "baseline_page",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "baseline_page",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "baseline_page",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "baseline_list",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "baseline_list",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "baseline_list",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "changed",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "changed",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "changed",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "comparison",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "comparison",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "comparison",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "filters",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "filters",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "filters",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "filter_edit",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "filter_edit",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "filter_edit",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "filter_test",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "filter_test",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "filter_test",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "filtered",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "filtered",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "filtered",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "unchanged",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "unchanged",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "unchanged",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "unchanged",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "final_page",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 388.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "final_page",
+      "customHeader": "WebSite-Watcher",
+      "frames": [
+        {
+          "imageName": "final_page",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "unchanged",
+          "linkPoistion": {
+            "x": 12.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 200.0,
+            "y": 43.0
+          },
+          "linkSize": {
+            "x": 180.0,
+            "y": 34.0
+          }
+        }
+      ]
+    }
+  ]
+}

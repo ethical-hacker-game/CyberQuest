@@ -1,25 +1,35 @@
 {
   "questID": "ismg6860_u01_q16",
-  "cityIndex": 3128,
-  "questIconID": "quest_icon_netcraft_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q16_t01",
-    "ismg6860_u01_q16_t02"
+    "ismg6860_u01_q16_t00_unlock_archivelens",
+    "ismg6860_u01_q16_t01_editorial_status",
+    "ismg6860_u01_q16_t02_pending_check",
+    "ismg6860_u01_q16_t03_capture_date"
   ],
-  "requiredQuestID": "ismg6860_u01_q15",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Domain Verification",
-      "questDescription": "Evelyn asks you to examine an urgent message that claims to be from Summit Trust Bank. Look up the sender address in NetLookup, compare its parsed domain and listed registrant with the bank's published domain, then explain what that mismatch does and does not establish.",
-      "questCompleteText": "<b>Evelyn Marston:</b> The sender address uses a different domain and listed registrant from Summit Trust Bank's published site. Treat the message as suspicious and verify it through the bank's known reporting channel; the lookup alone cannot prove who authored it.",
-      "questCharacterID": "u01_evelyn_marston",
-      "appScenarioID": ""
+      "questName": "Recover the Draft",
+      "questDescription": "Use the Wayback Machine to log what the archive retained from GoalPost's investigation draft and when it captured the page.",
+      "questCompleteText": "<b>Aisha:</b> The ticket has the GoalPost capture date and the outstanding editorial check. Keep that record separate from the Nova comparison.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Recover the Draft",
+      "questDescription": "Use the Wayback Machine to pin down what the GoalPost capture establishes before the editor puts a publication date in print.",
+      "questCompleteText": "<b>Shade:</b> We have a date for the capture and a draft with open questions. That's the evidence I can defend at the copy desk.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Recover the Draft",
+      "questDescription": "Use the Wayback Machine to explain how a draft can survive in an archive and what its capture date tells readers.",
+      "questCompleteText": "<b>Riley:</b> We can explain what the archive preserved using the capture date and the draft's status. Leave the placeholders out of the correction.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

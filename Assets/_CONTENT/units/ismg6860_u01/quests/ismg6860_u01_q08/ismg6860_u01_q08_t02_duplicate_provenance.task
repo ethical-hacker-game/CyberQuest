@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_q08_t02_duplicate_provenance",
+  "parentQuestID": "ismg6860_u01_q08",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "articleID": "u01_osint_fundamentals",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The engineer needs one inventory entry per hostname and a <link=\"u01_osint_fundamentals\"><u>source trail</u></link> for each observation.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Compare `www.novasolutions.com` under <b>Hosts</b> with its two rows under <b>Local run record</b>. Check the source, date and URL on each row.",
+      "taskQuestion": "What should the chart retain for the two observations of this hostname?",
+      "taskCompleteText": "<b>Aisha:</b> Keep one host entry and attach both observations. Either row can be checked later.",
+      "answers": [
+        "One host entry with both providers, dates and source URLs.",
+        "One host entry with the first provider, date and source URL.",
+        "Two host entries, each with its provider, date and source URL."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> A duplicate row can make the chart look bigger. Keep the <link=\"u01_osint_fundamentals\"><u>source trail</u></link> where I can pull it up if someone challenges the count.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Compare `www.novasolutions.com` under <b>Hosts</b> with its two rows under <b>Local run record</b>. Check the source, date and URL on each row.",
+      "taskQuestion": "What should the chart retain for the two observations of this hostname?",
+      "taskCompleteText": "<b>Shade:</b> One hostname on the chart, both observations on file. I can defend the count and show where it came from.",
+      "answers": [
+        "One host entry with both providers, dates and source URLs.",
+        "One host entry with the first provider, date and source URL.",
+        "Two host entries, each with its provider, date and source URL."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should be able to check the hostname and follow its <link=\"u01_osint_fundamentals\"><u>source trail</u></link> back to each record.",
+      "taskInstructions": "In Terminal, run `theHarvester -d novasolutions.com -b crtsh,certspotter`. Compare `www.novasolutions.com` under <b>Hosts</b> with its two rows under <b>Local run record</b>. Check the source, date and URL on each row.",
+      "taskQuestion": "What should the chart retain for the two observations of this hostname?",
+      "taskCompleteText": "<b>Riley:</b> List the hostname once and keep both dated source records available to readers.",
+      "answers": [
+        "One host entry with both providers, dates and source URLs.",
+        "One host entry with the first provider, date and source URL.",
+        "Two host entries, each with its provider, date and source URL."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

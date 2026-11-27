@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q03_t02_attribution",
+  "parentQuestID": "ismg6860_u01_q03",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> GoalPost reported on June 9, 2025 that Wilkerson had spoken publicly about the friendship. Its brief left open where the impersonator heard about it. What does the second source add?",
+      "taskInstructions": "Compare Masters’s wording in the SocialLoop post with the GoalPost article.\n\n<i>Profile closed? Search CyberSearch for <b>Eli Masters</b> and open her SocialLoop profile.</i>",
+      "taskQuestion": "Which sentence can the desk publish?",
+      "taskCompleteText": "<b>Samira:</b> We can show readers where the friendship is mentioned. We still have no source for how the impersonator learned about it.",
+      "answers": [
+        "Both Masters and Wilkerson described the friendship publicly.",
+        "The impersonator took the detail from Masters’ SocialLoop post.",
+        "GoalPost traced the impersonator’s wording to Wilkerson’s interview."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

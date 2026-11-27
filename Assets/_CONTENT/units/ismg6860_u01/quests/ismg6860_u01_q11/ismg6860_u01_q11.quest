@@ -1,28 +1,34 @@
 {
   "questID": "ismg6860_u01_q11",
-  "cityIndex": 380,
-  "questIconID": "quest_icon_socialengineering_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q11_t01",
-    "ismg6860_u01_q11_t02",
-    "ismg6860_u01_q11_t03",
-    "ismg6860_u01_q11_t04",
-    "ismg6860_u01_q11_t05"
+    "ismg6860_u01_q11_t01_open_site_report",
+    "ismg6860_u01_q11_t02_provider_change",
+    "ismg6860_u01_q11_t03_dated_observation"
   ],
-  "requiredQuestID": "ismg6860_u01_q10",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "NorthTec Recon",
-      "questDescription": "Jamal Rivers, SecOps Lead at NorthTec, asks you to triage a forwarded UWork-lookalike message and reports of similar mail. Preserve and escalate the evidence, investigate how public profile data may support targeting, separate observation from attribution, and recommend a proportionate layered response.",
-      "questCompleteText": "<b>Jamal Rivers:</b> You treated the messages as a targeted-phishing investigation without overstating who was behind them. NorthTec can now preserve related evidence, block confirmed indicators, improve mail defenses, and help staff recognize and report similar attempts.",
-      "questCharacterID": "u01_jamal_rivers",
-      "appScenarioID": ""
+      "questName": "Date the Hosting Claim",
+      "questDescription": "Check the Netcraft Site Report for Nova's main domain and give the duty engineer a dated hosting observation.",
+      "questCompleteText": "<b>Aisha:</b> The ticket has a dated hosting record for Nova. Next, we'll check DataSequence's mail record under its own domain.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Date the Hosting Claim",
+      "questDescription": "Check Nova's hosting history and give the desk a dated caption it can defend.",
+      "questCompleteText": "<b>Shade:</b> The desk has a date for the older hosting claim. Keep the DataSequence precedent in its own file when we check its mail record.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Date the Hosting Claim",
+      "questDescription": "Check Nova's hosting history and give readers a citation they can trace to one row.",
+      "questCompleteText": "<b>Riley:</b> Readers can now check the date beside the Nova hosting claim. We'll cite DataSequence's mail record separately when we return to the precedent.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

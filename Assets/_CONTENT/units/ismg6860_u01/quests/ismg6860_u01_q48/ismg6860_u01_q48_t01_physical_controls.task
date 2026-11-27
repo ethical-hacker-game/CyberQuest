@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q48_t01_physical_controls",
+  "parentQuestID": "ismg6860_u01_q48",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "articleID": "u01_physical_information_security",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The BoxCom banner goes to Facilities for verification. Before I send the recommendations, check how we'd protect the records and screens at a reception desk.",
+      "taskInstructions": "Read <b>Recognize exposure</b> in <link=\"u01_physical_information_security\"><u>Physical Information Security</u></link>. In the reception example, sensitive printouts await disposal in an open tray, and visitors can read a staff screen from the queue. Match a control to each exposure.",
+      "taskQuestion": "Which pair protects both the printouts and the screen?",
+      "taskCompleteText": "<b>Aisha:</b> Use a locked shredding bin for the printouts and turn the screen away from the queue. I'll include both in the recommendations.",
+      "answers": [
+        "Use a locked shredding bin and shorten the screen's idle timeout.",
+        "Use an open recycling bin and fit a privacy filter to the screen.",
+        "Use a locked shredding bin and turn the screen away from the queue.",
+        "Use an open recycling bin and turn the screen away from the queue."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The BoxCom banner stays in the source file. Check how the desk should protect its working papers and screens before the edition closes.",
+      "taskInstructions": "Read <b>Recognize exposure</b> in <link=\"u01_physical_information_security\"><u>Physical Information Security</u></link>. In the reception example, sensitive printouts await disposal in an open tray, and visitors can read a staff screen from the queue. Match a control to each exposure.",
+      "taskQuestion": "Which pair protects both the printouts and the screen?",
+      "taskCompleteText": "<b>Shade:</b> Put the papers in a locked shredding bin and move the screen out of the queue's sight line. That keeps both sources protected while the desk works.",
+      "answers": [
+        "Use an open recycling bin and turn the screen away from the queue.",
+        "Use a locked shredding bin and shorten the screen's idle timeout.",
+        "Use an open recycling bin and fit a privacy filter to the screen.",
+        "Use a locked shredding bin and turn the screen away from the queue."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can trace the BoxCom observation to the index. Use the reception example to choose controls that keep private material out of sight.",
+      "taskInstructions": "Read <b>Recognize exposure</b> in <link=\"u01_physical_information_security\"><u>Physical Information Security</u></link>. In the reception example, sensitive printouts await disposal in an open tray, and visitors can read a staff screen from the queue. Match a control to each exposure.",
+      "taskQuestion": "Which pair protects both the printouts and the screen?",
+      "taskCompleteText": "<b>Riley:</b> Use a locked shredding bin for the papers and position the screen away from visitors. Both controls protect the information before anyone can read it.",
+      "answers": [
+        "Use a locked shredding bin and turn the screen away from the queue.",
+        "Use an open recycling bin and fit a privacy filter to the screen.",
+        "Use an open recycling bin and turn the screen away from the queue.",
+        "Use a locked shredding bin and shorten the screen's idle timeout."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

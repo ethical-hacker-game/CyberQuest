@@ -233,7 +233,7 @@ public static class EducationalScoringTests
 
     private static void VerifyContentAndExport()
     {
-        int[] expectedMaxima = { 210, 960, 510, 840, 770, 590 };
+        int[] expectedMaxima = { 210, 1920, 510, 840, 770, 590 };
         int totalTasks = 0;
         var report = new List<object>();
         for (int i = 0; i < 6; i++)
@@ -294,7 +294,7 @@ public static class EducationalScoringTests
             report.Add(new { unit = id, tasks = summary.TotalTasks, points = summary.Points, maxPoints = summary.MaxPoints, scorePercent = summary.ScorePercent });
             totalTasks += summary.TotalTasks;
         }
-        Require(totalTasks == 421, "Reachable task count");
+        Require(totalTasks == 518, "Reachable task count");
         File.WriteAllText(Path.Combine(Output, "content-report.json"), JsonConvert.SerializeObject(report, Formatting.Indented));
     }
 

@@ -1,27 +1,40 @@
 {
   "questID": "ismg6860_u01_q04",
   "cityIndex": 6154,
-  "questIconID": "quest_icon_socialmedia_1",
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q04_t01",
-    "ismg6860_u01_q04_t02",
-    "ismg6860_u01_q04_t03",
-    "ismg6860_u01_q04_t04"
+    "ismg6860_u01_q04_t01_boundary",
+    "ismg6860_u01_q04_t02_source",
+    "ismg6860_u01_q04_t03_address",
+    "ismg6860_u01_q04_t04_meridian",
+    "ismg6860_u01_q04_t05_mail",
+    "ismg6860_u01_q04_t06_alias"
   ],
-  "requiredQuestID": "ismg6860_u01_d01",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Impersonation Trail",
-      "questDescription": "DataSequence CEO George Wilkerson has asked you to examine the public information surrounding a social media impersonation incident. Use Cyber Search to corroborate a named association, distinguish discoverable facts from assumptions about the impersonator, and recommend a proportionate response.",
-      "questCompleteText": "<b>George Wilkerson:</b> You confirmed that my friendship with Eli Masters was publicly discoverable without claiming that a particular source caused the incident. Your recommendations focus on reducing unnecessary exposure and making official DataSequence communications easier to verify.",
-      "questCharacterID": "u01_george_wilkerson",
-      "appScenarioID": ""
+      "questName": "Draw the Boundary",
+      "questDescription": "Samira’s draft links Nova to Meridian Works. Build an ARTEX inventory the duty engineer can check against the approved domain.",
+      "questCompleteText": "<b>Aisha:</b> The 1 November snapshot puts both names at 198.51.100.24. What name comes back when the engineer looks up that address in reverse?",
+      "questCharacterID": "u01_aisha_karim",
+      "appScenarioID": "artex_asset_inventory"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Draw the Boundary",
+      "questDescription": "An exclusive hinges on a shared address. Use the ARTEX inventory to see how much of the ownership claim the records support.",
+      "questCompleteText": "<b>Shade:</b> I can sell a dated observation. Before I sign off on the caption, what does a reverse lookup of 198.51.100.24 actually return?",
+      "questCharacterID": "u01_shade",
+      "appScenarioID": "artex_asset_inventory"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Draw the Boundary",
+      "questDescription": "Check the shared-address headline against Nova’s approved inventory and give readers a source for each label.",
+      "questCompleteText": "<b>Riley:</b> Our caption has the date and the shared IP. If a reader looks up 198.51.100.24 in reverse, which name will they see?",
+      "questCharacterID": "u01_riley_park",
+      "appScenarioID": "artex_asset_inventory"
     }
   ]
 }

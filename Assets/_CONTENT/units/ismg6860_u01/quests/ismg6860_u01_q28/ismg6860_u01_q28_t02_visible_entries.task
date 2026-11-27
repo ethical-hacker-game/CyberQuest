@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q28_t02_visible_entries",
+  "parentQuestID": "ismg6860_u01_q28",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The incident ticket needs a count that another reviewer can reproduce from the page.",
+      "taskInstructions": "From <b>Pinned threads</b>, open <b>Vault-Archive</b>. Count the visible cards below <b>Pinned notice</b> and check the footer.\n\n<i>Archive closed? Reopen the address from <b>HiddenForum — archive brief</b> and return to <b>Vault-Archive</b>. If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "Which statement can the desk support from the visible index?",
+      "taskCompleteText": "<b>Aisha:</b> The footer confirms eight entries on this page. Leave the underlying file contents unclassified.",
+      "answers": [
+        "The visible index covers eight distinct publication dates.",
+        "The page shows eight index entries. File contents are unverified.",
+        "The page shows nine entries, including the pinned notice.",
+        "The archive holds exactly eight files across all its pages."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The copy desk wants a number. Give it a count you can defend from the visible cards.",
+      "taskInstructions": "From <b>Pinned threads</b>, open <b>Vault-Archive</b>. Count the visible cards below <b>Pinned notice</b> and check the footer.\n\n<i>Archive closed? Reopen the address from <b>HiddenForum — archive brief</b> and return to <b>Vault-Archive</b>. If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "Which statement can the desk support from the visible index?",
+      "taskCompleteText": "<b>Shade:</b> We can print eight visible entries. The index gives us no basis to classify the files.",
+      "answers": [
+        "The visible index covers eight distinct publication dates.",
+        "The page shows eight index entries. File contents are unverified.",
+        "The page shows nine entries, including the pinned notice.",
+        "The archive holds exactly eight files across all its pages."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers the size of the visible list while keeping unseen material out of the correction.",
+      "taskInstructions": "From <b>Pinned threads</b>, open <b>Vault-Archive</b>. Count the visible cards below <b>Pinned notice</b> and check the footer.\n\n<i>Archive closed? Reopen the address from <b>HiddenForum — archive brief</b> and return to <b>Vault-Archive</b>. If AnonSurf is unavailable, consult the desk copy in <b>HiddenForum — archive brief</b>.</i>",
+      "taskQuestion": "Which statement can the desk support from the visible index?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check the eight visible entries. The correction leaves the file contents unclassified.",
+      "answers": [
+        "The visible index covers eight distinct publication dates.",
+        "The page shows eight index entries. File contents are unverified.",
+        "The page shows nine entries, including the pinned notice.",
+        "The archive holds exactly eight files across all its pages."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

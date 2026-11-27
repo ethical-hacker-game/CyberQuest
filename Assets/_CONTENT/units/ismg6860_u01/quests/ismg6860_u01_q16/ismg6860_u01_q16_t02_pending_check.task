@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q16_t02_pending_check",
+  "parentQuestID": "ismg6860_u01_q16",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_archives",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The draft's status tells us why to check the notes. Find the open question about approval so the case record leaves it unresolved.",
+      "taskInstructions": "In the May 2023 GoalPost capture, read <b>Open questions</b> below <b>INTERNAL PREVIEW</b>. If the tab is closed, search Cyber Search for <b>wayback machine</b>, open the archive, and submit `www.goalpost.net`. Select <b>May 2023</b> and `/articles/preview-investigation`.",
+      "taskQuestion": "Which claim about the late-night contract addendum still needed verification?",
+      "taskCompleteText": "<b>Aisha:</b> The draft asks who approved the addendum. Leave approval unresolved in the ticket.",
+      "answers": [
+        "Whether the addendum was drafted by the newsroom.",
+        "Whether the addendum was sent to the travel office.",
+        "Whether the addendum was removed from the archive.",
+        "Who approved the late-night contract addendum."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft is one source. Find the open question that keeps us from naming an approver.",
+      "taskInstructions": "In the May 2023 GoalPost capture, read <b>Open questions</b> below <b>INTERNAL PREVIEW</b>. If the tab is closed, search Cyber Search for <b>wayback machine</b>, open the archive, and submit `www.goalpost.net`. Select <b>May 2023</b> and `/articles/preview-investigation`.",
+      "taskQuestion": "Which claim about the late-night contract addendum still needed verification?",
+      "taskCompleteText": "<b>Shade:</b> The copy desk can cite the open approval question. The draft supplies no confirmed approver.",
+      "answers": [
+        "Whether the addendum was drafted by the newsroom.",
+        "Whether the addendum was sent to the travel office.",
+        "Whether the addendum was removed from the archive.",
+        "Who approved the late-night contract addendum."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Find the verification question we can describe to readers without naming anyone from the draft.",
+      "taskInstructions": "In the May 2023 GoalPost capture, read <b>Open questions</b> below <b>INTERNAL PREVIEW</b>. If the tab is closed, search Cyber Search for <b>wayback machine</b>, open the archive, and submit `www.goalpost.net`. Select <b>May 2023</b> and `/articles/preview-investigation`.",
+      "taskQuestion": "Which claim about the late-night contract addendum still needed verification?",
+      "taskCompleteText": "<b>Riley:</b> The approval was still being checked. That is enough detail for the public explanation.",
+      "answers": [
+        "Whether the addendum was drafted by the newsroom.",
+        "Whether the addendum was sent to the travel office.",
+        "Whether the addendum was removed from the archive.",
+        "Who approved the late-night contract addendum."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

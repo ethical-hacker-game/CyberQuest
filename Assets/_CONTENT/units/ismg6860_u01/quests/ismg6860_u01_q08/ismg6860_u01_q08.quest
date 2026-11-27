@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q08",
-  "cityIndex": 3689,
-  "questIconID": "quest_icon_whois_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q08_t00_unlock_whoislens",
-    "ismg6860_u01_q08_t01",
-    "ismg6860_u01_q08_t02"
+    "ismg6860_u01_q08_t01_collection_source",
+    "ismg6860_u01_q08_t02_duplicate_provenance",
+    "ismg6860_u01_q08_t03_source_reference"
   ],
-  "requiredQuestID": "ismg6860_u01_d02",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Whois Recon",
-      "questDescription": "NexaCore has authorized a public registration-record review of shadowtech.com. Identify the listed registrant, preserve the relevant lookup context, and keep attribution separate from what the WHOIS record actually proves.",
-      "questCompleteText": "<b>Taylor:</b> You documented Riley Calder as the listed registrant while preserving the lookup context and attribution limits. The evidence is ready for a separate decision about how to handle the exposed personal data.",
-      "questCharacterID": "u01_taylor_chen",
-      "appScenarioID": ""
+      "questName": "Trace a Finding to Its Source",
+      "questDescription": "Use theHarvester's Nova run record to give the duty engineer a traceable hostname entry.",
+      "questCompleteText": "<b>Aisha:</b> The inventory keeps each hostname with its dated sources. Next, pick the Netcraft view that can check the hostname on the chart.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Trace a Finding to Its Source",
+      "questDescription": "Use theHarvester to give the desk a dated source it can cite for a Nova hostname.",
+      "questCompleteText": "<b>Shade:</b> I can trace the hostname back to its dated record. Now pick the Netcraft view that can check the hostname on the chart.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Trace a Finding to Its Source",
+      "questDescription": "Use theHarvester to give readers a source and collection date for the Nova hostname on the chart.",
+      "questCompleteText": "<b>Riley:</b> Readers have the provider, date and URL for the observation. Next, find the Netcraft view that lets them check the hostname on the chart.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

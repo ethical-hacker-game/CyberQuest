@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q18",
-  "cityIndex": 4404,
-  "questIconID": "quest_icon_osint_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q18_t01",
-    "ismg6860_u01_q18_t02",
-    "ismg6860_u01_q18_t03"
+    "ismg6860_u01_q18_t01_export_classification",
+    "ismg6860_u01_q18_t02_exposed_fields",
+    "ismg6860_u01_q18_t03_payment_review"
   ],
-  "requiredQuestID": "ismg6860_u01_q16",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "OSINT Recon",
-      "questDescription": "Samira asks you to plan the opening reconnaissance for Neon Vault within its bug-bounty scope. Choose a public-source starting point, then use the OSINT Framework directory to identify tools for file metadata and public domain or contact discovery. Selecting a tool does not mean you have run it or confirmed a finding.",
-      "questCompleteText": "<b>Samira:</b> You chose a scoped public-source start and identified ExifTool and theHarvester in the framework. Those are tool leads for an authorized investigation; no Neon Vault exposure has been confirmed here.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": ""
+      "questName": "Read the Two Exports",
+      "questDescription": "Verify what the two NexaCore images expose and prepare a finding the owner can investigate.",
+      "questCompleteText": "<b>Aisha:</b> The ticket records the exposed fields and asks NexaCore to verify the flagged payments against its records.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Two Exports",
+      "questDescription": "Check what the NexaCore images can support before the copy desk writes a claim about the payments.",
+      "questCompleteText": "<b>Shade:</b> We can defend the exposure claim. The payment claim stays open until NexaCore checks its records.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Two Exports",
+      "questDescription": "Document what the NexaCore images exposed so the correction can explain the risk without circulating client records.",
+      "questCompleteText": "<b>Riley:</b> Readers can understand the exposure from the field categories. NexaCore can verify the flagged entries through its own records.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

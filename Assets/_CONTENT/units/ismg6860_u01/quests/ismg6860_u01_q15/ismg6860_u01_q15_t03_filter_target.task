@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q15_t03_filter_target",
+  "parentQuestID": "ismg6860_u01_q15",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Keep every part of the schedule in the comparison. Find the highlighted change that would generate an unnecessary alert.",
+      "taskInstructions": "On the same comparison screen, review the highlighted changes on <b>Nova Solutions | News</b>.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison.",
+      "taskQuestion": "Which changing element should the filter ignore when monitoring the published schedule?",
+      "taskCompleteText": "<b>Aisha:</b> Filter the visitor counter. The ticket still needs to capture any change to the schedule.",
+      "answers": [
+        "The listed opening time.",
+        "The listed closing time.",
+        "The listed days of service.",
+        "The visitor counter."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> A second highlight could make this look like a bigger update. Pick the one we can filter out of the schedule check.",
+      "taskInstructions": "On the same comparison screen, review the highlighted changes on <b>Nova Solutions | News</b>.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison.",
+      "taskQuestion": "Which changing element should the filter ignore when monitoring the published schedule?",
+      "taskCompleteText": "<b>Shade:</b> The visitor counter went from 1200 to 1248. Filter that line and keep the posted hours visible.",
+      "answers": [
+        "The listed opening time.",
+        "The listed closing time.",
+        "The listed days of service.",
+        "The visitor counter."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader checking the desk hours needs to see every schedule change. Which highlighted line can we ignore for that purpose?",
+      "taskInstructions": "On the same comparison screen, review the highlighted changes on <b>Nova Solutions | News</b>.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison.",
+      "taskQuestion": "Which changing element should the filter ignore when monitoring the published schedule?",
+      "taskCompleteText": "<b>Riley:</b> Ignore the visitor counter. Leave the days and hours in the comparison.",
+      "answers": [
+        "The listed opening time.",
+        "The listed closing time.",
+        "The listed days of service.",
+        "The visitor counter."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

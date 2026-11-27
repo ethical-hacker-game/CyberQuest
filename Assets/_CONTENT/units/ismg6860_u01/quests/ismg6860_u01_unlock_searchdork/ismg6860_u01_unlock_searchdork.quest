@@ -1,0 +1,32 @@
+{
+  "questID": "ismg6860_u01_unlock_searchdork",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_unlock_searchdork_t01_unlock"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Find a Search Filter",
+      "questDescription": "GoalPost is the archive precedent. For the separate NexaCore review, we need CyberSearch to narrow the result to an image.",
+      "questCompleteText": "<b>Aisha:</b> Use the format filter in CyberSearch for the separate NexaCore exhibit.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Find a Search Filter",
+      "questDescription": "The archive supports the GoalPost draft. The desk now has a different lead, a NexaCore export with a known format.",
+      "questCompleteText": "<b>Shade:</b> The operator pack is ready. Start with the NexaCore filename and its file format.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Find a Search Filter",
+      "questDescription": "The draft survived in an archive. Equip the search filters so readers can trace the separate NexaCore reference back to its source.",
+      "questCompleteText": "<b>Riley:</b> Run the file-type comparison in CyberSearch and keep the original source link.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

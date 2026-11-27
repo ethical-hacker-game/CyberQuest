@@ -78,11 +78,7 @@ namespace VoltstroStudios.UnityWebBrowser.Core
         public Resolution Resolution
         {
             get => resolution;
-            set
-            {
-                resolution = value;
-                Resize(value);
-            }
+            set => RequestResize(value);
         }
 
         #endregion
@@ -302,8 +298,12 @@ namespace VoltstroStudios.UnityWebBrowser.Core
         private CancellationTokenSource cancellationSource;
 
         private object resizeLock;
-        private NativeArray<byte> textureData;
         internal NativeArray<byte> nextTextureData;
+        private Resolution? requestedResolution;
+        private Resolution bufferResolution;
+        private bool sendResize;
+        private bool waitingForResizeFrame;
+        private bool frameAvailable;
 
         /// <summary>
         ///     Creates a new <see cref="WebBrowserClient"/> instance
@@ -361,8 +361,8 @@ namespace VoltstroStudios.UnityWebBrowser.Core
                     false);
                 WebBrowserUtils.SetAllTextureColorToOne(BrowserTexture, backgroundColor);
                 resizeLock = new object();
-                textureData = BrowserTexture.GetRawTextureData<byte>();
-                nextTextureData = new NativeArray<byte>(textureData.ToArray(), Allocator.Persistent);
+                bufferResolution = resolution;
+                nextTextureData = new NativeArray<byte>(BrowserTexture.GetRawTextureData<byte>().Length, Allocator.Persistent);
             }
             
             string browserEngineMainDir = WebBrowserUtils.GetAdditionFilesDirectory();
@@ -545,22 +545,25 @@ namespace VoltstroStudios.UnityWebBrowser.Core
                 logger.Debug("UWB startup success, connecting...");
                 communicationsManager.Connect();
 
-                //Fire OnClientConnected on main thread
-                await using (UniTask.ReturnToMainThread())
+                await UniTask.SwitchToMainThread();
+                if (HasDisposed)
+                    return;
+
+                try
                 {
-                    try
+                    if (headless && requestedResolution is { } size)
                     {
-                        OnClientConnected?.Invoke();
+                        requestedResolution = null;
+                        communicationsManager.ExecuteTask(() => communicationsManager.Resize(size));
                     }
-                    catch (Exception ex)
-                    {
-                        //This shouldn't ever happen
-                        logger.Warn($"An error occured invoking OnClientConnected! {ex}");
-                    }
+                    OnClientConnected?.Invoke();
+                }
+                catch (Exception ex)
+                {
+                    logger.Warn($"An error occurred invoking OnClientConnected! {ex}");
                 }
 
-                //Create pixel data loop in headless mode
-                if(headless)
+                if (headless || HasDisposed)
                     return;
                 
                 Thread pixelDataLoopThread = new(PixelDataLoop)
@@ -572,10 +575,8 @@ namespace VoltstroStudios.UnityWebBrowser.Core
             catch (Exception ex)
             {
                 logger.Error($"An error occured while waiting to connect to the UWB engine process! {ex}");
-                await using (UniTask.ReturnToMainThread())
-                {
-                    Dispose();
-                }
+                await UniTask.SwitchToMainThread();
+                Dispose();
             }
         }
 
@@ -604,21 +605,31 @@ namespace VoltstroStudios.UnityWebBrowser.Core
                     if (token.IsCancellationRequested)
                         return;
 
-                    markerGetPixels.Begin();
+                    using (markerGetPixels.Auto())
                     {
                         lock (resizeLock)
                         {
-                            markerGetPixelsRpc.Begin();
-                            {
-                                communicationsManager.GetPixels();
-                            }
-                            markerGetPixelsRpc.End();
+                            if (token.IsCancellationRequested)
+                                return;
 
-                            textureData.CopyFrom(nextTextureData);
+                            if (sendResize)
+                            {
+                                sendResize = false;
+                                communicationsManager.Resize(bufferResolution);
+                            }
+
+                            var pixelReader = communicationsManager.pixelsEventTypeReader;
+                            pixelReader.FrameReceived = false;
+                            using (markerGetPixelsRpc.Auto())
+                                communicationsManager.GetPixels();
+
+                            if (pixelReader.FrameReceived)
+                            {
+                                frameAvailable = true;
+                                waitingForResizeFrame = false;
+                            }
                         }
                     }
-                    markerGetPixels.End();
-
                     frames++;
                 }
                 catch (TaskCanceledException)
@@ -637,14 +648,70 @@ namespace VoltstroStudios.UnityWebBrowser.Core
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public void LoadTextureData()
         {
-            if (!IsConnected)
+            if (headless || HasDisposed || !IsConnected || !Monitor.TryEnter(resizeLock))
                 return;
 
-            Texture2D texture = BrowserTexture;
+            bool upload = false;
+            try
+            {
+                if (frameAvailable)
+                {
+                    frameAvailable = false;
+                    if (requestedResolution is not { } target || SameSize(target, bufferResolution))
+                    {
+                        int width = (int)bufferResolution.Width;
+                        int height = (int)bufferResolution.Height;
+                        if (BrowserTexture.width != width || BrowserTexture.height != height)
+                            BrowserTexture.Reinitialize(width, height);
 
-            markerLoadTextureApply.Begin();
-            texture.Apply(false);
-            markerLoadTextureApply.End();
+                        BrowserTexture.GetRawTextureData<byte>().CopyFrom(nextTextureData);
+                        upload = true;
+                    }
+                }
+
+                if (!waitingForResizeFrame && requestedResolution is { } requested)
+                    PrepareResize(requested);
+            }
+            finally
+            {
+                Monitor.Exit(resizeLock);
+            }
+
+            if (upload)
+            {
+                using (markerLoadTextureApply.Auto())
+                    BrowserTexture.Apply(false);
+            }
+        }
+
+        private static bool SameSize(Resolution first, Resolution second) =>
+            first.Width == second.Width && first.Height == second.Height;
+
+        private void PrepareResize(Resolution requested)
+        {
+            if (SameSize(requested, bufferResolution))
+            {
+                requestedResolution = null;
+                return;
+            }
+
+            // The pixel stream identifies frames by byte count. Use a different-sized buffer first
+            // if the old and new viewports have the same pixel count.
+            Resolution target = requested;
+            if ((ulong)requested.Width * requested.Height == (ulong)bufferResolution.Width * bufferResolution.Height)
+            {
+                target = requested.Height > 1
+                    ? new Resolution(requested.Width, requested.Height - 1)
+                    : new Resolution(requested.Width - 1, requested.Height);
+            }
+            int length = checked((int)((ulong)target.Width * target.Height * 4));
+            var buffer = new NativeArray<byte>(length, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);
+            nextTextureData.Dispose();
+            nextTextureData = buffer;
+            communicationsManager.pixelsEventTypeReader.SetPixelDataArray(buffer);
+            bufferResolution = target;
+            waitingForResizeFrame = true;
+            sendResize = true;
         }
 
         #region FPS
@@ -975,22 +1042,32 @@ namespace VoltstroStudios.UnityWebBrowser.Core
         public void Resize(Resolution newResolution)
         {
             CheckIfIsReadyAndConnected();
+            RequestResize(newResolution);
+        }
 
-            if (!headless)
+        /// <summary>
+        ///     Requests a viewport size, coalescing changes until the client can display the next frame.
+        ///     Call from Unity's main thread.
+        /// </summary>
+        public void RequestResize(Resolution newResolution)
+        {
+            if (HasDisposed || newResolution.Width == 0 || newResolution.Height == 0)
+                return;
+
+            resolution = newResolution;
+            if (!HasInitialized)
+                return;
+
+            if (headless)
             {
-                lock (resizeLock)
-                {
-                    BrowserTexture.Reinitialize((int)newResolution.Width, (int)newResolution.Height);
-                    textureData = BrowserTexture.GetRawTextureData<byte>();
-
-                    nextTextureData.Dispose();
-                    nextTextureData = new NativeArray<byte>(textureData.ToArray(), Allocator.Persistent);
-                    communicationsManager.pixelsEventTypeReader.SetPixelDataArray(nextTextureData);
-                }
+                if (IsConnected)
+                    communicationsManager.ExecuteTask(() => communicationsManager.Resize(newResolution));
+                else
+                    requestedResolution = newResolution;
+                return;
             }
-            
-            communicationsManager.Resize(newResolution);
-            logger.Debug($"Resized to {newResolution}.");
+
+            requestedResolution = newResolution;
         }
 
         /// <summary>

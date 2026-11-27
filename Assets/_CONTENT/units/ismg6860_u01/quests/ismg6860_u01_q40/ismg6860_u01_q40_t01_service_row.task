@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q40_t01_service_row",
+  "parentQuestID": "ismg6860_u01_q40",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Both Shadowtrace route displays put `198.51.100.42` at the destination in the same saved exercise. For the ticket's service example, cite a row from this separate lab report.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `nmap 10.7.3.12` to open the saved lab report. Confirm its address on the <b>Nmap scan report for</b> line, then find the row beneath <b>PORT STATE SERVICE</b>.",
+      "taskQuestion": "Which port and protocol does the service row list?",
+      "taskCompleteText": "<b>Aisha:</b> The service row lists 8084/tcp for the lab host. Put that in the ticket before recording the other columns.",
+      "answers": [
+        "80/tcp",
+        "8084/udp",
+        "8084/tcp",
+        "443/tcp"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The two Shadowtrace displays agree on `198.51.100.42` and belong to one saved exercise. The desk has a separate lab exhibit for its service claim. Give me the exact port it cites.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `nmap 10.7.3.12` to open the saved lab report. Confirm its address on the <b>Nmap scan report for</b> line, then find the row beneath <b>PORT STATE SERVICE</b>.",
+      "taskQuestion": "Which port and protocol does the service row list?",
+      "taskCompleteText": "<b>Shade:</b> The source line the desk can cite is 8084/tcp in the separate lab report.",
+      "answers": [
+        "8084/tcp",
+        "443/tcp",
+        "80/tcp",
+        "8084/udp"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader can check `198.51.100.42` in both displays of the saved Shadowtrace exercise. Give them a line to check in the separate lab report, too.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `nmap 10.7.3.12` to open the saved lab report. Confirm its address on the <b>Nmap scan report for</b> line, then find the row beneath <b>PORT STATE SERVICE</b>.",
+      "taskQuestion": "Which port and protocol does the service row list?",
+      "taskCompleteText": "<b>Riley:</b> Readers can match 8084/tcp to the service row and check the lab address in the header.",
+      "answers": [
+        "443/tcp",
+        "8084/udp",
+        "80/tcp",
+        "8084/tcp"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

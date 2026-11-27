@@ -43,6 +43,7 @@ public class PlayerController : GameSystemComponent
     {
         if (ActiveTask == null || (!done && !skipped) ||
             (expectedTaskID != null && ActiveTask.taskID != expectedTaskID) ||
+            (skipped && ActiveTask.data?.CanSkip != true) ||
             !TaskScoring.Complete(ActiveTask.data, ActiveTask.info, minigameScore,
                 skipped, CheatsManager.CheatingActivated))
             return false;

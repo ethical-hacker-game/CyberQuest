@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q23_t03_attribution_caption",
+  "parentQuestID": "ismg6860_u01_q23",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_document_metadata_and_provenance",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Back to Nova. I need a public caption that the evidence supports and a source trail the duty engineer can review.",
+      "taskInstructions": "Review the guide's audience line. Apply the same evidence standard to the Nova draft caption, <i>A Nova employee changed the page.</i> The earlier Maltego exhibit showed a Nova team-page link to candidate A's public profile. The ExifTool output recorded an Author field for the annual report. WebSite-Watcher showed that Nova's posted service desk hours expanded on November 2.\n\n<i>Guide closed? Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>.</i>",
+      "taskQuestion": "Which edit should the desk make before publication?",
+      "taskCompleteText": "<b>Aisha:</b> The caption records the page change. The restricted notes retain the cross-link for review and leave the editor field open.",
+      "answers": [
+        "Name the linked employee as editor. Keep the team-page link in restricted notes.",
+        "Report the schedule change. Keep the team-page link in restricted notes.",
+        "Report the schedule change. Delete the team-page link from the restricted notes.",
+        "Name the report's recorded author as editor. Keep the PDF metadata in restricted notes."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Back to Nova. I can defend a caption about the page. Before deadline, choose what the desk will print and what stays in the source file.",
+      "taskInstructions": "Review the guide's audience line. Apply the same evidence standard to the Nova draft caption, <i>A Nova employee changed the page.</i> The earlier Maltego exhibit showed a Nova team-page link to candidate A's public profile. The ExifTool output recorded an Author field for the annual report. WebSite-Watcher showed that Nova's posted service desk hours expanded on November 2.\n\n<i>Guide closed? Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>.</i>",
+      "taskQuestion": "Which edit should the desk make before publication?",
+      "taskCompleteText": "<b>Shade:</b> Run the observed change under its own caption. Keep the cross-link on file if the attribution comes back under review.",
+      "answers": [
+        "Name the linked employee as editor. Keep the team-page link in restricted notes.",
+        "Report the schedule change. Delete the team-page link from the restricted notes.",
+        "Report the schedule change. Keep the team-page link in restricted notes.",
+        "Name the report's recorded author as editor. Keep the PDF metadata in restricted notes."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Back to Nova. Make the correction checkable and keep the personal reference in the desk's source notes.",
+      "taskInstructions": "Review the guide's audience line. Apply the same evidence standard to the Nova draft caption, <i>A Nova employee changed the page.</i> The earlier Maltego exhibit showed a Nova team-page link to candidate A's public profile. The ExifTool output recorded an Author field for the annual report. WebSite-Watcher showed that Nova's posted service desk hours expanded on November 2.\n\n<i>Guide closed? Search CyberSearch for <b>NorthTec password</b> and open <b>Creating Strong Passwords at NorthTec (Training Guide)</b>.</i>",
+      "taskQuestion": "Which edit should the desk make before publication?",
+      "taskCompleteText": "<b>Riley:</b> Readers get the observed page change. The desk keeps the cross-link for review and leaves the editor's identity open.",
+      "answers": [
+        "Name the linked employee as editor. Keep the team-page link in restricted notes.",
+        "Report the schedule change. Delete the team-page link from the restricted notes.",
+        "Name the report's recorded author as editor. Keep the PDF metadata in restricted notes.",
+        "Report the schedule change. Keep the team-page link in restricted notes."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

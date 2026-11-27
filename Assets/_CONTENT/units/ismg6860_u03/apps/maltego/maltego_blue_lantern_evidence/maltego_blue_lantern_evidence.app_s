@@ -1,0 +1,111 @@
+{
+  "appID": "maltego",
+  "scenarioID": "maltego_blue_lantern_evidence",
+  "header": "Maltego",
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 0
+  },
+  "stages": [
+    {
+      "stageID": "lantern_graph",
+      "frames": [
+        {
+          "imageName": "lantern_graph",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "lantern_marked",
+          "linkPoistion": {
+            "x": 369,
+            "y": 554
+          },
+          "linkSize": {
+            "x": 144,
+            "y": 26
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "lantern_marked",
+      "frames": [
+        {
+          "imageName": "lantern_marked",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "lantern_graph",
+          "linkPoistion": {
+            "x": 369,
+            "y": 554
+          },
+          "linkSize": {
+            "x": 144,
+            "y": 26
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "lantern_open",
+          "linkPoistion": {
+            "x": 521,
+            "y": 554
+          },
+          "linkSize": {
+            "x": 171,
+            "y": 26
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "lantern_open",
+      "frames": [
+        {
+          "imageName": "lantern_open",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "lantern_graph",
+          "linkPoistion": {
+            "x": 369,
+            "y": 554
+          },
+          "linkSize": {
+            "x": 144,
+            "y": 26
+          }
+        },
+        {
+          "textToInput": "",
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 521,
+            "y": 554
+          },
+          "linkSize": {
+            "x": 171,
+            "y": 26
+          }
+        }
+      ]
+    }
+  ]
+}

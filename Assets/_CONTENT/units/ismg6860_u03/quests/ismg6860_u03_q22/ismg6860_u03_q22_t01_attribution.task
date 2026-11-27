@@ -1,0 +1,53 @@
+{
+  "parentQuestID": "ismg6860_u03_q22",
+  "articleID": null,
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": false,
+  "taskID": "ismg6860_u03_q22_t01_attribution",
+  "TaskType": "SingleChoice",
+  "variants": [
+    {
+      "taskMessage": "<b>Asha Moreno:</b> IT can act on the DNS discrepancy. Decide how we should describe its connection to Blue Lantern at the Harborview briefing.",
+      "taskInstructions": "Compare the marker cluster and the open findings in <b>Maltego</b>.",
+      "taskQuestion": "How should the briefing classify the DNS discrepancy?",
+      "taskCompleteText": "<b>Asha Moreno:</b> Keep the discrepancy in the evidence package and leave its link to Blue Lantern open.",
+      "answers": [
+        "Include it in the marker cluster because its report arrived that day.",
+        "Record the DNS discrepancy and keep its campaign attribution open.",
+        "Leave it out of the briefing because attribution is still open.",
+        "Combine it with the West Gate access reports as one finding."
+      ],
+      "correctAnswer": 1,
+      "persona": "Whitehat Hacker"
+    },
+    {
+      "taskMessage": "<b>Felix Rane:</b> The resolver comparison is solid evidence. Decide how much it supports about the campaign itself.",
+      "taskInstructions": "Compare the marker cluster and the open findings in <b>Maltego</b>.",
+      "taskQuestion": "How should the briefing classify the DNS discrepancy?",
+      "taskCompleteText": "<b>Felix Rane:</b> Keep the discrepancy in the evidence package and leave its link to Blue Lantern open.",
+      "answers": [
+        "Include it in the marker cluster because its report arrived that day.",
+        "Record the DNS discrepancy and keep its campaign attribution open.",
+        "Leave it out of the briefing because attribution is still open.",
+        "Combine it with the West Gate access reports as one finding."
+      ],
+      "correctAnswer": 1,
+      "persona": "Blackhat Hacker"
+    },
+    {
+      "taskMessage": "<b>Imani Vale:</b> Staff need a clear warning about the resolver issue. Decide how to report the finding with the right level of certainty.",
+      "taskInstructions": "Compare the marker cluster and the open findings in <b>Maltego</b>.",
+      "taskQuestion": "How should the briefing classify the DNS discrepancy?",
+      "taskCompleteText": "<b>Imani Vale:</b> Keep the discrepancy in the evidence package and leave its link to Blue Lantern open.",
+      "answers": [
+        "Include it in the marker cluster because its report arrived that day.",
+        "Record the DNS discrepancy and keep its campaign attribution open.",
+        "Leave it out of the briefing because attribution is still open.",
+        "Combine it with the West Gate access reports as one finding."
+      ],
+      "correctAnswer": 1,
+      "persona": "Hacktivist"
+    }
+  ]
+}

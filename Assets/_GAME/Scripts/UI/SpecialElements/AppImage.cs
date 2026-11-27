@@ -58,6 +58,8 @@ public class AppImage : MonoBehaviour, IQuestActionContinue
         if (Application.isPlaying == false)
             return;
 
+        ForceStop();
+        UnloadAllStageImages();
         image = GetComponent<Image>();
         this.appScenario = appScenario;
 
@@ -273,7 +275,7 @@ public class AppImage : MonoBehaviour, IQuestActionContinue
 
         if (ActiveStage.links.IsNullOrEmpty())
         {
-            if (UIManagerType == CommonUISolver.UIManagerTypes.GameplayUIManager)
+            if (!ActiveStage.holdFinalFrame && UIManagerType == CommonUISolver.UIManagerTypes.GameplayUIManager)
                 StartStage("exit");
             return;
         }

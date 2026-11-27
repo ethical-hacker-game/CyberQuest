@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q02_t03_friendship",
+  "parentQuestID": "ismg6860_u01_q02",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> One detail in the false post would have sounded familiar to readers who followed Wilkerson. I want to know what they could already have recognized.",
+      "taskInstructions": "Find Eli Masters in the second paragraph. Read what Wilkerson had said about her in public.\n\n<i>Tab closed? Search CyberSearch for <b>George Wilkerson</b> and open the GoalPost report.</i>",
+      "taskQuestion": "Why could the reference to Masters make the post sound credible?",
+      "taskCompleteText": "<b>Samira:</b> Wilkerson had publicly called Masters a longtime friend. The brief leaves open how the impersonator learned of that friendship.",
+      "answers": [
+        "Masters had vouched for this particular announcement.",
+        "Masters had issued earlier statements for DataSequence.",
+        "Wilkerson had spoken publicly about their friendship."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

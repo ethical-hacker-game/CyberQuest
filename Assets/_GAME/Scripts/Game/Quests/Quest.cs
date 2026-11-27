@@ -179,8 +179,12 @@ public class Quest : IValidateContent
 
     public string GetQuestNameWithProgress(string taskID, int personaIndex)
     {
-        string taskIndex = "X";
+        return $"<size=75%>{GetQuestProgress(taskID, personaIndex)}</size> {GetQuestName(personaIndex)}";
+    }
 
+    public string GetQuestProgress(string taskID, int personaIndex)
+    {
+        string taskIndex = "X";
         for (int i = 0; i < taskIDs.Count; i++)
         {
             if (taskIDs[i] == taskID)
@@ -189,11 +193,10 @@ public class Quest : IValidateContent
                 break;
             }
         }
-        
         if (taskIDs.Count > 1)
-            return $"<size=75%>({taskIndex}/{taskIDs.Count})</size> {GetQuestName(personaIndex)}";
+            return $"({taskIndex}/{taskIDs.Count})";
         else
-            return GetQuestName(personaIndex);
+            return "";
     }
 
     public bool ValidateContent(out string validationMessage)

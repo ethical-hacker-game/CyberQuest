@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q35_t03_round_trip_times",
+  "parentQuestID": "ismg6860_u01_q35",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The report has a slow intermediate reply. Compare it with later measurements before we put a latency finding in the ticket.",
+      "taskInstructions": "Select <b>Trace</b> if setup is still open. In <b>Report</b>, compare <b>Avg ms</b> at hops <b>3</b>, <b>4</b>, and <b>7</b>.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "What does the timing comparison show about the delay at hop 3?",
+      "taskCompleteText": "<b>Aisha:</b> Hop 3 averaged 184 ms, hop 4 averaged 22 ms, and Nova averaged 31 ms. The high round-trip time did not persist to the destination in this trace.",
+      "answers": [
+        "The destination was slower than hop 3.",
+        "The high timing continued through hop 7.",
+        "Hop 3 was slow, and later replies were faster.",
+        "The increase in timing first appeared at hop 4."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor circled the slow row. See whether the rest of the trace supports calling the whole route slow.",
+      "taskInstructions": "Select <b>Trace</b> if setup is still open. In <b>Report</b>, compare <b>Avg ms</b> at hops <b>3</b>, <b>4</b>, and <b>7</b>.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "What does the timing comparison show about the delay at hop 3?",
+      "taskCompleteText": "<b>Shade:</b> We can quote 184 ms for hop 3. The destination averaged 31 ms, so the desk can describe the slow intermediate reply on its own.",
+      "answers": [
+        "Hop 3 was slow, and later replies were faster.",
+        "The destination was slower than hop 3.",
+        "The high timing continued through hop 7.",
+        "The increase in timing first appeared at hop 4."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A tall bar will draw readers' eyes. Check how the timings further along the route compare.",
+      "taskInstructions": "Select <b>Trace</b> if setup is still open. In <b>Report</b>, compare <b>Avg ms</b> at hops <b>3</b>, <b>4</b>, and <b>7</b>.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "What does the timing comparison show about the delay at hop 3?",
+      "taskCompleteText": "<b>Riley:</b> Hop 3 averaged 184 ms and the destination averaged 31 ms. A caption can give both measurements and let readers see where the delay was observed.",
+      "answers": [
+        "The destination was slower than hop 3.",
+        "The high timing continued through hop 7.",
+        "The increase in timing first appeared at hop 4.",
+        "Hop 3 was slow, and later replies were faster."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

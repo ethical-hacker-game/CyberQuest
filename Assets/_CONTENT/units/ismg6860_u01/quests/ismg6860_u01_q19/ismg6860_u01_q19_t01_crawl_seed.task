@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q19_t01_crawl_seed",
+  "parentQuestID": "ismg6860_u01_q19",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The NexaCore exhibits were two specific exports. Before I cite a tally from the Charisse desk exhibit, check which subject the report is configured to cover.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Read the prefilled <b>Search seed</b> field.",
+      "taskQuestion": "Which subject is selected for this crawl?",
+      "taskCompleteText": "<b>Aisha:</b> Charisse Morgangood is the search seed. Keep it with the tally so the owner can reproduce the report.",
+      "answers": ["Charisse Morgangood", "George Wilkerson", "Eli Masters", "NexaCore Operations"],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The NexaCore images give us two exhibits to cite. This crawl is a separate file for the desk. Check whose name is in the search field before we quote it.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Read the prefilled <b>Search seed</b> field.",
+      "taskQuestion": "Which subject is selected for this crawl?",
+      "taskCompleteText": "<b>Shade:</b> The field names Charisse Morgangood. Quote the result against that seed and keep it in its own exhibit.",
+      "answers": ["George Wilkerson", "Eli Masters", "Charisse Morgangood", "NexaCore Operations"],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We can describe the fields in the NexaCore exports without circulating the rows. Use the separate WebScrape exhibit to see how a broader result list is built.",
+      "taskInstructions": "In the game browser, search CyberSearch for <b>webscrape.io</b> and open <b>Public Web Crawl</b>. Read the prefilled <b>Search seed</b> field.",
+      "taskQuestion": "Which subject is selected for this crawl?",
+      "taskCompleteText": "<b>Riley:</b> Charisse Morgangood is the subject of the report. The search seed gives readers a way to identify the same exhibit.",
+      "answers": ["George Wilkerson", "Charisse Morgangood", "Eli Masters", "NexaCore Operations"],
+      "correctAnswer": 1
+    }
+  ]
+}

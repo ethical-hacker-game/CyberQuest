@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q25_t03_family_context",
+  "parentQuestID": "ismg6860_u01_q25",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The second record includes more publicly available information than the ticket needs. Decide what to leave out of the public sidebar.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Then enter <b>sherlock \"Brian Simpson\"</b>. Compare the kinds of material listed in both results, then return to the question.",
+      "taskQuestion": "Which material from Brian's result should the public sidebar omit?",
+      "taskCompleteText": "<b>Aisha:</b> Leave the family material and personal contact clue out of the public sidebar. Record only the professional detail needed for the review.",
+      "answers": [
+        "Family photos, family blog posts, and the personal contact clue",
+        "The contact clue alone, keeping the family photos and posts",
+        "The professional profile link and the company named in it",
+        "The family posts alone, keeping the photos and contact clue"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The second result gives the copy desk plenty of publicly available information. Cut the material that adds nothing to the professional claim.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Then enter <b>sherlock \"Brian Simpson\"</b>. Compare the kinds of material listed in both results, then return to the question.",
+      "taskQuestion": "Which material from Brian's result should the public sidebar omit?",
+      "taskCompleteText": "<b>Shade:</b> Cut the family material and personal contact clue. Keep the source with the professional claim so the desk can defend it.",
+      "answers": [
+        "Family photos, family blog posts, and the personal contact clue",
+        "The contact clue alone, keeping the family photos and posts",
+        "The professional profile link and the company named in it",
+        "The family posts alone, keeping the photos and contact clue"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The second result mixes a job title with publicly available information about home life. Review what the sidebar can safely leave out.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Then enter <b>sherlock \"Brian Simpson\"</b>. Compare the kinds of material listed in both results, then return to the question.",
+      "taskQuestion": "Which material from Brian's result should the public sidebar omit?",
+      "taskCompleteText": "<b>Riley:</b> The public version can cite the professional source. Leave out the family material and personal contact clue.",
+      "answers": [
+        "Family photos, family blog posts, and the personal contact clue",
+        "The contact clue alone, keeping the family photos and posts",
+        "The professional profile link and the company named in it",
+        "The family posts alone, keeping the photos and contact clue"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_ethical_reconnaissance"
+}

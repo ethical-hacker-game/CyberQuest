@@ -10,7 +10,7 @@
       "correctAnswer": 3,
       "persona": "Universal Persona Content",
       "taskMessage": "<b>Dana Osei:</b> The listing mixes BridgeWorks configuration with Halloway drawings. Now check the enabled service account associated with that name. Halloway's two shifts run from 06:00 to 22:00 local time.",
-      "taskInstructions": "Run <b>enum4linux -U 10.30.14.52</b> and compare the svc_bridgeworks last-logon timestamp with the shift window.",
+      "taskInstructions": "Run `enum4linux -U 10.30.14.52` and compare the svc_bridgeworks last-logon timestamp with the shift window.",
       "taskQuestion": "What does the account's last logon timestamp tell you?",
       "taskCompleteText": "<b>Dana Osei:</b> Correct. The enabled account authenticated at 02:41, outside both Halloway shifts. That is recent use, not evidence of a dormant account."
     }

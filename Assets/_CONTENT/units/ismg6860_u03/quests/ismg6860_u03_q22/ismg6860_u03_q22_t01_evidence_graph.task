@@ -1,0 +1,38 @@
+{
+  "parentQuestID": "ismg6860_u03_q22",
+  "articleID": null,
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": false,
+  "taskID": "ismg6860_u03_q22_t01_evidence_graph",
+  "TaskType": "Action",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Asha Moreno:</b> Before the Harborview briefing, review the redacted evidence graph. I need to know which findings we can tie to Blue Lantern.",
+      "taskInstructions": "Open <b>Maltego</b> from Apps, select <b>Open marker cluster</b>, then <b>Compare open findings</b>.",
+      "taskQuestion": "Review both groups of Blue Lantern evidence.",
+      "taskCompleteText": "<b>Asha Moreno:</b> Use both groups to decide how the DNS finding should be reported.",
+      "actionType": "app_stage_changed",
+      "actionTag": "lantern_open"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Felix Rane:</b> The redacted graph keeps the marked artifacts beside leads that still need corroboration. Review both sets before we close the case.",
+      "taskInstructions": "Open <b>Maltego</b> from Apps, select <b>Open marker cluster</b>, then <b>Compare open findings</b>.",
+      "taskQuestion": "Review both groups of Blue Lantern evidence.",
+      "taskCompleteText": "<b>Felix Rane:</b> Use both groups to decide how the DNS finding should be recorded.",
+      "actionType": "app_stage_changed",
+      "actionTag": "lantern_open"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Imani Vale:</b> The briefing needs enough detail to help staff recognize the pattern and keep the people involved private. Review the redacted evidence graph.",
+      "taskInstructions": "Open <b>Maltego</b> from Apps, select <b>Open marker cluster</b>, then <b>Compare open findings</b>.",
+      "taskQuestion": "Review both groups of Blue Lantern evidence.",
+      "taskCompleteText": "<b>Imani Vale:</b> Use both groups to decide what the DNS finding supports.",
+      "actionType": "app_stage_changed",
+      "actionTag": "lantern_open"
+    }
+  ]
+}

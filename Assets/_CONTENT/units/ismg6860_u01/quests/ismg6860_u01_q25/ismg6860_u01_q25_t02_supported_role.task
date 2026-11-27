@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q25_t02_supported_role",
+  "parentQuestID": "ismg6860_u01_q25",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give me one sentence for the comparison notes. Keep the organization attached to the role.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Read the role and organization on the announcement line, then return to the question.",
+      "taskQuestion": "Which statement can you attribute to the announcement?",
+      "taskCompleteText": "<b>Aisha:</b> The announcement lists Tunde as Head of HR at TechNova. Keep that citation with the TechNova example.",
+      "answers": [
+        "TechNova listed Tunde as its marketing lead.",
+        "Nova Solutions listed Tunde as its Head of HR.",
+        "TechNova listed Tunde as its Head of HR.",
+        "TechNova listed Tunde as its CEO."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I can use one supported line. Make sure the title and company come from the same record.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Read the role and organization on the announcement line, then return to the question.",
+      "taskQuestion": "Which statement can you attribute to the announcement?",
+      "taskCompleteText": "<b>Shade:</b> Head of HR at TechNova is the line the source supports. File it with the TechNova example.",
+      "answers": [
+        "TechNova listed Tunde as its marketing lead.",
+        "Nova Solutions listed Tunde as its Head of HR.",
+        "TechNova listed Tunde as its Head of HR.",
+        "TechNova listed Tunde as its CEO."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should be able to trace the role to the organization that reported it. Check how the sentence should read.",
+      "taskInstructions": "Open the in-game Terminal and enter <b>sherlock \"Tunde Adetokunbo\"</b>. Read the role and organization on the announcement line, then return to the question.",
+      "taskQuestion": "Which statement can you attribute to the announcement?",
+      "taskCompleteText": "<b>Riley:</b> We can attribute the TechNova HR role to the announcement. The Nova Solutions correction keeps its own sources.",
+      "answers": [
+        "TechNova listed Tunde as its marketing lead.",
+        "Nova Solutions listed Tunde as its Head of HR.",
+        "TechNova listed Tunde as its Head of HR.",
+        "TechNova listed Tunde as its CEO."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

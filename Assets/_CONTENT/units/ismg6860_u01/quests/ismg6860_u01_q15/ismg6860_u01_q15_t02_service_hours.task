@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q15_t02_service_hours",
+  "parentQuestID": "ismg6860_u01_q15",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The first check gives us the starting point. Compare the posted schedule with the next observation so the ticket records the change.",
+      "taskInstructions": "On the comparison screen, read the old and new lines under <b>Service desk hours</b>.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison.",
+      "taskQuestion": "How did Nova's published service desk hours change between the November 1 and 2 observations?",
+      "taskCompleteText": "<b>Aisha:</b> The November 2 capture adds Saturday and extends the posted day from 09:00-17:00 to 08:00-18:00 UTC.",
+      "answers": [
+        "They changed to Monday-Saturday, 08:00-18:00 UTC.",
+        "They changed to Monday-Saturday, 09:00-17:00 UTC.",
+        "They changed to Monday-Friday, 08:00-18:00 UTC.",
+        "They stayed Monday-Friday, 09:00-17:00 UTC."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor says the hours changed. Give me the exact schedule we can quote from the second check.",
+      "taskInstructions": "On the comparison screen, read the old and new lines under <b>Service desk hours</b>.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison.",
+      "taskQuestion": "How did Nova's published service desk hours change between the November 1 and 2 observations?",
+      "taskCompleteText": "<b>Shade:</b> We can quote Monday-Saturday, 08:00-18:00 UTC from the November 2 capture.",
+      "answers": [
+        "They changed to Monday-Saturday, 08:00-18:00 UTC.",
+        "They changed to Monday-Saturday, 09:00-17:00 UTC.",
+        "They changed to Monday-Friday, 08:00-18:00 UTC.",
+        "They stayed Monday-Friday, 09:00-17:00 UTC."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> People using the service desk need the new schedule. Check which days and hours Nova published in the later version.",
+      "taskInstructions": "On the comparison screen, read the old and new lines under <b>Service desk hours</b>.\n\nAfter reopening the app, return to the comparison. Open <b>Apps</b> > <b>WebSite-Watcher: Monitor a public page</b>. Select <b>New bookmark</b> > <b>Check</b> > <b>OK</b> > <b>Check selected</b>. Open the initial version with <b>Open bookmark</b>, then choose <b>Close tab</b> > <b>Check selected</b> > <b>Open bookmark</b> to display the November 1–2 comparison.",
+      "taskQuestion": "How did Nova's published service desk hours change between the November 1 and 2 observations?",
+      "taskCompleteText": "<b>Riley:</b> The November 2 capture shows Saturday service and longer daily hours, 08:00-18:00 UTC.",
+      "answers": [
+        "They changed to Monday-Saturday, 08:00-18:00 UTC.",
+        "They changed to Monday-Saturday, 09:00-17:00 UTC.",
+        "They changed to Monday-Friday, 08:00-18:00 UTC.",
+        "They stayed Monday-Friday, 09:00-17:00 UTC."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "parentQuestID": "ismg6860_u04_q10",
+  "articleID": null,
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": false,
+  "taskID": "ismg6860_u04_q10_t02_portal_review",
+  "TaskType": "Action",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Mara Voss:</b> The portal team has a staging candidate. Review the snapshots from an external test profile so I can give operations clear acceptance criteria.",
+      "taskInstructions": "Open <b>WebSite-Watcher</b> from Apps. Review the <b>Staging snapshot</b>, then select <b>Compare snapshots</b>.",
+      "taskQuestion": "Compare the public baseline with the staging snapshots.",
+      "taskCompleteText": "<b>Mara Voss:</b> Use these staging checks to define the acceptance criteria for production.",
+      "actionType": "app_stage_changed",
+      "actionTag": "portal_comparison"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Felix Rane:</b> The portal team supplied a staging candidate and the old public snapshots. Check whether the candidate closes both exposures and keeps the public portal available.",
+      "taskInstructions": "Open <b>WebSite-Watcher</b> from Apps. Review the <b>Staging snapshot</b>, then select <b>Compare snapshots</b>.",
+      "taskQuestion": "Compare the public baseline with the staging snapshots.",
+      "taskCompleteText": "<b>Felix Rane:</b> Use the comparison to set measurable checks for the release.",
+      "actionType": "app_stage_changed",
+      "actionTag": "portal_comparison"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Imani Vale:</b> The portal team shared staging snapshots. Check that the exposed pages are restricted and residents can still reach the public portal.",
+      "taskInstructions": "Open <b>WebSite-Watcher</b> from Apps. Review the <b>Staging snapshot</b>, then select <b>Compare snapshots</b>.",
+      "taskQuestion": "Compare the public baseline with the staging snapshots.",
+      "taskCompleteText": "<b>Imani Vale:</b> Use the comparison to define what operations should verify after release.",
+      "actionType": "app_stage_changed",
+      "actionTag": "portal_comparison"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "questID": "ismg6860_u01_unlock_scopeguard",
+  "cityIndex": 3148,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_unlock_scopeguard_t01_unlock",
+    "ismg6860_u01_unlock_scopeguard_t02_review"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Mark the Scope",
+      "questDescription": "Nova and Meridian share an address. Mark the limits of the Nova ticket before the duty engineer sees the chart.",
+      "questCompleteText": "<b>Aisha:</b> The chart has scope labels. Use it to qualify the reverse lookup.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Mark the Scope",
+      "questDescription": "A shared address makes a strong lead. Mark which names the desk is authorized to investigate before the headline runs.",
+      "questCompleteText": "<b>Shade:</b> The shared address is still usable. Carry its scope label into the caption.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Mark the Scope",
+      "questDescription": "Meridian belongs on the diagram for context. Mark the boundary so readers can see where the Nova commission ends.",
+      "questCompleteText": "<b>Riley:</b> The scope card shows why Meridian appears. Carry it into the reverse lookup.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

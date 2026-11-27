@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_unlock_redactionpreview_t01_unlock",
+  "parentQuestID": "ismg6860_u01_unlock_redactionpreview",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The privacy review needs a source trail and a public sidebar. Prepare a preview with both audiences in mind.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Redaction Preview</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Redaction Preview.",
+      "taskCompleteText": "<b>Aisha:</b> Redaction Preview is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "redactionpreview"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk needs enough source detail to defend the story. Prepare a separate sidebar for publication.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Redaction Preview</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Redaction Preview.",
+      "taskCompleteText": "<b>Shade:</b> Redaction Preview is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "redactionpreview"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can verify the employee's public role. Prepare a preview that keeps family material out of their copy.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Redaction Preview</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Redaction Preview.",
+      "taskCompleteText": "<b>Riley:</b> Redaction Preview is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "redactionpreview"
+    }
+  ],
+  "requiredForProgress": true
+}

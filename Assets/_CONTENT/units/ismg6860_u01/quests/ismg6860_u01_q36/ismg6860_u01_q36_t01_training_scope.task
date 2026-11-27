@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q36_t01_training_scope",
+  "parentQuestID": "ismg6860_u01_q36",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The route trace recorded replies and a timeout. Check what Zenmap discovered on the separate private training range `192.168.56.0/29` before drawing any conclusions about host identity.",
+      "taskInstructions": "In <b>Apps</b>, open <b>Zenmap: Local host discovery</b>. From a blank window, replay the saved lab scan. Enter `192.168.56.0/29` in <b>Target</b>, select <b>Profile</b> > <b>Ping scan</b>, and enter `nmap -sn -PR 192.168.56.0/29` in the simulated <b>Command</b> field. Select <b>Scan</b> and wait for <b>Nmap Output</b>. If the scan is already open, select <b>Scan</b> > <b>New Window</b> from the menu and replay it.",
+      "taskQuestion": "Open the local host-discovery results for `192.168.56.0/29`.",
+      "taskCompleteText": "<b>Aisha:</b> Zenmap displayed the host-discovery results for the private training range `192.168.56.0/29`.",
+      "actionType": "app_stage_completed",
+      "actionTag": "zenmap_local_discovery__results"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Keep trace replies, timeouts, and host identity separate in the copy. Open Zenmap's saved result for the private training range `192.168.56.0/29`.",
+      "taskInstructions": "In <b>Apps</b>, open <b>Zenmap: Local host discovery</b>. From a blank window, replay the saved lab scan. Enter `192.168.56.0/29` in <b>Target</b>, select <b>Profile</b> > <b>Ping scan</b>, and enter `nmap -sn -PR 192.168.56.0/29` in the simulated <b>Command</b> field. Select <b>Scan</b> and wait for <b>Nmap Output</b>. If the scan is already open, select <b>Scan</b> > <b>New Window</b> from the menu and replay it.",
+      "taskQuestion": "Open the local host-discovery results for `192.168.56.0/29`.",
+      "taskCompleteText": "<b>Shade:</b> Zenmap displayed the host-discovery results for the private training range `192.168.56.0/29`.",
+      "actionType": "app_stage_completed",
+      "actionTag": "zenmap_local_discovery__results"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The Nova trace showed one kind of reply. Open Zenmap's private training result for `192.168.56.0/29` and keep any claims about host identity tied to the evidence.",
+      "taskInstructions": "In <b>Apps</b>, open <b>Zenmap: Local host discovery</b>. From a blank window, replay the saved lab scan. Enter `192.168.56.0/29` in <b>Target</b>, select <b>Profile</b> > <b>Ping scan</b>, and enter `nmap -sn -PR 192.168.56.0/29` in the simulated <b>Command</b> field. Select <b>Scan</b> and wait for <b>Nmap Output</b>. If the scan is already open, select <b>Scan</b> > <b>New Window</b> from the menu and replay it.",
+      "taskQuestion": "Open the local host-discovery results for `192.168.56.0/29`.",
+      "taskCompleteText": "<b>Riley:</b> Zenmap displayed the host-discovery results for the private training range `192.168.56.0/29`.",
+      "actionType": "app_stage_completed",
+      "actionTag": "zenmap_local_discovery__results"
+    }
+  ]
+}

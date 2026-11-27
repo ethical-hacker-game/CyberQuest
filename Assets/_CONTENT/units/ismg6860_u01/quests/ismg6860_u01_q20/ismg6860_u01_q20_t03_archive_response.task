@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q20_t03_archive_response",
+  "parentQuestID": "ismg6860_u01_q20",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_archives",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The GoalPost draft was marked uncleared in the earlier archive exhibit. Give the editor a response that <link=\"u01_web_archives\"><u>limits exposure from a sensitive capture</u></link>.",
+      "taskInstructions": "Use the earlier GoalPost capture described above. Assume the live draft is still reachable. Choose the instruction the editor should send to the authorized site owner.",
+      "taskQuestion": "Which response addresses the original draft, the known capture, and the uncertainty about other copies?",
+      "taskCompleteText": "<b>Aisha:</b> Have the owner restrict the live draft and log the capture URL and time in the ticket. Request archive removal and track other copies as an open check.",
+      "answers": [
+        "Restrict the original. Record the capture URL and time, then close the case on the assumption that the archive will expire.",
+        "Keep the original public. Record the capture URL and time, request archive removal, and wait for the archive operator.",
+        "Restrict the original. Record the capture URL and time, request archive removal, and mark all other copies removed after confirmation.",
+        "Restrict the original. Record the capture URL and time, request removal from the archive operator, and mark other copies unverified."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The GoalPost exhibit gives us a dated capture of an uncleared draft. I need a <link=\"u01_web_archives\"><u>response the editor can defend</u></link> if a copy turns up later.",
+      "taskInstructions": "Use the earlier GoalPost capture described above. Assume the live draft is still reachable. Choose the instruction the editor should send to the authorized site owner.",
+      "taskQuestion": "Which response addresses the original draft, the known capture, and the uncertainty about other copies?",
+      "taskCompleteText": "<b>Shade:</b> Keep the dated capture in the restricted source file. The owner can lock the draft and request removal of the known capture. Other copies are still unverified.",
+      "answers": [
+        "Restrict the original. Record the capture URL and time, request archive removal, and mark all other copies removed after confirmation.",
+        "Restrict the original. Record the capture URL and time, request removal from the archive operator, and mark other copies unverified.",
+        "Keep the original public. Record the capture URL and time, request archive removal, and wait for the archive operator.",
+        "Restrict the original. Record the capture URL and time, then close the case on the assumption that the archive will expire."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The GoalPost archive still showed an uncleared draft at the recorded capture date. Choose a <link=\"u01_web_archives\"><u>response to the archived copy</u></link> that protects the people named in it.",
+      "taskInstructions": "Use the earlier GoalPost capture described above. Assume the live draft is still reachable. Choose the instruction the editor should send to the authorized site owner.",
+      "taskQuestion": "Which response addresses the original draft, the known capture, and the uncertainty about other copies?",
+      "taskCompleteText": "<b>Riley:</b> The owner can restrict the draft and request removal without circulating it. Keep the capture details in the restricted record and mark other copies as unverified.",
+      "answers": [
+        "Keep the original public. Record the capture URL and time, request archive removal, and wait for the archive operator.",
+        "Restrict the original. Record the capture URL and time, request archive removal, and mark all other copies removed after confirmation.",
+        "Restrict the original. Record the capture URL and time, request removal from the archive operator, and mark other copies unverified.",
+        "Restrict the original. Record the capture URL and time, then close the case on the assumption that the archive will expire."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "taskID": "ismg6860_u01_q09_t03_open_search_dns",
+  "parentQuestID": "ismg6860_u01_q09",
+  "TaskType": "Website",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Open the hostname index so we can check the Nova entry for the ticket.",
+      "taskInstructions": "In Terminal, run `netcraft search`. Leave <b>Search DNS</b> open in the browser and check the task.",
+      "taskQuestion": "Open Search DNS for the Nova hostname review.",
+      "taskCompleteText": "<b>Aisha:</b> The browser is on Search DNS.",
+      "correctAnswer": "searchdns.netcraft.com/"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Pull up the hostname index. I want to see what it has on Nova before the chart goes to the desk.",
+      "taskInstructions": "In Terminal, run `netcraft search`. Leave <b>Search DNS</b> open in the browser and check the task.",
+      "taskQuestion": "Open Search DNS for the Nova hostname review.",
+      "taskCompleteText": "<b>Shade:</b> Search DNS is open for the Nova check.",
+      "correctAnswer": "searchdns.netcraft.com/"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Open the hostname index we'll use to check the Nova label on the public chart.",
+      "taskInstructions": "In Terminal, run `netcraft search`. Leave <b>Search DNS</b> open in the browser and check the task.",
+      "taskQuestion": "Open Search DNS for the Nova hostname review.",
+      "taskCompleteText": "<b>Riley:</b> Search DNS is open. We can start with the domain on the chart.",
+      "correctAnswer": "searchdns.netcraft.com/"
+    }
+  ]
+}

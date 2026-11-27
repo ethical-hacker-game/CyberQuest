@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Mara Voss:</b> Select a remediation sequence that addresses the Critical patch gap and produces closure evidence.",
-      "taskInstructions": "Use <link=\"u04_remediation_planning\"><u>remediation planning</u></link> and the findings shown for NB-FIN-07.",
+      "taskInstructions": "Use <link=\"u04_remediation_planning\"><u>remediation planning</u></link> and the findings shown for `NB-FIN-07`.",
       "taskQuestion": "What should Northbridge do first?",
       "taskCompleteText": "<b>Mara Voss:</b> Correct. Patch the host through controlled change, enforce its baseline, and run a targeted host retest.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> Choose the sequence that removes the Critical patch gap and proves the host no longer presents the same opening.",
-      "taskInstructions": "Use <link=\"u04_remediation_planning\"><u>remediation planning</u></link> and the findings shown for NB-FIN-07.",
+      "taskInstructions": "Use <link=\"u04_remediation_planning\"><u>remediation planning</u></link> and the findings shown for `NB-FIN-07`.",
       "taskQuestion": "What should Northbridge do first?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. A controlled patch and targeted retest remove the verified opening rather than relocating it.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> Choose a fix with a measurable outcome for the neglected finance endpoint.",
-      "taskInstructions": "Use <link=\"u04_remediation_planning\"><u>remediation planning</u></link> and the findings shown for NB-FIN-07.",
+      "taskInstructions": "Use <link=\"u04_remediation_planning\"><u>remediation planning</u></link> and the findings shown for `NB-FIN-07`.",
       "taskQuestion": "What should Northbridge do first?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. The targeted retest provides evidence that the patch gap is closed.",
       "answers": [

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q39_t02_final_hop",
+  "parentQuestID": "ismg6860_u01_q39",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The duty engineer needs a row number for the destination. Use the address in the header to find the matching observation.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `traceroute www.ctf.shadowtrace.net` to display the saved exercise. Match the IPv4 address in the header to the last numbered row above <b>traceroute completed.</b>.",
+      "taskQuestion": "Which row shows the destination from the header?",
+      "taskCompleteText": "<b>Aisha:</b> Hop 12 lists `198.51.100.42`, the same address as the header. Use that row for the comparison with the Windows record.",
+      "answers": [
+        "Hop 1 (10.0.0.1)",
+        "Hop 10 (198.51.100.36)",
+        "Hop 11 (198.51.100.40)",
+        "Hop 12 (198.51.100.42)"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give the desk a row it can point to if someone challenges the destination in the caption.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `traceroute www.ctf.shadowtrace.net` to display the saved exercise. Match the IPv4 address in the header to the last numbered row above <b>traceroute completed.</b>.",
+      "taskQuestion": "Which row shows the destination from the header?",
+      "taskCompleteText": "<b>Shade:</b> Hop 12 is the row the desk can cite with the header. Both show `198.51.100.42`.",
+      "answers": [
+        "Hop 11 (198.51.100.40)",
+        "Hop 12 (198.51.100.42)",
+        "Hop 10 (198.51.100.36)",
+        "Hop 1 (10.0.0.1)"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Point readers to the numbered row where they can check the destination address again.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `traceroute www.ctf.shadowtrace.net` to display the saved exercise. Match the IPv4 address in the header to the last numbered row above <b>traceroute completed.</b>.",
+      "taskQuestion": "Which row shows the destination from the header?",
+      "taskCompleteText": "<b>Riley:</b> Readers can match `198.51.100.42` in the header to hop 12, the final numbered row.",
+      "answers": [
+        "Hop 12 (198.51.100.42)",
+        "Hop 1 (10.0.0.1)",
+        "Hop 11 (198.51.100.40)",
+        "Hop 10 (198.51.100.36)"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

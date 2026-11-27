@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q16_t01_editorial_status",
+  "parentQuestID": "ismg6860_u01_q16",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_archives",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Use the Wayback Machine to locate the GoalPost exhibit Samira flagged. The ticket needs the status shown in the capture.",
+      "taskInstructions": "In the game browser, search Cyber Search for <b>wayback machine</b> and open <b>Internet Archive: Wayback Machine</b>. Enter `www.goalpost.net` in the archive search bar and press Enter. Select <b>May</b> in the <b>2023</b> row, then open `/articles/preview-investigation`. Read the <b>DRAFT</b> line below the working title and return to the quest.",
+      "taskQuestion": "What release status does the captured investigation draft show?",
+      "taskCompleteText": "<b>Aisha:</b> The captured page marks the draft as uncleared and says the names and dates are placeholders.",
+      "answers": [
+        "Cleared for publication with corrections pending.",
+        "Uncleared for release, with placeholder names and dates.",
+        "Scheduled for publication on the date of the capture.",
+        "Published and later withdrawn by the newsroom."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Find the GoalPost draft in the Wayback Machine. Check how the newsroom marked it before the editor calls it a published story.",
+      "taskInstructions": "In the game browser, search Cyber Search for <b>wayback machine</b> and open <b>Internet Archive: Wayback Machine</b>. Enter `www.goalpost.net` in the archive search bar and press Enter. Select <b>May</b> in the <b>2023</b> row, then open `/articles/preview-investigation`. Read the <b>DRAFT</b> line below the working title and return to the quest.",
+      "taskQuestion": "What release status does the captured investigation draft show?",
+      "taskCompleteText": "<b>Shade:</b> The copy was still uncleared when captured. We'll describe it as a draft.",
+      "answers": [
+        "Cleared for publication with corrections pending.",
+        "Uncleared for release, with placeholder names and dates.",
+        "Scheduled for publication on the date of the capture.",
+        "Published and later withdrawn by the newsroom."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Find the GoalPost draft in the Wayback Machine. We can explain its release status without repeating any names.",
+      "taskInstructions": "In the game browser, search Cyber Search for <b>wayback machine</b> and open <b>Internet Archive: Wayback Machine</b>. Enter `www.goalpost.net` in the archive search bar and press Enter. Select <b>May</b> in the <b>2023</b> row, then open `/articles/preview-investigation`. Read the <b>DRAFT</b> line below the working title and return to the quest.",
+      "taskQuestion": "What release status does the captured investigation draft show?",
+      "taskCompleteText": "<b>Riley:</b> Readers can be told the captured page was a draft with placeholders.",
+      "answers": [
+        "Cleared for publication with corrections pending.",
+        "Uncleared for release, with placeholder names and dates.",
+        "Scheduled for publication on the date of the capture.",
+        "Published and later withdrawn by the newsroom."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

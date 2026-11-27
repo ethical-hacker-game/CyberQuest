@@ -1,26 +1,38 @@
 {
   "questID": "ismg6860_u01_q21",
-  "cityIndex": 3143,
-  "questIconID": "quest_icon_traceroute_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q21_t01",
-    "ismg6860_u01_q21_t02",
-    "ismg6860_u01_q21_t03_packet_rush"
+    "ismg6860_u01_q21_t01_seed_entity",
+    "ismg6860_u01_q21_t02_separate_candidates",
+    "ismg6860_u01_q21_t03_company_cross_link",
+    "ismg6860_u01_q21_t04_unresolved_title"
   ],
-  "requiredQuestID": "ismg6860_u01_q20",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Traceroute Mapping",
-      "questDescription": "<b>Samira:</b> Trace the route to www.ctf.shadowtrace.net, count the numbered hops, and identify one intermediate address. The trace offers a partial view of the path, not a complete network map. Then practice keeping a packet intact in a routing exercise.",
-      "questCompleteText": "<b>Samira:</b> You counted 12 displayed hops, identified the address at hop 6, and completed the packet-routing exercise. A trace shows responding hops on this attempt; it does not prove the path is fixed.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": ""
+      "questName": "Keep the Candidates Separate",
+      "questDescription": "Use Maltego to check which public profile the evidence connects to the name in the draft.",
+      "questCompleteText": "<b>Aisha:</b> Record the company cross-link in the restricted ticket. Keep the second profile unresolved and leave responsibility for the page change open.",
+      "questCharacterID": "u01_aisha_karim",
+      "appScenarioID": "maltego_identity"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Keep the Candidates Separate",
+      "questDescription": "Check the two Maltego leads before the editor puts the name beside the page change.",
+      "questCompleteText": "<b>Shade:</b> We have one cross-link we can cite internally. Pull the attribution from the draft while we check the document's own evidence.",
+      "questCharacterID": "u01_shade",
+      "appScenarioID": "maltego_identity"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Keep the Candidates Separate",
+      "questDescription": "Review the public profile matches in Maltego before publishing anyone's name.",
+      "questCompleteText": "<b>Riley:</b> Keep the source reference with the desk. The profile comparison gives us no basis to name someone as responsible for the change.",
+      "questCharacterID": "u01_riley_park",
+      "appScenarioID": "maltego_identity"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q35_t02_probe_settings",
+  "parentQuestID": "ismg6860_u01_q35",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_reading_a_route_measurement",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs the sampling settings so someone can repeat the measurement.",
+      "taskInstructions": "In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Compare <b>Probes per TTL</b> with <b>Maximum TTL</b> and <b>Lifetime</b>. Leave the trace ready.\n\nFor background, read <link=\"u01_reading_a_route_measurement\"><u>Reading a Route Measurement</u></link> in Cyberpedia.",
+      "taskQuestion": "What does the value 3 in Probes per TTL count?",
+      "taskCompleteText": "<b>Aisha:</b> The trace makes three attempts at each TTL it tests. The maximum TTL and the per-probe timeout are separate settings.",
+      "answers": [
+        "Probes sent across the entire trace.",
+        "Probes sent at each tested TTL.",
+        "TTL positions tested before the trace stops.",
+        "Replies required before a hop appears."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Before we quote any timing, check how many chances each hop had to reply.",
+      "taskInstructions": "In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Compare <b>Probes per TTL</b> with <b>Maximum TTL</b> and <b>Lifetime</b>. Leave the trace ready.\n\nFor background, read <link=\"u01_reading_a_route_measurement\"><u>Reading a Route Measurement</u></link> in Cyberpedia.",
+      "taskQuestion": "What does the value 3 in Probes per TTL count?",
+      "taskCompleteText": "<b>Shade:</b> The count is three probes per TTL. Keep that with the measurements so the caption has a clear basis.",
+      "answers": [
+        "Probes sent across the entire trace.",
+        "TTL positions tested before the trace stops.",
+        "Replies required before a hop appears.",
+        "Probes sent at each tested TTL."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A blank row can mean several things. First establish how the trace samples each hop.",
+      "taskInstructions": "In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Compare <b>Probes per TTL</b> with <b>Maximum TTL</b> and <b>Lifetime</b>. Leave the trace ready.\n\nFor background, read <link=\"u01_reading_a_route_measurement\"><u>Reading a Route Measurement</u></link> in Cyberpedia.",
+      "taskQuestion": "What does the value 3 in Probes per TTL count?",
+      "taskCompleteText": "<b>Riley:</b> Each tested TTL gets three probes. That gives readers a denominator for the replies and timeouts.",
+      "answers": [
+        "Probes sent at each tested TTL.",
+        "Probes sent across the entire trace.",
+        "TTL positions tested before the trace stops.",
+        "Replies required before a hop appears."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_reading_a_web_response",
+  "videoURL": null,
+  "title": "Reading a Web Response",
+  "content": "A web response records what a server or intermediary returned for a particular request. Read the request URL, response status, and relevant headers together. Their meaning depends on the method, the observed request, and when it was made.\n\n<b>Follow the fields in the saved comparison</b>\nIn the crawler and FreePress exhibits, the request URL identifies the resource requested. A redirect response can include a Location header that points to another URL or a relative path. Resolve a relative path against the request URL. A 404 means the responder reported that it could not find a current representation, or was unwilling to disclose that one exists. Record that result as an observation tied to the request.\n\n<b>Interpretation check</b>\nA browser's Network panel shows a redirect followed by a successful response. Which row supports the original URL's redirect and which supports the destination's success? Server-side configuration or change records can help an authorized owner explain why the redirect occurred.",
+  "links": []
+}

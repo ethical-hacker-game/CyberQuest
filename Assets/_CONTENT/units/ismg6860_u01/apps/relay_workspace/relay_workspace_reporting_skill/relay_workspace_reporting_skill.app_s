@@ -1,0 +1,247 @@
+{
+  "appID": "relay_workspace",
+  "scenarioID": "relay_workspace_reporting_skill",
+  "header": "Build and Run a Reporting Skill",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "w": 0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "request",
+          "linkPoistion": {
+            "x": 84,
+            "y": 466
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "request",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "request",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "draft",
+          "linkPoistion": {
+            "x": 762,
+            "y": 568
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "draft",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "draft_working_1",
+          "delayMs": 640
+        },
+        {
+          "imageName": "draft_working_2",
+          "delayMs": 640
+        },
+        {
+          "imageName": "draft",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "source",
+          "linkPoistion": {
+            "x": 692,
+            "y": 211
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 26
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "source",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "source",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "changes",
+          "linkPoistion": {
+            "x": 427,
+            "y": 568
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "changes",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "changes_working_1",
+          "delayMs": 640
+        },
+        {
+          "imageName": "changes",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "skill",
+          "linkPoistion": {
+            "x": 427,
+            "y": 568
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "skill",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "skill_working_1",
+          "delayMs": 640
+        },
+        {
+          "imageName": "skill",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "new_chat",
+          "linkPoistion": {
+            "x": 427,
+            "y": 568
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "new_chat",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "new_chat",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "second_run",
+          "linkPoistion": {
+            "x": 762,
+            "y": 568
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "second_run",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "second_run_working_1",
+          "delayMs": 640
+        },
+        {
+          "imageName": "second_run_working_2",
+          "delayMs": 640
+        },
+        {
+          "imageName": "second_run",
+          "delayMs": 70
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "nextStageID": "final_report",
+          "linkPoistion": {
+            "x": 762,
+            "y": 568
+          },
+          "linkSize": {
+            "x": 206,
+            "y": 38
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "final_report",
+      "customHeader": "AI Agents Workspace",
+      "frames": [
+        {
+          "imageName": "final_report",
+          "delayMs": 70
+        }
+      ],
+      "holdFinalFrame": true,
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q49_t02_source_supported_status",
+  "parentQuestID": "ismg6860_u01_q49",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Replace the checklist status with one the duty engineer can trace to the note.",
+      "taskInstructions": "Select <b>Send follow-up</b>. In <b>Changes</b>, compare the old and new <b>Status</b> lines for the onboarding checklist.\n\n<i>Source comparison closed? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>.</i>",
+      "taskQuestion": "Which replacement status is supported by onboarding-note.md?",
+      "taskCompleteText": "<b>Aisha:</b> Record Pending review and cite onboarding-note.md. The note leaves the approval check open.",
+      "answers": [
+        "Work complete",
+        "Work blocked",
+        "Pending review",
+        "Draft not started"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Check Relay's edit against line 03 before we let it into the proof.",
+      "taskInstructions": "Select <b>Send follow-up</b>. In <b>Changes</b>, compare the old and new <b>Status</b> lines for the onboarding checklist.\n\n<i>Source comparison closed? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>.</i>",
+      "taskQuestion": "Which replacement status is supported by onboarding-note.md?",
+      "taskCompleteText": "<b>Shade:</b> Keep Pending review with the source attached. That is the status the desk can defend.",
+      "answers": [
+        "Pending review",
+        "Work complete",
+        "Work blocked",
+        "Draft not started"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check that the revised label gives readers the same status the source describes.",
+      "taskInstructions": "Select <b>Send follow-up</b>. In <b>Changes</b>, compare the old and new <b>Status</b> lines for the onboarding checklist.\n\n<i>Source comparison closed? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>.</i>",
+      "taskQuestion": "Which replacement status is supported by onboarding-note.md?",
+      "taskCompleteText": "<b>Riley:</b> Pending review tells readers what is still open. Keep the citation beside it.",
+      "answers": [
+        "Work complete",
+        "Work blocked",
+        "Draft not started",
+        "Pending review"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

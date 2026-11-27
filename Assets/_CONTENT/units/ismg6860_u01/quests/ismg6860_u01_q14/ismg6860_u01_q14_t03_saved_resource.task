@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q14_t03_saved_resource",
+  "parentQuestID": "ismg6860_u01_q14",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the engineer one file they can open from the mirror.",
+      "taskInstructions": "From the transfer summary, select <b>Browse Mirrored Website</b> → <b>Nova Solutions</b> → <b>Public resources</b> → <b>Company public profile (text)</b>. Close the log first if it is open.\n\n<i>Profile already open? Use its back arrow and select it again. Project closed? Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. In <b>Scan Rules</b>, enter <b>+novasolutions.com/* -*/downloads/*.zip -partners.example/*</b>. Select <b>OK</b> → <b>Next</b> → <b>Finish</b>. After the transfer, select <b>Next</b>.</i>",
+      "taskQuestion": "Open `/documents/public-profile.txt` in the local mirror.",
+      "taskCompleteText": "<b>Aisha:</b> The local mirror opened `/documents/public-profile.txt`. You can cite it as a saved file.",
+      "actionType": "app_stage_completed",
+      "actionTag": "winhttrack_public_mirror__document"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> A URL in the log is a lead. Find one file we can actually open from the copy.",
+      "taskInstructions": "From the transfer summary, select <b>Browse Mirrored Website</b> → <b>Nova Solutions</b> → <b>Public resources</b> → <b>Company public profile (text)</b>. Close the log first if it is open.\n\n<i>Profile already open? Use its back arrow and select it again. Project closed? Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. In <b>Scan Rules</b>, enter <b>+novasolutions.com/* -*/downloads/*.zip -partners.example/*</b>. Select <b>OK</b> → <b>Next</b> → <b>Finish</b>. After the transfer, select <b>Next</b>.</i>",
+      "taskQuestion": "Open `/documents/public-profile.txt` in the local mirror.",
+      "taskCompleteText": "<b>Shade:</b> The local mirror opened `/documents/public-profile.txt`. You can cite it as a saved file.",
+      "actionType": "app_stage_completed",
+      "actionTag": "winhttrack_public_mirror__document"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Show readers where they can open a saved document from Nova.",
+      "taskInstructions": "From the transfer summary, select <b>Browse Mirrored Website</b> → <b>Nova Solutions</b> → <b>Public resources</b> → <b>Company public profile (text)</b>. Close the log first if it is open.\n\n<i>Profile already open? Use its back arrow and select it again. Project closed? Open <b>WinHTTrack Website Copier: Public Website Mirror</b> from Apps. Select <b>Next</b>, enter <b>NovaPublicMirror</b>, then select <b>Next</b>. Choose <b>Download web site(s)</b>, enter `https://novasolutions.com/`, and select <b>Set options...</b>. In <b>Limits</b>, set <b>Maximum mirroring depth</b> to <b>3</b>. In <b>Scan Rules</b>, enter <b>+novasolutions.com/* -*/downloads/*.zip -partners.example/*</b>. Select <b>OK</b> → <b>Next</b> → <b>Finish</b>. After the transfer, select <b>Next</b>.</i>",
+      "taskQuestion": "Open `/documents/public-profile.txt` in the local mirror.",
+      "taskCompleteText": "<b>Riley:</b> The local mirror opened `/documents/public-profile.txt`. You can cite it as a saved file.",
+      "actionType": "app_stage_completed",
+      "actionTag": "winhttrack_public_mirror__document"
+    }
+  ],
+  "points": 5
+}

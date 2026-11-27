@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q27_t01_stated_purpose",
+  "parentQuestID": "ismg6860_u01_q27",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The PastebinX list is one NorthTec exhibit. CodeNest is a separate source, and the ticket needs the purpose the repository itself gives.",
+      "taskInstructions": "Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project. Read the project description.",
+      "taskQuestion": "What purpose does the project description state?",
+      "taskCompleteText": "<b>Aisha:</b> The description calls it a sample authentication script for development and testing. Record that as the project's stated purpose.",
+      "answers": [
+        "Employee password training.",
+        "Development and authentication testing.",
+        "Production access auditing.",
+        "Live account administration."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk has a line about PastebinX. Before it adds the CodeNest project to the story, check what the project says it was built for.",
+      "taskInstructions": "Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project. Read the project description.",
+      "taskQuestion": "What purpose does the project description state?",
+      "taskCompleteText": "<b>Shade:</b> The copy can call it a development and testing example. Attribute that description to the project page.",
+      "answers": [
+        "Employee password training.",
+        "Development and authentication testing.",
+        "Production access auditing.",
+        "Live account administration."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need to be able to check each NorthTec source separately. Start with the CodeNest project's own description.",
+      "taskInstructions": "Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project. Read the project description.",
+      "taskQuestion": "What purpose does the project description state?",
+      "taskCompleteText": "<b>Riley:</b> The project page describes an authentication example for development and testing. Readers can check that wording directly.",
+      "answers": [
+        "Employee password training.",
+        "Development and authentication testing.",
+        "Production access auditing.",
+        "Live account administration."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

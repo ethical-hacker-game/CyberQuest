@@ -3,9 +3,9 @@
     {
       "persona": "Universal Persona Content",
       "taskMessage": "<b>Dr. Mira Sen:</b> Where a scan starts matters as much as where it lands. The launch record must identify the approved source host, not only the destination range.",
-      "taskInstructions": "Run <b>netstat -rn</b> in the terminal and type the jump host address shown below the route table.",
+      "taskInstructions": "Run `netstat -rn` in the terminal and type the jump host address shown below the route table.",
       "taskQuestion": "What is the jump host address?",
-      "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. 10.42.18.10 is the approved jump host.",
+      "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. `10.42.18.10` is the approved jump host.",
       "correctAnswers": [
         "10.42.18.10"
       ]

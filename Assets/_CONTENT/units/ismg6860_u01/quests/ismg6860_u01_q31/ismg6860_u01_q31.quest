@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01_q31",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01_q31_t01_channel_source",
+    "ismg6860_u01_q31_t02_published_reporting_route",
+    "ismg6860_u01_q31_t03_evidence_handoff"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Choose the Reporting Route",
+      "questDescription": "Verify Summit Trust’s published phishing channel and prepare a traceable evidence handoff for the separate Nova invoice.",
+      "questCompleteText": "<b>Aisha:</b> The bank’s reporting address is sourced, and the Nova draft keeps the server observation separate from identity. Next, check the host behind a bank-branded alert.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Choose the Reporting Route",
+      "questDescription": "Check where the bank accepts phishing reports and decide what the desk can defend in the Nova handoff.",
+      "questCompleteText": "<b>Shade:</b> The desk can cite the bank’s reporting page and substantiate the Nova route finding. Next, find out whose host appears in the bank-branded alert.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Choose the Reporting Route",
+      "questDescription": "Find a publicly checkable reporting route and keep the evidence from the separate Nova invoice in an internal handoff.",
+      "questCompleteText": "<b>Riley:</b> Readers have an independent reporting route, and our internal draft preserves the Nova evidence. Next, check what the address in the bank-branded alert reveals.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

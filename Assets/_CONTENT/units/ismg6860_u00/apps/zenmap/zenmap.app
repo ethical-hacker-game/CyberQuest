@@ -2,7 +2,7 @@
   "appID": "zenmap",
   "header": "Zenmap",
   "size": {
-    "x": 800,
-    "y": 672
+    "x": 900,
+    "y": 600
   }
 }

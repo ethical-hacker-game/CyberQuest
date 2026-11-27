@@ -74,7 +74,7 @@ public static class SkillsManager
         if (IsTaskUnlockAvailable(skill) == false)
             return SkillUnlockState.TaskLocked;
 
-        if (SD_MoenyLabel.Money < skill.price)
+        if (skill.caseFunded == false && SD_MoenyLabel.Money < skill.price)
             return SkillUnlockState.NotEnoughMoney;
 
         return SkillUnlockState.Available;
@@ -90,7 +90,8 @@ public static class SkillsManager
 
         PlayerController.CurrentUnitInfo.skills ??= new List<string>();
         PlayerController.CurrentUnitInfo.skills.Add(skill.skillID);
-        SD_MoenyLabel.ChangeMoney(-skill.price);
+        if (skill.caseFunded == false && skill.price > 0)
+            SD_MoenyLabel.ChangeMoney(-skill.price);
 
         QuestActionsBridge.CallQuestAction(null,
             QuestActionsBridge.ACTION_TYPE.skill_unlocked,

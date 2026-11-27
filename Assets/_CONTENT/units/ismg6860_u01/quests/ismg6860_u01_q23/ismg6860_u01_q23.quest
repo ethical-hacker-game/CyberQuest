@@ -1,27 +1,34 @@
 {
   "questID": "ismg6860_u01_q23",
-  "cityIndex": 219,
-  "questIconID": "quest_icon_roboticscompany_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q23_t01",
-    "ismg6860_u01_q23_t02",
-    "ismg6860_u01_q23_t03",
-    "ismg6860_u01_q23_t04"
+    "ismg6860_u01_q23_t01_training_purpose",
+    "ismg6860_u01_q23_t02_exhibit_classification",
+    "ismg6860_u01_q23_t03_attribution_caption"
   ],
-  "requiredQuestID": "ismg6860_u01_q22",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Footprint Sweep",
-      "questDescription": "<b>Etienne:</b> Arcadia Robotics has found a look-alike support domain and a public phishing capture. Review what the public evidence shows, separate it from assumptions about an intruder, and recommend a proportionate response.",
-      "questCompleteText": "<b>Etienne:</b> The public capture shows a look-alike support page and a message that failed to authenticate as Arcadia. We can report the infrastructure and monitor for related activity; these findings do not confirm that anyone accessed Arcadia's network.",
-      "questCharacterID": "u01_etienne_moreau",
-      "appScenarioID": ""
+      "questName": "Identify the Document's Purpose",
+      "questDescription": "Classify the NorthTec exhibits and prepare a Nova caption the duty engineer can check.",
+      "questCompleteText": "<b>Aisha:</b> The ticket separates the NorthTec exhibits from the Nova finding. Next, review which personal details the desk needs to keep.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Identify the Document's Purpose",
+      "questDescription": "Use the NorthTec guide to decide what the desk can defend in the Nova caption.",
+      "questCompleteText": "<b>Shade:</b> We can stand behind the caption and keep the source reference on file. The personal sidebar is next on the copy desk.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Identify the Document's Purpose",
+      "questDescription": "Read the NorthTec guide and edit the Nova caption so readers can check the change without exposing a personal lead.",
+      "questCompleteText": "<b>Riley:</b> The correction records the observation and the desk keeps the source reference. Now review what the personal sidebar would disclose.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

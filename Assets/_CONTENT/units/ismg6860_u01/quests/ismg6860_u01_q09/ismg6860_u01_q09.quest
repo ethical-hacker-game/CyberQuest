@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q09",
-  "cityIndex": 3995,
-  "questIconID": "quest_icon_databreach_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q09_t01",
-    "ismg6860_u01_q09_t03_decrypt",
-    "ismg6860_u01_q09_t02"
+    "ismg6860_u01_q09_t01_search_launcher",
+    "ismg6860_u01_q09_t02_report_launcher",
+    "ismg6860_u01_q09_t03_open_search_dns"
   ],
-  "requiredQuestID": "ismg6860_u01_d03",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Email Origin Trace",
-      "questDescription": "Samira flags an urgent account-security message as a likely phishing attempt. Preserve its raw source, practice removing reversible encoding, then use EmailTrackerPro to inspect the recorded relay path. Treat the final route endpoint as a technical lead, not proof of who authored the message.",
-      "questCompleteText": "<b>Samira:</b> You preserved the message source and traced its recorded relay path to the endpoint shown in the report. That address is useful for correlation, but it does not identify the author by itself.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": "emailtrackerpro_quest_9_1"
+      "questName": "Choose the Right Netcraft View",
+      "questDescription": "Choose the Netcraft terminal options for an index lookup and a dated hosting report, then open the index for the Nova inventory check.",
+      "questCompleteText": "<b>Aisha:</b> Search DNS is ready. Next, check which hostname Netcraft indexed for Nova and cite the result in the ticket.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Choose the Right Netcraft View",
+      "questDescription": "Choose the Netcraft terminal options for the hostname index and hosting history so the desk can check each claim at its source.",
+      "questCompleteText": "<b>Shade:</b> Search DNS is ready. Next, see which Nova hostname the index gives us before we put it in the brief.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Choose the Right Netcraft View",
+      "questDescription": "Choose the Netcraft terminal options for checking Nova's hostname and hosting history, then open the index behind the public chart.",
+      "questCompleteText": "<b>Riley:</b> Search DNS is ready. Next, match an indexed Nova hostname to the chart and show readers where it came from.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

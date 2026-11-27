@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Mara Voss:</b> Compare the scanner claim with the read-only response recorded for the setup route.",
-      "taskInstructions": "Read <link=\"u04_candidate_verification\"><u>candidate and verified findings</u></link>. Run <b>nessus verify portal</b>, then read the setup finding's Output block.",
+      "taskInstructions": "Read <link=\"u04_candidate_verification\"><u>candidate and verified findings</u></link>. Run `nessus verify portal`, then read the setup finding's Output block.",
       "taskQuestion": "Which evidence verifies the exposed setup finding?",
       "taskCompleteText": "<b>Mara Voss:</b> Correct. The URL, 200 response, and matching page title corroborate the scanner claim.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> A severity label is only a claim. Check whether the route answers and identifies itself as the reported setup interface.",
-      "taskInstructions": "Read <link=\"u04_candidate_verification\"><u>candidate and verified findings</u></link>. Run <b>nessus verify portal</b>, then read the setup finding's Output block.",
+      "taskInstructions": "Read <link=\"u04_candidate_verification\"><u>candidate and verified findings</u></link>. Run `nessus verify portal`, then read the setup finding's Output block.",
       "taskQuestion": "Which evidence verifies the exposed setup finding?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. The URL, 200 response, and matching page title corroborate the scanner claim.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> A scanner label is easy to dismiss. Check whether the route answers and identifies itself as the reported setup interface.",
-      "taskInstructions": "Read <link=\"u04_candidate_verification\"><u>candidate and verified findings</u></link>. Run <b>nessus verify portal</b>, then read the setup finding's Output block.",
+      "taskInstructions": "Read <link=\"u04_candidate_verification\"><u>candidate and verified findings</u></link>. Run `nessus verify portal`, then read the setup finding's Output block.",
       "taskQuestion": "Which evidence verifies the exposed setup finding?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. The URL, 200 response, and matching page title corroborate the scanner claim.",
       "answers": [

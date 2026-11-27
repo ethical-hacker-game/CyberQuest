@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q21_t03_company_cross_link",
+  "parentQuestID": "ismg6860_u01_q21",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_osint_fundamentals",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Check which source we could cite to support the first candidate in the restricted ticket.",
+      "taskInstructions": "On the comparison graph, select `profiles.example` and run <b>To URLs [show Search Engine results]</b> from <b>All Transforms</b>. Read <b>Source evidence</b>.\n\n<i>Graph closed? In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>.</i>",
+      "taskQuestion": "Which finding gives the desk independent support for a possible match with candidate A?",
+      "taskCompleteText": "<b>Aisha:</b> The Nova team-page cross-link supports a possible association. Account control is still unverified.",
+      "answers": [
+        "The handle written in the cached profile URL.",
+        "The dashed edge from the name to the website.",
+        "The Nova Solutions team-page cross-link.",
+        "The place of the website in the results list."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Find something I could cite beyond the search result itself.",
+      "taskInstructions": "On the comparison graph, select `profiles.example` and run <b>To URLs [show Search Engine results]</b> from <b>All Transforms</b>. Read <b>Source evidence</b>.\n\n<i>Graph closed? In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>.</i>",
+      "taskQuestion": "Which finding gives the desk independent support for a possible match with candidate A?",
+      "taskCompleteText": "<b>Shade:</b> The company cross-link gives us a source for the association. It leaves account control open.",
+      "answers": [
+        "The handle written in the cached profile URL.",
+        "The Nova Solutions team-page cross-link.",
+        "The dashed edge from the name to the website.",
+        "The place of the website in the results list."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Look for a public source that supports the connection without relying on the handle alone.",
+      "taskInstructions": "On the comparison graph, select `profiles.example` and run <b>To URLs [show Search Engine results]</b> from <b>All Transforms</b>. Read <b>Source evidence</b>.\n\n<i>Graph closed? In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>.</i>",
+      "taskQuestion": "Which finding gives the desk independent support for a possible match with candidate A?",
+      "taskCompleteText": "<b>Riley:</b> The team-page cross-link supports the first candidate. Keep the reference with the source notes.",
+      "answers": [
+        "The Nova Solutions team-page cross-link.",
+        "The handle written in the cached profile URL.",
+        "The dashed edge from the name to the website.",
+        "The place of the website in the results list."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

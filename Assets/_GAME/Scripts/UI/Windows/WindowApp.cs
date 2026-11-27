@@ -65,7 +65,7 @@ public class WindowApp : WindowBase
 
     public override void ClickClose()
     {
-        if(appScenario == null || scenarioFinished == true)
+        if(appScenario == null || scenarioFinished == true || appScenario.standalone)
         {
             AppsManager.Instance.CloseApp(appReferences);
             base.ClickClose();

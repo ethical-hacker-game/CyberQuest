@@ -1,0 +1,44 @@
+{
+  "taskID": "ismg6860_u01_q09_t01_search_launcher",
+  "parentQuestID": "ismg6860_u01_q09",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The November 1 crt.sh record supplies a Nova hostname. The engineer needs a second source for the inventory. Start with Netcraft's hostname index.",
+      "taskInstructions": "In Terminal, run `netcraft --help` and read what each launcher option opens.",
+      "taskQuestion": "Which command opens the hostname index?",
+      "taskCompleteText": "<b>Aisha:</b> Search DNS opens the hostname index. That's the view the inventory needs.",
+      "answers": [
+        "netcraft search",
+        "netcraft report"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We have a dated crt.sh reference for a Nova hostname. A second source gives the desk something to check before we print the chart.",
+      "taskInstructions": "In Terminal, run `netcraft --help` and read what each launcher option opens.",
+      "taskQuestion": "Which command opens the hostname index?",
+      "taskCompleteText": "<b>Shade:</b> Search DNS is where we can check which hostnames Netcraft indexed.",
+      "answers": [
+        "netcraft search",
+        "netcraft report"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can trace the Nova hostname to the November 1 crt.sh record. Give them another place to check the chart.",
+      "taskInstructions": "In Terminal, run `netcraft --help` and read what each launcher option opens.",
+      "taskQuestion": "Which command opens the hostname index?",
+      "taskCompleteText": "<b>Riley:</b> Search DNS gives readers an index they can use to check the hostname label.",
+      "answers": [
+        "netcraft search",
+        "netcraft report"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

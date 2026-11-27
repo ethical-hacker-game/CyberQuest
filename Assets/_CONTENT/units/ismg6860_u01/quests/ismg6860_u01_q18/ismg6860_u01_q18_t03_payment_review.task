@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q18_t03_payment_review",
+  "parentQuestID": "ismg6860_u01_q18",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> There's a second export in the same directory. Check what it adds before I send the ticket to NexaCore.",
+      "taskInstructions": "In CyberSearch, search for <b>NexaCore filetype:jpg</b> and open <b>ops_archive_view.jpg</b>. Compare its payment columns and Notes with the deal fields in <b>Q4NexList.jpg</b>. Report only categories and observations.",
+      "taskQuestion": "How should the desk handle the flagged payments?",
+      "taskCompleteText": "<b>Aisha:</b> The notes flag items such as a missing invoice match. NexaCore can check the ledger and approval records before drawing a conclusion.",
+      "answers": ["Treat the notes as confirmation of unauthorized payments.", "Flag the anomalies for NexaCore to verify against its records.", "Use the client overlap to link each payment to a listed deal.", "File both images as duplicate copies of the deal register."],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor saw a second export and wants a stronger headline. See what the payment notes can actually support.",
+      "taskInstructions": "In CyberSearch, search for <b>NexaCore filetype:jpg</b> and open <b>ops_archive_view.jpg</b>. Compare its payment columns and Notes with the deal fields in <b>Q4NexList.jpg</b>. Report only categories and observations.",
+      "taskQuestion": "How should the desk handle the flagged payments?",
+      "taskCompleteText": "<b>Shade:</b> A missing invoice match gives us a question for NexaCore. Keep the allegation out of the headline while that check is open.",
+      "answers": ["Use the client overlap to link each payment to a listed deal.", "Treat the notes as confirmation of unauthorized payments.", "File both images as duplicate copies of the deal register.", "Flag the anomalies for NexaCore to verify against its records."],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The second export is already attracting accusations. Check what the notes show before we add anything to the correction.",
+      "taskInstructions": "In CyberSearch, search for <b>NexaCore filetype:jpg</b> and open <b>ops_archive_view.jpg</b>. Compare its payment columns and Notes with the deal fields in <b>Q4NexList.jpg</b>. Report only categories and observations.",
+      "taskQuestion": "How should the desk handle the flagged payments?",
+      "taskCompleteText": "<b>Riley:</b> NexaCore can verify the flagged entries privately. We can describe the exposure without circulating payment records or attributing blame.",
+      "answers": ["Flag the anomalies for NexaCore to verify against its records.", "File both images as duplicate copies of the deal register.", "Treat the notes as confirmation of unauthorized payments.", "Use the client overlap to link each payment to a listed deal."],
+      "correctAnswer": 0
+    }
+  ]
+}

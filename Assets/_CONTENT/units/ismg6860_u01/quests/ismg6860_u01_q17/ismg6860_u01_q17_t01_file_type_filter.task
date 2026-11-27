@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q17_t01_file_type_filter",
+  "parentQuestID": "ismg6860_u01_q17",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_search_engine_reconnaissance",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Wayback Machine captured GoalPost's draft on May 20, 2023. Start a separate ticket for NexaCore. The exhibit note gives us Q4NexList and says to look for a JPEG.",
+      "taskInstructions": "Use <b>filetype:pdf</b> as an example of a format filter. Choose the equivalent for the exhibit. Search Engine Reconnaissance explains how query operators narrow results.\n\nUse the Search Operators pack to choose a file-type filter for this exercise.",
+      "taskQuestion": "Which filter limits the Q4NexList search to JPEG files?",
+      "taskCompleteText": "<b>Aisha:</b> Add filetype:jpg to the filename stem. That gives the next reviewer the same query.",
+      "answers": [
+        "allintext:jpg",
+        "intitle:jpg",
+        "inanchor:jpg",
+        "filetype:jpg"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> May 20, 2023 is the date of GoalPost's Wayback capture. For the next exhibit, the desk gave me a name, Q4NexList, and a format, JPEG. Find the filter that narrows the search.",
+      "taskInstructions": "Use <b>filetype:pdf</b> as an example of a format filter. Choose the equivalent for the exhibit. Search Engine Reconnaissance explains how query operators narrow results.\n\nUse the Search Operators pack to choose a file-type filter for this exercise.",
+      "taskQuestion": "Which filter limits the Q4NexList search to JPEG files?",
+      "taskCompleteText": "<b>Shade:</b> With filetype:jpg, the desk can repeat the same search.",
+      "answers": [
+        "inanchor:jpg",
+        "allintext:jpg",
+        "filetype:jpg",
+        "intitle:jpg"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We can cite the May 20, 2023 GoalPost capture from the Wayback Machine. The next exhibit is NexaCore's Q4NexList. Start with the filename and the JPEG format so we can describe how we found it.",
+      "taskInstructions": "Use <b>filetype:pdf</b> as an example of a format filter. Choose the equivalent for the exhibit. Search Engine Reconnaissance explains how query operators narrow results.\n\nUse the Search Operators pack to choose a file-type filter for this exercise.",
+      "taskQuestion": "Which filter limits the Q4NexList search to JPEG files?",
+      "taskCompleteText": "<b>Riley:</b> With filetype:jpg, we can describe how we found the exhibit without quoting any records.",
+      "answers": [
+        "intitle:jpg",
+        "allintext:jpg",
+        "inanchor:jpg",
+        "filetype:jpg"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q03_t01_public_link",
+  "parentQuestID": "ismg6860_u01_q03",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> GoalPost says Wilkerson called Masters a longtime friend. I want to hear how Masters describes Wilkerson. Leave the personal details out of our copy.",
+      "taskInstructions": "Search CyberSearch for <b>Eli Masters</b> and open her SocialLoop profile. Find <b>Community Snapshot: Fourth of July</b> and read how Masters describes Wilkerson.",
+      "taskQuestion": "Which relationship can we attribute to Masters herself?",
+      "taskCompleteText": "<b>Samira:</b> I can cite Masters for that one word, friend. The rest of the photo caption can stay out of the story.",
+      "answers": [
+        "She describes Wilkerson as a client.",
+        "She describes Wilkerson as a colleague.",
+        "She describes Wilkerson as a friend."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

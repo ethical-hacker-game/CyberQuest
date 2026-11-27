@@ -1,26 +1,34 @@
 {
   "questID": "ismg6860_u01_q22",
-  "cityIndex": 221,
-  "questIconID": "quest_icon_corporateespionage_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q22_t01",
-    "ismg6860_u01_q22_t02",
-    "ismg6860_u01_q22_t03"
+    "ismg6860_u01_q22_t01_author_field",
+    "ismg6860_u01_q22_t02_software_field",
+    "ismg6860_u01_q22_t03_evidence_caption"
   ],
-  "requiredQuestID": "ismg6860_u01_q21",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Silent Recon",
-      "questDescription": "<b>Samira:</b> DigitDesigns reported unusual requests from an internal address. Preserve the relevant records, review a short log sample, and decide what further evidence is needed before describing this as a persistent threat.",
-      "questCompleteText": "<b>Samira:</b> You preserved the evidence, recognized requests consistent with reconnaissance, and identified what we still need to establish persistence. The sample alone does not confirm espionage or an APT.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": ""
+      "questName": "Read the Document Properties",
+      "questDescription": "Record the annual report's document properties with ExifTool so the duty engineer can reproduce the finding.",
+      "questCompleteText": "<b>Aisha:</b> Log the printed fields and leave the attribution open in the ticket. Next, check the guide to see what the document itself was meant to do.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Document Properties",
+      "questDescription": "Check whether the annual report gives the editor enough evidence to put a name in the copy.",
+      "questCompleteText": "<b>Shade:</b> Keep the software detail in the source notes and pull the byline claim. Next, check the guide for a description we can defend.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Document Properties",
+      "questDescription": "Use ExifTool to check what the report records before the correction repeats a personal attribution.",
+      "questCompleteText": "<b>Riley:</b> Keep the recorded name in the restricted source notes. Next, check the guide for a way to explain the document's purpose without naming someone.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

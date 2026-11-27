@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_unlock_searchdork_t01_unlock",
+  "parentQuestID": "ismg6860_u01_unlock_searchdork",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> GoalPost is the archive precedent. For the separate NexaCore review, we need CyberSearch to narrow the result to an image.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Search Operators</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Search Operators.",
+      "taskCompleteText": "<b>Aisha:</b> Search Operators is ready for the next assignment.",
+      "actionType": "skill_unlocked",
+      "actionTag": "searchdork"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The archive supports the GoalPost draft. The desk now has a different lead, a NexaCore export with a known format.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Search Operators</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Search Operators.",
+      "taskCompleteText": "<b>Shade:</b> Search Operators is ready for the next assignment.",
+      "actionType": "skill_unlocked",
+      "actionTag": "searchdork"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The draft survived in an archive. Equip the search filters so readers can trace the separate NexaCore reference back to its source.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Search Operators</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Search Operators.",
+      "taskCompleteText": "<b>Riley:</b> Search Operators is ready for the next assignment.",
+      "actionType": "skill_unlocked",
+      "actionTag": "searchdork"
+    }
+  ],
+  "requiredForProgress": true
+}

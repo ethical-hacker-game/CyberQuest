@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q33_t03_registration_caption",
+  "parentQuestID": "ismg6860_u01_q33",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The responder needs a caption that keeps the registration record and the message investigation separate.",
+      "taskInstructions": "Use the open ShadowTech result. Read <b>Registrant Name</b> and <b>Query performed on</b> before captioning this separate comparison record.\n\n<i>Result closed? Search CyberSearch for <b>whois lookup</b> and open <b>Whois.io: Domain Lookup</b>. Look up `shadowtech.com`.</i>",
+      "taskQuestion": "Which caption stays within the evidence from the ShadowTech record?",
+      "taskCompleteText": "<b>Aisha:</b> Whois.io listed Riley Calder as the registrant on June 15, 2025. The ticket leaves message authorship open.",
+      "answers": [
+        "The record lists Riley Calder as the registrant and confirms they sent the alert.",
+        "The record lists Riley Calder as the registrant. The message author remains unknown.",
+        "The record lists Riley Calder as the registrar. The message author remains unknown.",
+        "The record lists Riley Calder as the registrant and confirms their link to Summit Trust."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give me the caption we can keep if someone asks whether the record tells us who wrote the alert.",
+      "taskInstructions": "Use the open ShadowTech result. Read <b>Registrant Name</b> and <b>Query performed on</b> before captioning this separate comparison record.\n\n<i>Result closed? Search CyberSearch for <b>whois lookup</b> and open <b>Whois.io: Domain Lookup</b>. Look up `shadowtech.com`.</i>",
+      "taskQuestion": "Which caption stays within the evidence from the ShadowTech record?",
+      "taskCompleteText": "<b>Shade:</b> We can print that Whois.io listed Riley Calder as the registrant on June 15, 2025. Leave the alert's byline open.",
+      "answers": [
+        "The record lists Riley Calder as the registrar. The message author remains unknown.",
+        "The record lists Riley Calder as the registrant and confirms they sent the alert.",
+        "The record lists Riley Calder as the registrant and confirms their link to Summit Trust.",
+        "The record lists Riley Calder as the registrant. The message author remains unknown."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The report needs a caption a reader can verify without treating a name in the record as an accusation.",
+      "taskInstructions": "Use the open ShadowTech result. Read <b>Registrant Name</b> and <b>Query performed on</b> before captioning this separate comparison record.\n\n<i>Result closed? Search CyberSearch for <b>whois lookup</b> and open <b>Whois.io: Domain Lookup</b>. Look up `shadowtech.com`.</i>",
+      "taskQuestion": "Which caption stays within the evidence from the ShadowTech record?",
+      "taskCompleteText": "<b>Riley:</b> The June 15, 2025 lookup lists Riley Calder as the registrant. A reader would need separate evidence to identify the message author.",
+      "answers": [
+        "The record lists Riley Calder as the registrant and confirms their link to Summit Trust.",
+        "The record lists Riley Calder as the registrar. The message author remains unknown.",
+        "The record lists Riley Calder as the registrant. The message author remains unknown.",
+        "The record lists Riley Calder as the registrant and confirms they sent the alert."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

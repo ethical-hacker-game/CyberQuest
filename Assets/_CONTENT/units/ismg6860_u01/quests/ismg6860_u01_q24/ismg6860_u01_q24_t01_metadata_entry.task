@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q24_t01_metadata_entry",
+  "parentQuestID": "ismg6860_u01_q24",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_document_metadata_and_provenance",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Nova’s posted service desk hours changed on November 2, according to WebSite-Watcher. The editor’s identity remains open. For the ticket, find the catalog entry for inspecting document metadata.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Files / Metadata</b> and select entries to read their descriptions. Look for the entry described as extracting and inspecting both file and image metadata, then return to the question.",
+      "taskQuestion": "Which entry carries that description?",
+      "taskCompleteText": "<b>Aisha:</b> ExifTool is the entry to cite when we need a field stored in a document.",
+      "answers": [
+        "ExifTool",
+        "Metadata2Go",
+        "FOCA",
+        "metagoofil (GitHub)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The November 2 WebSite-Watcher comparison gives us a change to print. The sidebar adds details about an employee’s home life. Start by finding the catalog entry for the file’s own properties.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Files / Metadata</b> and select entries to read their descriptions. Look for the entry described as extracting and inspecting both file and image metadata, then return to the question.",
+      "taskQuestion": "Which entry carries that description?",
+      "taskCompleteText": "<b>Shade:</b> ExifTool gives the desk a way to check what the file itself records.",
+      "answers": [
+        "ExifTool",
+        "Metadata2Go",
+        "FOCA",
+        "metagoofil (GitHub)"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The November 2 WebSite-Watcher comparison supports a correction about service hours. We can explain that change without repeating what the sidebar says about someone’s home life. Start with the catalog entry for document properties.",
+      "taskInstructions": "In the in-game browser, open <b>osintframework.io</b>. Expand <b>Files / Metadata</b> and select entries to read their descriptions. Look for the entry described as extracting and inspecting both file and image metadata, then return to the question.",
+      "taskQuestion": "Which entry carries that description?",
+      "taskCompleteText": "<b>Riley:</b> ExifTool gives us a way to inspect the file evidence without bringing anyone’s home life into the story.",
+      "answers": [
+        "ExifTool",
+        "Metadata2Go",
+        "FOCA",
+        "metagoofil (GitHub)"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

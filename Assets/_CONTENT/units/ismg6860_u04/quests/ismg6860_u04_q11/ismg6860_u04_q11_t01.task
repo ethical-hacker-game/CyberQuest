@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Mara Voss:</b> Compare what is reachable from the internet with what an authorized scanner can observe inside Northbridge's network.",
-      "taskInstructions": "Read <link=\"u04_internal_external_view\"><u>internal and external assessment views</u></link>. Run <b>openvas report northbridge-internal</b> and review the banner and Results table.",
+      "taskInstructions": "Read <link=\"u04_internal_external_view\"><u>internal and external assessment views</u></link>. Run `openvas report northbridge-internal` and review the banner and Results table.",
       "taskQuestion": "What changes between internal and external assessment?",
       "taskCompleteText": "<b>Mara Voss:</b> Correct. The internal viewpoint adds hosts and services that do not answer directly from the internet.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Felix Rane:</b> Compare the public attack surface with the additional hosts and trust paths visible from inside the network.",
-      "taskInstructions": "Read <link=\"u04_internal_external_view\"><u>internal and external assessment views</u></link>. Run <b>openvas report northbridge-internal</b> and review the banner and Results table.",
+      "taskInstructions": "Read <link=\"u04_internal_external_view\"><u>internal and external assessment views</u></link>. Run `openvas report northbridge-internal` and review the banner and Results table.",
       "taskQuestion": "What changes between internal and external assessment?",
       "taskCompleteText": "<b>Felix Rane:</b> Correct. Internal access reveals services and paths hidden from the public viewpoint.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Imani Vale:</b> Compare the public scan with the internal systems and services that support the resident-facing portal.",
-      "taskInstructions": "Read <link=\"u04_internal_external_view\"><u>internal and external assessment views</u></link>. Run <b>openvas report northbridge-internal</b> and review the banner and Results table.",
+      "taskInstructions": "Read <link=\"u04_internal_external_view\"><u>internal and external assessment views</u></link>. Run `openvas report northbridge-internal` and review the banner and Results table.",
       "taskQuestion": "What changes between internal and external assessment?",
       "taskCompleteText": "<b>Imani Vale:</b> Correct. An external report alone cannot describe the risks inside the network.",
       "answers": [

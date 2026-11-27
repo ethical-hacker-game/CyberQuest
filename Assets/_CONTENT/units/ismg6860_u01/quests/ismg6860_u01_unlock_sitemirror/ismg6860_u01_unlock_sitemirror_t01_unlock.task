@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_unlock_sitemirror_t01_unlock",
+  "parentQuestID": "ismg6860_u01_unlock_sitemirror",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The inventory records nine internal results. Set up a local copy so the engineer can see which resources were saved.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Offline Mirror</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Offline Mirror.",
+      "taskCompleteText": "<b>Aisha:</b> Offline Mirror is ready for the next assignment.",
+      "actionType": "skill_unlocked",
+      "actionTag": "sitemirror"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The crawl gives us a list. Equip the site copier so we can defend the number of files the desk actually has.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Offline Mirror</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Offline Mirror.",
+      "taskCompleteText": "<b>Shade:</b> Offline Mirror is ready for the next assignment.",
+      "actionType": "skill_unlocked",
+      "actionTag": "sitemirror"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> We can cite the public crawl. Prepare a local copy so readers can tell which material was preserved.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Offline Mirror</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Offline Mirror.",
+      "taskCompleteText": "<b>Riley:</b> Offline Mirror is ready for the next assignment.",
+      "actionType": "skill_unlocked",
+      "actionTag": "sitemirror"
+    }
+  ],
+  "requiredForProgress": true
+}

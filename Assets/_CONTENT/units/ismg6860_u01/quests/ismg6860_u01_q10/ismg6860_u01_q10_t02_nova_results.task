@@ -1,0 +1,32 @@
+{
+  "taskID": "ismg6860_u01_q10_t02_nova_results",
+  "parentQuestID": "ismg6860_u01_q10",
+  "TaskType": "Website",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Pull up the index results so we can check the support entry for the ticket.",
+      "taskInstructions": "In <b>Netcraft Search DNS</b>, choose <b>ends with</b>, enter `novasolutions.com`, and select <b>Search</b>. Leave the results page open when checking the task.",
+      "taskQuestion": "Run the Nova domain search in Search DNS.",
+      "taskCompleteText": "<b>Aisha:</b> The results are ready. Read the Site column and the index observation date.",
+      "correctAnswer": "searchdns.netcraft.com/index.html?host=novasolutions.com&restriction=site%20ends%20with"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Run the domain search. I want to see the rows before we put a source on the caption.",
+      "taskInstructions": "In <b>Netcraft Search DNS</b>, choose <b>ends with</b>, enter `novasolutions.com`, and select <b>Search</b>. Leave the results page open when checking the task.",
+      "taskQuestion": "Run the Nova domain search in Search DNS.",
+      "taskCompleteText": "<b>Shade:</b> The search gives us the rows we can cite. Check the observation date below the table.",
+      "correctAnswer": "searchdns.netcraft.com/index.html?host=novasolutions.com&restriction=site%20ends%20with"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Open the results that a reader would get from the same domain search.",
+      "taskInstructions": "In <b>Netcraft Search DNS</b>, choose <b>ends with</b>, enter `novasolutions.com`, and select <b>Search</b>. Leave the results page open when checking the task.",
+      "taskQuestion": "Run the Nova domain search in Search DNS.",
+      "taskCompleteText": "<b>Riley:</b> The result page shows which sites were indexed and when the index was observed.",
+      "correctAnswer": "searchdns.netcraft.com/index.html?host=novasolutions.com&restriction=site%20ends%20with"
+    }
+  ]
+}

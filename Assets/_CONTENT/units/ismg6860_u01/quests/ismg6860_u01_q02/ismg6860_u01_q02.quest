@@ -1,27 +1,20 @@
 {
   "questID": "ismg6860_u01_q02",
   "cityIndex": 3690,
-  "questIconID": "quest_icon_googlehacking_1",
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q02_t00_unlock_searchdork",
-    "ismg6860_u01_q02_t01",
-    "ismg6860_u01_q02_t02",
-    "ismg6860_u01_q02_t03"
+    "ismg6860_u01_q02_t01_announcement",
+    "ismg6860_u01_q02_t02_correction",
+    "ismg6860_u01_q02_t03_friendship"
   ],
-  "requiredQuestID": "ismg6860_u01_q01",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
   "universalPersonaContent": true,
   "variants": [
     {
-      "persona": "Whitehat Hacker",
-      "questName": "Search Engine Hacking",
-      "questDescription": "Use Cyber Search to conduct NorthTec’s authorized public-source review. Identify exposed account information, verify whether passwords are present, and classify routine traffic and reconnaissance probes for the audit report.",
-      "questCompleteText": "<b>Samira:</b> You distinguished exposed account details from confirmed password exposure, chose an appropriate credential response, and classified NorthTec’s perimeter traffic. The findings are ready for the audit report.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": ""
+      "persona": "Universal Persona Content",
+      "questName": "Read the Correction",
+      "questDescription": "Samira needs the sequence of events behind the DataSequence correction. Read the GoalPost brief and identify the public detail that gave the false announcement credibility.",
+      "questCompleteText": "<b>Samira:</b> I can cite GoalPost for Wilkerson’s account of the friendship. Could a reader also see that connection in Eli Masters’ own words? Her public SocialLoop post is our next source.",
+      "questCharacterID": "u01_samira_linton"
     }
   ]
 }

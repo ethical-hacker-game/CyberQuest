@@ -44,6 +44,8 @@ public class MarketplaceUI_SkillCard : MonoBehaviour
 
         if (unlocked)
             priceLabel.text = "UNLOCKED";
+        else if (Skill.caseFunded)
+            priceLabel.text = "CASE FUNDED";
         else
             priceLabel.text = Skill.price.ToString("C0", CultureInfo.GetCultureInfo("en-US"));
     }

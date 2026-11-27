@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q29_t03_sidebar_approval",
+  "parentQuestID": "ismg6860_u01_q29",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Approve the version the duty engineer can trace to the right organization without circulating individual records.",
+      "taskInstructions": "Use these source notes to approve one public sidebar. Check the role citation, the exposure description and the case labels.\n<b>TechNova company announcement:</b> Lists Tunde Adetokunbo as Head of HR.\n<b>Separate profile comparison:</b> Family material and a personal contact clue appear in the source notes. Names of relatives are marked for removal from the draft.\n<b>NorthTec reference preview (PastebinX, 15 Apr 2024):</b> The visible fields are account identifiers and roles.\n<b>Nova Solutions:</b> The subject of the correction.\n\nUse the Redaction Preview public copy as your baseline: keep the role citation and the exposure categories, and preserve the separate case labels.",
+      "taskQuestion": "Which sidebar is ready for the public correction?",
+      "taskCompleteText": "<b>Aisha:</b> The TechNova announcement supports the role. Describe NorthTec's account identifiers and roles as categories, with private details removed.",
+      "answers": [
+        "Cite the TechNova announcement for the role. List NorthTec's categories under Nova Solutions. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. Reproduce the NorthTec account rows under NorthTec. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. List NorthTec's exposed data categories under NorthTec. Keep relatives' names for context.",
+        "Cite the TechNova announcement for the role. List NorthTec's exposed data categories under NorthTec. Omit family and contact details."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The copy desk needs one approved sidebar. Keep the source labels intact so the role and the exposure can both withstand a challenge.",
+      "taskInstructions": "Use these source notes to approve one public sidebar. Check the role citation, the exposure description and the case labels.\n<b>TechNova company announcement:</b> Lists Tunde Adetokunbo as Head of HR.\n<b>Separate profile comparison:</b> Family material and a personal contact clue appear in the source notes. Names of relatives are marked for removal from the draft.\n<b>NorthTec reference preview (PastebinX, 15 Apr 2024):</b> The visible fields are account identifiers and roles.\n<b>Nova Solutions:</b> The subject of the correction.\n\nUse the Redaction Preview public copy as your baseline: keep the role citation and the exposure categories, and preserve the separate case labels.",
+      "taskQuestion": "Which sidebar is ready for the public correction?",
+      "taskCompleteText": "<b>Shade:</b> The TechNova citation can stand on its own. Keep NorthTec's categories under NorthTec and leave the private material out of print.",
+      "answers": [
+        "Cite the TechNova announcement for the role. List NorthTec's exposed data categories under NorthTec. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. List NorthTec's categories under Nova Solutions. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. Reproduce the NorthTec account rows under NorthTec. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. List NorthTec's exposed data categories under NorthTec. Keep relatives' names for context."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Choose the sidebar readers can verify without learning who a person's relatives are or seeing individual account records.",
+      "taskInstructions": "Use these source notes to approve one public sidebar. Check the role citation, the exposure description and the case labels.\n<b>TechNova company announcement:</b> Lists Tunde Adetokunbo as Head of HR.\n<b>Separate profile comparison:</b> Family material and a personal contact clue appear in the source notes. Names of relatives are marked for removal from the draft.\n<b>NorthTec reference preview (PastebinX, 15 Apr 2024):</b> The visible fields are account identifiers and roles.\n<b>Nova Solutions:</b> The subject of the correction.\n\nUse the Redaction Preview public copy as your baseline: keep the role citation and the exposure categories, and preserve the separate case labels.",
+      "taskQuestion": "Which sidebar is ready for the public correction?",
+      "taskCompleteText": "<b>Riley:</b> Readers get the TechNova citation and a category-level description of the NorthTec preview. Family names and contact clues stay private.",
+      "answers": [
+        "Cite the TechNova announcement for the role. List NorthTec's categories under Nova Solutions. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. Reproduce the NorthTec account rows under NorthTec. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. List NorthTec's exposed data categories under NorthTec. Omit family and contact details.",
+        "Cite the TechNova announcement for the role. List NorthTec's exposed data categories under NorthTec. Keep relatives' names for context."
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "articleID": "u01_ethical_reconnaissance"
+}

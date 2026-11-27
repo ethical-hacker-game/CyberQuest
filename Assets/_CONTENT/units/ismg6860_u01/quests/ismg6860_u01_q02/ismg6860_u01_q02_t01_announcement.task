@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q02_t01_announcement",
+  "parentQuestID": "ismg6860_u01_q02",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> GoalPost ran the DataSequence brief on June 9, 2025. The editor wants to know what investors had already heard by the time the correction reached them.",
+      "taskInstructions": "In the GoalPost article, read the opening paragraph. Follow the sequence from the first post to the fall in the share price.\n\n<i>Tab closed? Search CyberSearch for <b>George Wilkerson</b> and open the GoalPost report.</i>",
+      "taskQuestion": "What was circulating when the share price fell?",
+      "taskCompleteText": "<b>Samira:</b> A fraudulent account posing as George Wilkerson had published a false company announcement.",
+      "answers": [
+        "A profit warning from the verified DataSequence account",
+        "A false announcement from an account impersonating the CEO",
+        "A market forecast that GoalPost later withdrew"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

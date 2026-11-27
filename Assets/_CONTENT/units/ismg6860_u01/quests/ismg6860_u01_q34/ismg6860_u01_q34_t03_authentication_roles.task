@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q34_t03_authentication_roles",
+  "parentQuestID": "ismg6860_u01_q34",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The reviewer needs to understand the three header checks before relying on any of them in the ticket.",
+      "taskInstructions": "Reopen the Arcadia capture in Cyber Search with <b>arcadia robotics phishing</b>. Find <b>Authentication-Results</b> in <b>Sanitized email header</b>. Read <b>Read the relay and authentication evidence</b> in the <link=\"u01_mail_routing_and_domain_authentication\"><u>email authentication guide</u></link>, then match the three checks to their roles.",
+      "taskQuestion": "Which mapping correctly describes SPF, DKIM, and DMARC?",
+      "taskCompleteText": "<b>Aisha:</b> SPF checks whether a system is authorized to send, DKIM verifies a signature, and DMARC checks alignment with the visible From domain and applies policy.",
+      "answers": [
+        "SPF checks domain alignment and applies policy. DKIM verifies a message signature. DMARC checks sending authorization.",
+        "SPF checks sending authorization. DKIM checks domain alignment and applies policy. DMARC verifies a message signature.",
+        "SPF verifies a message signature. DKIM checks sending authorization. DMARC checks domain alignment and applies policy.",
+        "SPF checks sending authorization. DKIM verifies a message signature. DMARC checks domain alignment and applies policy."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The header has three abbreviations the desk could easily mix up. Put each one against the check it actually performs.",
+      "taskInstructions": "Reopen the Arcadia capture in Cyber Search with <b>arcadia robotics phishing</b>. Find <b>Authentication-Results</b> in <b>Sanitized email header</b>. Read <b>Read the relay and authentication evidence</b> in the <link=\"u01_mail_routing_and_domain_authentication\"><u>email authentication guide</u></link>, then match the three checks to their roles.",
+      "taskQuestion": "Which mapping correctly describes SPF, DKIM, and DMARC?",
+      "taskCompleteText": "<b>Shade:</b> Keep those labels straight in the copy: SPF for sending authorization, DKIM for the signature, and DMARC for domain alignment and policy.",
+      "answers": [
+        "SPF verifies a message signature. DKIM checks sending authorization. DMARC checks domain alignment and applies policy.",
+        "SPF checks sending authorization. DKIM verifies a message signature. DMARC checks domain alignment and applies policy.",
+        "SPF checks sending authorization. DKIM checks domain alignment and applies policy. DMARC verifies a message signature.",
+        "SPF checks domain alignment and applies policy. DKIM verifies a message signature. DMARC checks sending authorization."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> If we mention mail authentication in the advisory, we should be able to explain what each check does.",
+      "taskInstructions": "Reopen the Arcadia capture in Cyber Search with <b>arcadia robotics phishing</b>. Find <b>Authentication-Results</b> in <b>Sanitized email header</b>. Read <b>Read the relay and authentication evidence</b> in the <link=\"u01_mail_routing_and_domain_authentication\"><u>email authentication guide</u></link>, then match the three checks to their roles.",
+      "taskQuestion": "Which mapping correctly describes SPF, DKIM, and DMARC?",
+      "taskCompleteText": "<b>Riley:</b> SPF covers sending authorization, DKIM covers the signature, and DMARC checks domain alignment and applies policy. Those checks give readers more context than the display name.",
+      "answers": [
+        "SPF checks sending authorization. DKIM verifies a message signature. DMARC checks domain alignment and applies policy.",
+        "SPF checks domain alignment and applies policy. DKIM verifies a message signature. DMARC checks sending authorization.",
+        "SPF checks sending authorization. DKIM checks domain alignment and applies policy. DMARC verifies a message signature.",
+        "SPF verifies a message signature. DKIM checks sending authorization. DMARC checks domain alignment and applies policy."
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_mail_routing_and_domain_authentication"
+}

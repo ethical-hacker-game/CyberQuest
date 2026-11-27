@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q27_t02_owner_response",
+  "parentQuestID": "ismg6860_u01_q27",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The employee guide explains policy. The repository lists a credentials file. The ticket needs an owner-side response if the material turns out to be real.",
+      "taskInstructions": "Compare its file list with this desk note about <i>Creating Strong Passwords at NorthTec</i>: the guide teaches password safety and account recovery. Use the file names only.\n\n<i>Project closed? Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project.</i>",
+      "taskQuestion": "What should the repository owner do if review confirms that real secrets were exposed?",
+      "taskCompleteText": "<b>Aisha:</b> The repository owner should rotate affected secrets and check access logs for signs of use around the exposure.",
+      "answers": [
+        "Remove the file and keep existing secrets in service.",
+        "Update the employee training guide and close the report.",
+        "Rotate affected secrets and review access logs.",
+        "Review repository views and defer rotation until misuse is proven."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The guide is training material. The file list raises a different question for the owner. Give the desk the response it can defend if those secrets are real.",
+      "taskInstructions": "Compare its file list with this desk note about <i>Creating Strong Passwords at NorthTec</i>: the guide teaches password safety and account recovery. Use the file names only.\n\n<i>Project closed? Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project.</i>",
+      "taskQuestion": "What should the repository owner do if review confirms that real secrets were exposed?",
+      "taskCompleteText": "<b>Shade:</b> Rotate affected secrets and review the logs. Removing the public copy still leaves any copies people already made.",
+      "answers": [
+        "Remove the file and keep existing secrets in service.",
+        "Update the employee training guide and close the report.",
+        "Rotate affected secrets and review access logs.",
+        "Review repository views and defer rotation until misuse is proven."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction can name the concern without quoting a single value. What should the repository owner do if the review confirms exposure?",
+      "taskInstructions": "Compare its file list with this desk note about <i>Creating Strong Passwords at NorthTec</i>: the guide teaches password safety and account recovery. Use the file names only.\n\n<i>Project closed? Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project.</i>",
+      "taskQuestion": "What should the repository owner do if review confirms that real secrets were exposed?",
+      "taskCompleteText": "<b>Riley:</b> Rotation protects the affected accounts. Reviewing the logs helps the owner determine whether someone used the exposed secrets.",
+      "answers": [
+        "Remove the file and keep existing secrets in service.",
+        "Update the employee training guide and close the report.",
+        "Rotate affected secrets and review access logs.",
+        "Review repository views and defer rotation until misuse is proven."
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "articleID": "u01_credential_exposure"
+}

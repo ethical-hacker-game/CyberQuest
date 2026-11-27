@@ -3,7 +3,7 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Dr. Mira Sen:</b> ACK behavior gives us a narrow observation about the path. A reply or silence does not identify every device involved, so keep the conclusion limited to the response.",
-      "taskInstructions": "Run <b>hping3 -A -p 8080 10.42.18.73</b> and interpret the reported result.",
+      "taskInstructions": "Run `hping3 -A -p 8080 10.42.18.73` and interpret the reported result.",
       "taskQuestion": "What state does the ACK probe suggest?",
       "taskCompleteText": "<b>Dr. Mira Sen:</b> Correct. The ACK probe was filtered by a stateful firewall or policy device.",
       "answers": [
@@ -17,7 +17,7 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Kade Mercer:</b> ACK behavior can distinguish a visible reset from silence imposed by a stateful boundary. Run the probe and keep the map tied to the reported response.",
-      "taskInstructions": "Run <b>hping3 -A -p 8080 10.42.18.73</b> and interpret the reported result.",
+      "taskInstructions": "Run `hping3 -A -p 8080 10.42.18.73` and interpret the reported result.",
       "taskQuestion": "What state does the ACK probe suggest?",
       "taskCompleteText": "<b>Kade Mercer:</b> Filtered. The output points to a stateful firewall or policy device.",
       "answers": [
@@ -31,7 +31,7 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Lena Ortiz:</b> ACK behavior can document a filtering control without becoming an evasion guide. Run the approved probe and report only its defensive interpretation.",
-      "taskInstructions": "Run <b>hping3 -A -p 8080 10.42.18.73</b> and interpret the reported result.",
+      "taskInstructions": "Run `hping3 -A -p 8080 10.42.18.73` and interpret the reported result.",
       "taskQuestion": "What state does the ACK probe suggest?",
       "taskCompleteText": "<b>Lena Ortiz:</b> Filtered by a stateful firewall or policy device. That explains the control without encouraging misuse.",
       "answers": [

@@ -1,0 +1,38 @@
+{
+  "taskID": "ismg6860_u01_q04_t01_boundary",
+  "parentQuestID": "ismg6860_u01_q04",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Samira sent the Nova file. Before I open a ticket for the shared address, I need the domain the engineer can actually review.",
+      "taskInstructions": "Open **Apps** → ARTEX → Build an Asset Inventory. The authorization names Nova Solutions and covers `novasolutions.com` and its subdomains. Under Assets → Companies, choose Add company, enter the company name and domain, then Save. Read the Asset scope column.",
+      "taskQuestion": "Which root domain did you record?",
+      "taskCompleteText": "<b>Aisha:</b> That gives the engineer a boundary for every record we add.",
+      "correctAnswers": [
+        "novasolutions.com"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> I have a buyer for the two-company story. Show me whose records the desk has permission to review.",
+      "taskInstructions": "Open **Apps** → ARTEX → Build an Asset Inventory. The authorization names Nova Solutions and covers `novasolutions.com` and its subdomains. Under Assets → Companies, choose Add company, enter the company name and domain, then Save. Read the Asset scope column.",
+      "taskQuestion": "Which root domain did you record?",
+      "taskCompleteText": "<b>Shade:</b> Nova is the only company on the commission.",
+      "correctAnswers": [
+        "novasolutions.com"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader should know where our review begins and ends. Put the approved company in the inventory.",
+      "taskInstructions": "Open **Apps** → ARTEX → Build an Asset Inventory. The authorization names Nova Solutions and covers `novasolutions.com` and its subdomains. Under Assets → Companies, choose Add company, enter the company name and domain, then Save. Read the Asset scope column.",
+      "taskQuestion": "Which root domain did you record?",
+      "taskCompleteText": "<b>Riley:</b> We can print the scope beside the finding.",
+      "correctAnswers": [
+        "novasolutions.com"
+      ]
+    }
+  ]
+}

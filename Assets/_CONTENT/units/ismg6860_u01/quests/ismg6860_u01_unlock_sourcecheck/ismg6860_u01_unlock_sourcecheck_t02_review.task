@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_unlock_sourcecheck_t02_review",
+  "parentQuestID": "ismg6860_u01_unlock_sourcecheck",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Read the capture ID beside each display in the source register.",
+      "taskInstructions": "In <b>Terminal</b>, run `source-check nova` and inspect the saved case material. Review evidence provenance and collection context in <link=\"u01_incident_response\"><u>Incident Response and Evidence</u></link>.",
+      "taskQuestion": "How many independent observations do the two displays contribute?",
+      "taskCompleteText": "<b>Aisha:</b> Use the shared capture reference when you compare the AI-RECON app with the terminal view.",
+      "answers": [
+        "Two independent observations",
+        "One observation shown in two views",
+        "Three observations including the draft"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Check the capture references before counting sources for the copy desk.",
+      "taskInstructions": "In <b>Terminal</b>, run `source-check nova` and inspect the saved case material. Review evidence provenance and collection context in <link=\"u01_incident_response\"><u>Incident Response and Evidence</u></link>.",
+      "taskQuestion": "How many independent observations do the two displays contribute?",
+      "taskCompleteText": "<b>Shade:</b> The desk has a provenance note. Check which claim the app can support from that same capture.",
+      "answers": [
+        "Two independent observations",
+        "One observation shown in two views",
+        "Three observations including the draft"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Look at which record both views cite in the methods note.",
+      "taskInstructions": "In <b>Terminal</b>, run `source-check nova` and inspect the saved case material. Review evidence provenance and collection context in <link=\"u01_incident_response\"><u>Incident Response and Evidence</u></link>.",
+      "taskQuestion": "How many independent observations do the two displays contribute?",
+      "taskCompleteText": "<b>Riley:</b> Carry the source count into the app review and preserve it in the appendix.",
+      "answers": [
+        "Two independent observations",
+        "One observation shown in two views",
+        "Three observations including the draft"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_incident_response"
+}

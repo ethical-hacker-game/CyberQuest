@@ -9,6 +9,7 @@ public class SkillData : IValidateContent
     public string skillName;
     [TextArea] public string skillDescription;
     public int price = 0;
+    public bool caseFunded = false;
     [Range(0, 100)] public int order = 0;
     public bool requireTask = false;
     public bool lockInDemo = false;

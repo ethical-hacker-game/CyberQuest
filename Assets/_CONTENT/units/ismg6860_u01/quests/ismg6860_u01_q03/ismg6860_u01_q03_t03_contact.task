@@ -1,0 +1,21 @@
+{
+  "taskID": "ismg6860_u01_q03_t03_contact",
+  "parentQuestID": "ismg6860_u01_q03",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> The Nova editor has a saved article to read and a proposal to crawl the company site. Before I sign off, I need to know which action would reach Nova’s server.",
+      "taskInstructions": "Compare opening the copy already on the desk with starting a crawler that requests pages from Nova. Classify each by whether it sends a request to the subject.",
+      "taskQuestion": "How should I classify those two actions?",
+      "taskCompleteText": "<b>Samira:</b> I can read the saved article offline. A crawler would send Nova fresh requests, even for public pages.",
+      "answers": [
+        "Both are passive because the pages are public.",
+        "Reading the saved copy is passive. Starting the crawl makes direct contact.",
+        "Both make direct contact because the information came from Nova."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q44_t01_evidence_sources",
+  "parentQuestID": "ismg6860_u01_q44",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_reviewing_automated_findings",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The incident ticket needs a source list before we review the hosting claim. Check what the project will read.",
+      "taskInstructions": "Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Read both entries.\n\nFor background, read <link=\"u01_reviewing_automated_findings\"><u>Reviewing Automated Findings</u></link> in Cyberpedia.",
+      "taskQuestion": "Which two sources are listed for the Nova review?",
+      "taskCompleteText": "<b>Aisha:</b> Log the saved DNS snapshot and Netcraft's hosting history. We'll use their collection dates to check the draft.",
+      "answers": [
+        "Saved DNS snapshot and Netcraft hosting history",
+        "Saved DNS snapshot and domain registration history",
+        "Archived page captures and Netcraft hosting history",
+        "Archived page captures and domain registration history"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft names a host. Check the source list so the desk can trace where the claim came from.",
+      "taskInstructions": "Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Read both entries.\n\nFor background, read <link=\"u01_reviewing_automated_findings\"><u>Reviewing Automated Findings</u></link> in Cyberpedia.",
+      "taskQuestion": "Which two sources are listed for the Nova review?",
+      "taskCompleteText": "<b>Shade:</b> The desk has two sources for the review. Keep their names with the observations when you check the draft.",
+      "answers": [
+        "Saved DNS snapshot and domain registration history",
+        "Archived page captures and Netcraft hosting history",
+        "Saved DNS snapshot and Netcraft hosting history",
+        "Archived page captures and domain registration history"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction needs a source list readers can follow. Check what goes into the review.",
+      "taskInstructions": "Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>. Read both entries.\n\nFor background, read <link=\"u01_reviewing_automated_findings\"><u>Reviewing Automated Findings</u></link> in Cyberpedia.",
+      "taskQuestion": "Which two sources are listed for the Nova review?",
+      "taskCompleteText": "<b>Riley:</b> Keep both source names in the correction notes. Next, see what each source actually recorded.",
+      "answers": [
+        "Saved DNS snapshot and domain registration history",
+        "Archived page captures and Netcraft hosting history",
+        "Archived page captures and domain registration history",
+        "Saved DNS snapshot and Netcraft hosting history"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

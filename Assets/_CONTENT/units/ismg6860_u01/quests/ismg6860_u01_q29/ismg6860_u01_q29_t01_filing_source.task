@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q29_t01_filing_source",
+  "parentQuestID": "ismg6860_u01_q29",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_reading_a_corporate_footprint",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Vault-Archive index gave us a count of eight visible entries. Its files remain unverified. Begin the sidebar review by labeling the source of the next claim.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_corporate_footprint\"><u>Reading a Corporate Footprint</u></link> in Cyberpedia.\n\nRead the filing card in the Quest window. Classify the source by who published it.\n<b>Corporate filing:</b> The company reports relocating its support desk in its quarterly filing.",
+      "taskQuestion": "How should the desk classify the filing?",
+      "taskCompleteText": "<b>Aisha:</b> The filing records the company's own disclosure. Attribute the move to that filing in the source note.",
+      "answers": [
+        "An independent account of the relocation.",
+        "A first-party disclosure of the relocation.",
+        "A hiring notice for the relocated team.",
+        "A third-party opinion about the relocation."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The Vault-Archive index gives us eight visible entries. Claims about the files stay out of the copy. Check who is speaking in this first card.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_corporate_footprint\"><u>Reading a Corporate Footprint</u></link> in Cyberpedia.\n\nRead the filing card in the Quest window. Classify the source by who published it.\n<b>Corporate filing:</b> The company reports relocating its support desk in its quarterly filing.",
+      "taskQuestion": "How should the desk classify the filing?",
+      "taskCompleteText": "<b>Shade:</b> Call it a company disclosure. The filing tells us what the company reported about the move.",
+      "answers": [
+        "An independent account of the relocation.",
+        "A hiring notice for the relocated team.",
+        "A first-party disclosure of the relocation.",
+        "A third-party opinion about the relocation."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The Vault-Archive index shows eight entries, with the file contents still unverified. For the next source, show readers whose account they are seeing.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_corporate_footprint\"><u>Reading a Corporate Footprint</u></link> in Cyberpedia.\n\nRead the filing card in the Quest window. Classify the source by who published it.\n<b>Corporate filing:</b> The company reports relocating its support desk in its quarterly filing.",
+      "taskQuestion": "How should the desk classify the filing?",
+      "taskCompleteText": "<b>Riley:</b> Readers can trace the claim to the company itself. Keep that attribution with the relocation.",
+      "answers": [
+        "An independent account of the relocation.",
+        "A hiring notice for the relocated team.",
+        "A third-party opinion about the relocation.",
+        "A first-party disclosure of the relocation."
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

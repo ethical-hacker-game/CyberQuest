@@ -13,6 +13,7 @@ public class GameUI_QuestElements : MonoBehaviour
 
     [Header("Top Panel")]
     [SerializeField] private TextMeshProUGUI headerTMP;
+    [SerializeField] private TextMeshProUGUI questProgressTMP;
     [SerializeField] private Image iconImage;
     [SerializeField] private ButtonManager articleButton;
     [SerializeField] private List<GameObject> skipElements;
@@ -56,6 +57,12 @@ public class GameUI_QuestElements : MonoBehaviour
     {
         headerTMP.text = header;
     }
+
+    public void SetQuestProgress(string progress)
+    {
+        questProgressTMP.text = progress;
+    }
+
     public void SetIcon(Sprite icon)
     {
         iconImage.sprite = icon;

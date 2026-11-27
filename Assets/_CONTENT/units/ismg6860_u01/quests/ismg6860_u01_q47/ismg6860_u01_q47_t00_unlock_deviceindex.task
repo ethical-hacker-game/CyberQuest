@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q47_t00_unlock_deviceindex",
+  "parentQuestID": "ismg6860_u01_q47",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The NorthTec WHOIS snapshot is dated September 29, 2024. For the separate BoxCom exhibit, set up the device index before we draft a facilities ticket.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Device Index</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Device Index.",
+      "taskCompleteText": "<b>Aisha:</b> Open the simulated Shodan exhibit and find the device class.",
+      "actionType": "skill_unlocked",
+      "actionTag": "deviceindex"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk can cite the September 29, 2024 NorthTec WHOIS snapshot. BoxCom is a separate exhibit. Set up the device index so we can check what its record supports.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Device Index</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Device Index.",
+      "taskCompleteText": "<b>Shade:</b> Start with the device class the indexed result displays.",
+      "actionType": "skill_unlocked",
+      "actionTag": "deviceindex"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Keep September 29, 2024 beside the NorthTec WHOIS citation. Set up the device index so readers can trace the separate BoxCom observation to its own source.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Device Index</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Device Index.",
+      "taskCompleteText": "<b>Riley:</b> The source for the next step is the simulated Shodan page.",
+      "actionType": "skill_unlocked",
+      "actionTag": "deviceindex"
+    }
+  ],
+  "requiredForProgress": true
+}

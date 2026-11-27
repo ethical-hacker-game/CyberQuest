@@ -107,11 +107,11 @@ namespace BuildScripts
             //GUILayout.Space(5);
 
             if (GUILayout.Button("BUILD GAME"))
-                BuildAll(BuildProfile.BuildProfileType.Game);
+                EditorApplication.delayCall += () => BuildAll(BuildProfile.BuildProfileType.Game);
             if (GUILayout.Button("BUILD EDITOR"))
-                BuildAll(BuildProfile.BuildProfileType.Editor);
+                EditorApplication.delayCall += () => BuildAll(BuildProfile.BuildProfileType.Editor);
             if (GUILayout.Button("BUILD DEMO"))
-                BuildAll(BuildProfile.BuildProfileType.Demo);
+                EditorApplication.delayCall += () => BuildAll(BuildProfile.BuildProfileType.Demo);
 
             EditorGUILayout.EndVertical();
         }
@@ -254,7 +254,8 @@ namespace BuildScripts
             EditorGUILayout.BeginVertical(GUILayout.Width(width * 0.2f - 60));
             var boldButtonStyle = new GUIStyle(GUI.skin.button);
             boldButtonStyle.fontStyle = FontStyle.Bold;
-            if (GUILayout.Button("Build " + profile.BuildName, boldButtonStyle)) BuildProfilesMenu.BuildWithProfile(profile);
+            if (GUILayout.Button("Build " + profile.BuildName, boldButtonStyle))
+                EditorApplication.delayCall += () => BuildProfilesMenu.BuildWithProfile(profile);
             EditorGUILayout.EndVertical();
             EditorGUILayout.EndHorizontal();
 

@@ -14,6 +14,7 @@ public class AppScenario : IValidateContent
     public string appID;
     public string scenarioID;
     public string header;
+    public bool standalone;
     public string extension;
     public Vector2Int size;
     [InfoString("Left, Bottom, Right, Top")] public Vector4 margin;
@@ -106,6 +107,7 @@ public class AppScenario : IValidateContent
     {
         public string stageID;
         public string customHeader;
+        public bool holdFinalFrame;
         public List<Frame> frames = new List<Frame>();
         public List<Link> links = new List<Link>();
 
@@ -168,7 +170,7 @@ public class AppScenario : IValidateContent
             if (frames.IsNullOrEmpty())
                 issues.Add("Frames list is empty.");
 
-            if (links.IsNullOrEmpty())
+            if (links.IsNullOrEmpty() && !holdFinalFrame)
                 issues.Add("Links list is empty.");
 
             for (int i = 0; i < links.Count; i++)
@@ -232,6 +234,7 @@ public class AppScenario : IValidateContent
     public class Link : IValidateContent
     {
         public string textToInput;
+        public bool multilineInput;
         public string nextStageID;
         public Vector2 linkPoistion;
         public Vector2 linkSize;

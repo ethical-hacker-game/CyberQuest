@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01_q17_t02_result_format",
+  "parentQuestID": "ismg6860_u01_q17",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Compare the expected format with the extension in the indexed result. I need both before assigning the file for review.",
+      "taskInstructions": "In the in-game browser, search CyberSearch for <b>Q4NexList filetype:jpg</b>. On the NexaCore result, read the filename extension in the title.",
+      "taskQuestion": "What file format does the result's extension indicate?",
+      "taskCompleteText": "<b>Aisha:</b> The .jpg extension indicates a JPEG image. Record that as the expected format.",
+      "answers": ["PNG image", "GIF image", "JPEG image", "WebP image"],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Someone at the desk is calling this a spreadsheet. Check what kind of file the index points to before that makes it into the caption.",
+      "taskInstructions": "In the in-game browser, search CyberSearch for <b>Q4NexList filetype:jpg</b>. On the NexaCore result, read the filename extension in the title.",
+      "taskQuestion": "What file format does the result's extension indicate?",
+      "taskCompleteText": "<b>Shade:</b> Call it a result for a JPEG image. The contents still need a look.",
+      "answers": ["GIF image", "PNG image", "WebP image", "JPEG image"],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The snippet mentions a table. Before we describe what readers would find, check the extension in the result title.",
+      "taskInstructions": "In the in-game browser, search CyberSearch for <b>Q4NexList filetype:jpg</b>. On the NexaCore result, read the filename extension in the title.",
+      "taskQuestion": "What file format does the result's extension indicate?",
+      "taskCompleteText": "<b>Riley:</b> The title points to a JPEG image. That's as far as the filename takes us.",
+      "answers": ["JPEG image", "WebP image", "PNG image", "GIF image"],
+      "correctAnswer": 0
+    }
+  ]
+}

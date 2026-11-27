@@ -1,0 +1,1424 @@
+{
+  "appID": "zenmap",
+  "scenarioID": "zenmap_local_discovery",
+  "header": "Local host discovery",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 900,
+    "y": 600
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "192.168.56.0/29",
+          "multilineInput": false,
+          "nextStageID": "target_set",
+          "linkPoistion": {
+            "x": 65.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 425.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "target_set",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "target_set",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "profiles",
+          "linkPoistion": {
+            "x": 552.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 235.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "profiles",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "profiles",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "profile_selected",
+          "linkPoistion": {
+            "x": 552.0,
+            "y": 168.0
+          },
+          "linkSize": {
+            "x": 235.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "target_set",
+          "linkPoistion": {
+            "x": 552.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 235.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "profile_selected",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "profile_selected",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "nmap -sn -PR 192.168.56.0/29",
+          "multilineInput": false,
+          "nextStageID": "ready",
+          "linkPoistion": {
+            "x": 80.0,
+            "y": 68.0
+          },
+          "linkSize": {
+            "x": 707.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "ready",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "ready",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 800.0,
+            "y": 32.0
+          },
+          "linkSize": {
+            "x": 88.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "zenmap_local_discovery__results",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "running",
+          "delayMs": 900
+        },
+        {
+          "imageName": "results",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_details",
+          "linkPoistion": {
+            "x": 802.0,
+            "y": 150.0
+          },
+          "linkSize": {
+            "x": 78.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host0_ports",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "host0_ports",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host0_details",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "host0_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host1_ports",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "host1_ports",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host1_details",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "host1_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host2_ports",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "host2_ports",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "host2_details",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "host2_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_details",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "scans",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "scans",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 320.0,
+            "y": 539.0
+          },
+          "linkSize": {
+            "x": 115.0,
+            "y": 30.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "topology",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "topology",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 175.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host1_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 208.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host2_ports",
+          "linkPoistion": {
+            "x": 8.0,
+            "y": 241.0
+          },
+          "linkSize": {
+            "x": 174.0,
+            "y": 32.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_ports",
+          "linkPoistion": {
+            "x": 317.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 125.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "host0_details",
+          "linkPoistion": {
+            "x": 532.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 119.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 194.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 123.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scans",
+          "linkPoistion": {
+            "x": 651.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 76.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "topology",
+          "linkPoistion": {
+            "x": 442.0,
+            "y": 108.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 31.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scan_menu",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 0.0
+          },
+          "linkSize": {
+            "x": 45.0,
+            "y": 25.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "scan_details",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "scan_details",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 736.0,
+            "y": 423.0
+          },
+          "linkSize": {
+            "x": 85.0,
+            "y": 30.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "scan_menu",
+      "customHeader": "Zenmap",
+      "frames": [
+        {
+          "imageName": "scan_menu",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 25.0
+          },
+          "linkSize": {
+            "x": 200.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "exit",
+          "linkPoistion": {
+            "x": 6.0,
+            "y": 52.0
+          },
+          "linkSize": {
+            "x": 200.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "zenmap_local_discovery__results",
+          "linkPoistion": {
+            "x": 6,
+            "y": 0
+          },
+          "linkSize": {
+            "x": 36,
+            "y": 25
+          }
+        }
+      ]
+    }
+  ]
+}

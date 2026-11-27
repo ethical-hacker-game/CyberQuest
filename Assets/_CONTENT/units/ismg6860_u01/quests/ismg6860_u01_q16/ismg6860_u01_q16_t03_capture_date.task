@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q16_t03_capture_date",
+  "parentQuestID": "ismg6860_u01_q16",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_archives",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The editor wants to log May 20 as the first publication date. Check what the archive timestamp establishes for the ticket.",
+      "taskInstructions": "Read the timestamp for `/articles/preview-investigation` in the archive's May 2023 capture list. If needed, find the Wayback Machine through Cyber Search, submit `www.goalpost.net`, and select <b>May 2023</b> again.",
+      "taskQuestion": "Which sentence about May 20, 2023 can the desk support with this evidence?",
+      "taskCompleteText": "<b>Aisha:</b> Log May 20, 2023 at 09:00 UTC as the capture time. A publication date would need separate records.",
+      "answers": [
+        "The archive captured GoalPost's investigation draft on May 20, 2023.",
+        "GoalPost first published the investigation on May 20, 2023.",
+        "GoalPost first wrote the investigation draft on May 20, 2023.",
+        "GoalPost removed the draft from its site on May 20, 2023."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants to print 'first published on May 20.' Give me the line that will survive a check of the timestamp.",
+      "taskInstructions": "Read the timestamp for `/articles/preview-investigation` in the archive's May 2023 capture list. If needed, find the Wayback Machine through Cyber Search, submit `www.goalpost.net`, and select <b>May 2023</b> again.",
+      "taskQuestion": "Which sentence about May 20, 2023 can the desk support with this evidence?",
+      "taskCompleteText": "<b>Shade:</b> We can defend May 20 as the capture date. Leave first publication out of the caption.",
+      "answers": [
+        "The archive captured GoalPost's investigation draft on May 20, 2023.",
+        "GoalPost first published the investigation on May 20, 2023.",
+        "GoalPost first wrote the investigation draft on May 20, 2023.",
+        "GoalPost removed the draft from its site on May 20, 2023."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The proposed caption says 'first published on May 20.' Choose the wording a reader can verify from the archive.",
+      "taskInstructions": "Read the timestamp for `/articles/preview-investigation` in the archive's May 2023 capture list. If needed, find the Wayback Machine through Cyber Search, submit `www.goalpost.net`, and select <b>May 2023</b> again.",
+      "taskQuestion": "Which sentence about May 20, 2023 can the desk support with this evidence?",
+      "taskCompleteText": "<b>Riley:</b> Readers can verify the May 20 capture date in the archive listing.",
+      "answers": [
+        "The archive captured GoalPost's investigation draft on May 20, 2023.",
+        "GoalPost first published the investigation on May 20, 2023.",
+        "GoalPost first wrote the investigation draft on May 20, 2023.",
+        "GoalPost removed the draft from its site on May 20, 2023."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

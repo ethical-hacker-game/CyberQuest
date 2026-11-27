@@ -1,24 +1,18 @@
 {
   "questID": "ismg6860_u01_d03",
-  "cityIndex": 2046,
-  "questIconID": "sample_decision_icon_2",
+  "cityIndex": 3149,
   "decisionQuest": true,
   "taskIDs": [
     "ismg6860_u01_d03_decision"
   ],
-  "requiredQuestID": "ismg6860_u01_q08",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
   "universalPersonaContent": true,
   "variants": [
     {
-      "persona": "",
-      "questName": "Disclosure Decision",
-      "questDescription": "The ShadowTech WHOIS record exposes Riley Calder’s name, organization, and direct contact address. Decide whether to report the exposure privately, exploit it for personal gain, or raise public awareness without redistributing the personal data.",
-      "questCompleteText": "<b>Samira:</b> You chose how to handle Riley’s exposed registration data. The decision is recorded, while the record’s attribution limits and Riley’s privacy remain relevant regardless of the selected path.",
-      "questCharacterID": "u01_samira_linton",
-      "appScenarioID": ""
+      "persona": "Universal Persona Content",
+      "questName": "The Blank Space in the Diagram",
+      "questDescription": "Advise Samira on how the desk should present a silent hop in the November 1 Nova route diagram.",
+      "questCompleteText": "<b>Samira:</b> The reason for the silence stays open. The automated brief makes another claim about Nova: it names the engine behind the service. Check what its recorded response can support.",
+      "questCharacterID": "u01_samira_linton"
     }
   ]
 }

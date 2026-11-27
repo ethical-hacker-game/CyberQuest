@@ -57,6 +57,7 @@ public class WindowCommandLine : WindowBase
 
     public void Clear()
     {
+        activeTool = null;
         cmdMainTMP.text = INITIAL_LINE;
         inputField.SetTextWithoutNotify("");
         linesToShow.Clear();

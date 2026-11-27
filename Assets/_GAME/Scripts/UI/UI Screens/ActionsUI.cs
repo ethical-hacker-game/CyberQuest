@@ -74,6 +74,18 @@ public class ActionsUI : UI_Screen
         for (int i = 0; i < AppsManager.Instance.Apps.Count; i++)
         {
             AppCore app = AppsManager.Instance.Apps[i];
+            List<AppScenario> standaloneScenarios = AppsManager.Instance
+                .GetAppScenariosByAppCoreID(app.appID).Where(scenario => scenario.standalone).ToList();
+            if (standaloneScenarios.Count > 0)
+            {
+                foreach (AppScenario scenario in standaloneScenarios)
+                {
+                    ActionsUI_AppButton scenarioButton = Instantiate(appButtonPrefab, appButtonsParent)
+                        .GetComponent<ActionsUI_AppButton>();
+                    scenarioButton.SetupButton(app, scenario);
+                }
+                continue;
+            }
             ActionsUI_AppButton button = Instantiate(appButtonPrefab, appButtonsParent).GetComponent<ActionsUI_AppButton>();
             button.SetupButton(app);
         }

@@ -1,0 +1,4794 @@
+{
+  "appID": "visualseostudio",
+  "scenarioID": "visualseostudio_public_crawl",
+  "header": "Public Website Crawl",
+  "standalone": true,
+  "extension": "png",
+  "size": {
+    "x": 1000,
+    "y": 640
+  },
+  "margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "stages": [
+    {
+      "stageID": "start",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "start",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "new_crawl",
+          "linkPoistion": {
+            "x": 205.0,
+            "y": 240.0
+          },
+          "linkSize": {
+            "x": 150.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "new_crawl",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "new_crawl",
+          "linkPoistion": {
+            "x": 7,
+            "y": 34
+          },
+          "linkSize": {
+            "x": 110,
+            "y": 30
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "new_crawl",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "new_crawl",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "https://novasolutions.com/",
+          "multilineInput": false,
+          "nextStageID": "url_entered",
+          "linkPoistion": {
+            "x": 205.0,
+            "y": 158.0
+          },
+          "linkSize": {
+            "x": 600.0,
+            "y": 26.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 575.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "url_entered",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "url_entered",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scope",
+          "linkPoistion": {
+            "x": 205,
+            "y": 254
+          },
+          "linkSize": {
+            "x": 77,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "completed",
+          "linkPoistion": {
+            "x": 695.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 575.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "scope",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "scope",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "url_entered",
+          "linkPoistion": {
+            "x": 205,
+            "y": 254
+          },
+          "linkSize": {
+            "x": 77,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scope",
+          "linkPoistion": {
+            "x": 205,
+            "y": 289
+          },
+          "linkSize": {
+            "x": 101,
+            "y": 28
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "restrictions",
+          "linkPoistion": {
+            "x": 398,
+            "y": 289
+          },
+          "linkSize": {
+            "x": 126,
+            "y": 28
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "completed",
+          "linkPoistion": {
+            "x": 695.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 575.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "restrictions",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "restrictions",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "url_entered",
+          "linkPoistion": {
+            "x": 205,
+            "y": 254
+          },
+          "linkSize": {
+            "x": 77,
+            "y": 23
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "scope",
+          "linkPoistion": {
+            "x": 205,
+            "y": 289
+          },
+          "linkSize": {
+            "x": 101,
+            "y": 28
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "restrictions",
+          "linkPoistion": {
+            "x": 398,
+            "y": 289
+          },
+          "linkSize": {
+            "x": 126,
+            "y": 28
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "completed",
+          "linkPoistion": {
+            "x": 695.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 575.0,
+            "y": 556.0
+          },
+          "linkSize": {
+            "x": 110.0,
+            "y": 28.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "completed",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "collecting",
+          "delayMs": 900
+        },
+        {
+          "imageName": "completed",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "tree",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "tree",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "home",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "home",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "page",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "page",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page_links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "services",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "services",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services_links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "contact",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "contact",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact_links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "team",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "team",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team_links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "resources",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "resources",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources_links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "broken",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "broken",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "document",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "document",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "redirect",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "redirect",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "links",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "links",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "external_filter",
+          "linkPoistion": {
+            "x": 180,
+            "y": 443
+          },
+          "linkSize": {
+            "x": 88,
+            "y": 28
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "external_filter",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "external_filter",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 443
+          },
+          "linkSize": {
+            "x": 88,
+            "y": 28
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "http_issues",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "http_issues",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 472.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 27.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 499.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 27.0
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "overview",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "overview",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "page_links",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "page_links",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "services_links",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "services_links",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "contact_links",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "contact_links",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "team_links",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "team_links",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    },
+    {
+      "stageID": "resources_links",
+      "customHeader": "Visual SEO Studio",
+      "holdFinalFrame": false,
+      "frames": [
+        {
+          "imageName": "resources_links",
+          "delayMs": 100
+        }
+      ],
+      "links": [
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "start",
+          "linkPoistion": {
+            "x": 0,
+            "y": 105
+          },
+          "linkSize": {
+            "x": 165,
+            "y": 37
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "tree",
+          "linkPoistion": {
+            "x": 177.0,
+            "y": 75.0
+          },
+          "linkSize": {
+            "x": 96.0,
+            "y": 29.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 720.0,
+            "y": 586.0
+          },
+          "linkSize": {
+            "x": 90.0,
+            "y": 25.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 810,
+            "y": 586
+          },
+          "linkSize": {
+            "x": 90,
+            "y": 25
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "links",
+          "linkPoistion": {
+            "x": 180,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 96,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "http_issues",
+          "linkPoistion": {
+            "x": 276,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 105,
+            "y": 29
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "home",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 204.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "page",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 226.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "services",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 248.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "contact",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 270.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "team",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 292.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "broken",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 314.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "resources",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 336.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "document",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 358.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "redirect",
+          "linkPoistion": {
+            "x": 180.0,
+            "y": 380.0
+          },
+          "linkSize": {
+            "x": 530.0,
+            "y": 22.0
+          }
+        },
+        {
+          "textToInput": "",
+          "multilineInput": false,
+          "nextStageID": "overview",
+          "linkPoistion": {
+            "x": 381,
+            "y": 409
+          },
+          "linkSize": {
+            "x": 83,
+            "y": 29
+          }
+        }
+      ]
+    }
+  ]
+}

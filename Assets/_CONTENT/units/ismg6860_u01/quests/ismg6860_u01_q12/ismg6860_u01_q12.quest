@@ -1,27 +1,34 @@
 {
   "questID": "ismg6860_u01_q12",
-  "cityIndex": 6610,
-  "questIconID": "quest_icon_darkweb_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q12_t01",
-    "ismg6860_u01_q12_t02",
-    "ismg6860_u01_q12_t03",
-    "ismg6860_u01_q12_t04"
+    "ismg6860_u01_q12_t01_snapshot_domain",
+    "ismg6860_u01_q12_t02_mx_hostname",
+    "ismg6860_u01_q12_t03_chart_entry"
   ],
-  "requiredQuestID": "ismg6860_u01_q11",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Shade's Hidden Forum Review",
-      "questDescription": "Shade directs {player} to review an authorized in-world hidden forum from an isolated investigation client. Unlock the client, open the supplied address, choose a non-interactive collection approach, and locate the pinned archive while remembering that isolation reduces risk but does not guarantee anonymity.",
-      "questCompleteText": "<b>Shade:</b> You kept the review passive, reached the supplied forum, and located its pinned archive without contacting participants. The isolated client reduced exposure, but disciplined behavior and clear scope provided the real protection.",
-      "questCharacterID": "u01_shade",
-      "appScenarioID": ""
+      "questName": "Keep the Precedent Separate",
+      "questDescription": "Check DataSequence's DNS exhibit and give the duty engineer a chart with a source for each finding.",
+      "questCompleteText": "<b>Aisha:</b> The ticket keeps the DataSequence mail host under its own domain. Next, check which public pages Nova's site actually serves.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Keep the Precedent Separate",
+      "questDescription": "Check DataSequence's DNS exhibit before the desk puts its mail record beside Nova's hosting history.",
+      "questCompleteText": "<b>Shade:</b> The chart can survive a challenge on the mail record. Now find out which pages Nova's public site actually serves.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Keep the Precedent Separate",
+      "questDescription": "Give readers a way to verify DataSequence's mail record and trace the Nova claims to their own sources.",
+      "questCompleteText": "<b>Riley:</b> Readers can trace each chart entry to its source. Next, follow the public links on Nova's site.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

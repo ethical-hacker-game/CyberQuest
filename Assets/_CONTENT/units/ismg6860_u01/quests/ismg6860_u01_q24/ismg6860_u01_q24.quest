@@ -1,27 +1,34 @@
 {
   "questID": "ismg6860_u01_q24",
-  "cityIndex": 220,
-  "questIconID": "quest_icon_shodan_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q24_t01",
-    "ismg6860_u01_q24_t01b_unlock_deviceindex",
-    "ismg6860_u01_q24_t02",
-    "ismg6860_u01_q24_t03"
+    "ismg6860_u01_q24_t01_metadata_entry",
+    "ismg6860_u01_q24_t02_identifier_entry",
+    "ismg6860_u01_q24_t03_method_match"
   ],
-  "requiredQuestID": "ismg6860_u01_q23",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Tracing Devices - SHODAN",
-      "questDescription": "<b>Arjun Rao:</b> BoxCom needs help reviewing an HVAC controller listed as reachable from the public Internet. Use a device index to inspect its exposed services, then recommend a safe way to reduce exposure with the facilities team.",
-      "questCompleteText": "<b>Arjun Rao:</b> The public index identifies a BoxCom HVAC controller with exposed services. Coordinate with facilities to restrict unnecessary access while preserving building operations, then verify the change against the approved inventory.",
-      "questCharacterID": "u01_arjun_rao",
-      "appScenarioID": ""
+      "questName": "Choose a Source Method",
+      "questDescription": "Choose a source method the duty engineer can reproduce while keeping personal details out of the incident ticket.",
+      "questCompleteText": "<b>Aisha:</b> The ticket now has a method for each type of evidence. Next, check what the supplied records actually establish about the professional role.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Choose a Source Method",
+      "questDescription": "Check which catalog entries can support the sidebar before the copy desk puts a personal detail in print.",
+      "questCompleteText": "<b>Shade:</b> I have a source method for each claim. Next, show me which professional detail in the sidebar would survive a challenge.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Choose a Source Method",
+      "questDescription": "Choose ways to check the public exposure so the correction can explain its sources without republishing someone’s home life.",
+      "questCompleteText": "<b>Riley:</b> We can explain where each kind of evidence comes from. Next, check which professional detail the correction actually needs.",
+      "questCharacterID": "u01_riley_park"
     }
   ]
 }

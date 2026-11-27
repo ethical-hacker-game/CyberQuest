@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q29_t02_source_claims",
+  "parentQuestID": "ismg6860_u01_q29",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Review the other two cards before putting any of their claims in the incident notes.",
+      "taskInstructions": "Compare the three cards in the Quest window. Match each one to the strongest claim it supports.\n<b>Corporate filing:</b> The company reports relocating its support desk in its quarterly filing.\n<b>Job listing:</b> The employer asks for DNS administration experience.\n<b>Forum comment:</b> A user blames the relocation for an outage and supplies no records.",
+      "taskQuestion": "Which set of labels belongs beside these three cards?",
+      "taskCompleteText": "<b>Aisha:</b> The filing reports the move, the listing describes desired expertise, and the comment leaves the outage cause unverified.",
+      "answers": [
+        "Filing: confirmed outage. Listing: expertise sought. Comment: unverified opinion.",
+        "Filing: reported move. Listing: confirmed staff skills. Comment: unverified opinion.",
+        "Filing: reported move. Listing: expertise sought. Comment: unverified opinion.",
+        "Filing: reported move. Listing: expertise sought. Comment: verified outage cause."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Mark what each card can carry. If the outage claim gets challenged, the desk will need more than a comment.",
+      "taskInstructions": "Compare the three cards in the Quest window. Match each one to the strongest claim it supports.\n<b>Corporate filing:</b> The company reports relocating its support desk in its quarterly filing.\n<b>Job listing:</b> The employer asks for DNS administration experience.\n<b>Forum comment:</b> A user blames the relocation for an outage and supplies no records.",
+      "taskQuestion": "Which set of labels belongs beside these three cards?",
+      "taskCompleteText": "<b>Shade:</b> Keep the move attributed to the filing and read the listing as a request for skills. The comment supplies an allegation to check.",
+      "answers": [
+        "Filing: confirmed outage. Listing: expertise sought. Comment: unverified opinion.",
+        "Filing: reported move. Listing: confirmed staff skills. Comment: unverified opinion.",
+        "Filing: reported move. Listing: expertise sought. Comment: verified outage cause.",
+        "Filing: reported move. Listing: expertise sought. Comment: unverified opinion."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers a label for each claim so they can see which details still need corroboration.",
+      "taskInstructions": "Compare the three cards in the Quest window. Match each one to the strongest claim it supports.\n<b>Corporate filing:</b> The company reports relocating its support desk in its quarterly filing.\n<b>Job listing:</b> The employer asks for DNS administration experience.\n<b>Forum comment:</b> A user blames the relocation for an outage and supplies no records.",
+      "taskQuestion": "Which set of labels belongs beside these three cards?",
+      "taskCompleteText": "<b>Riley:</b> The filing and listing can support attributed claims about the move and the vacancy. The comment carries an unverified opinion.",
+      "answers": [
+        "Filing: reported move. Listing: expertise sought. Comment: unverified opinion.",
+        "Filing: confirmed outage. Listing: expertise sought. Comment: unverified opinion.",
+        "Filing: reported move. Listing: confirmed staff skills. Comment: unverified opinion.",
+        "Filing: reported move. Listing: expertise sought. Comment: verified outage cause."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

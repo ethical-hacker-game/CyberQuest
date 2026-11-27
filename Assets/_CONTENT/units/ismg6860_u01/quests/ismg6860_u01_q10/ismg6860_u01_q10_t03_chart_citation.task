@@ -1,0 +1,47 @@
+{
+  "taskID": "ismg6860_u01_q10_t03_chart_citation",
+  "parentQuestID": "ismg6860_u01_q10",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Certspotter recorded the support hostname and crt.sh recorded the VPN hostname. The ticket needs a separate citation for what Netcraft observed.",
+      "taskInstructions": "Use the <b>Site</b> column and the <b>Hostname index observed</b> date below the Search DNS table. To reopen the results, search for `novasolutions.com` with <b>ends with</b>.",
+      "taskQuestion": "Which chart label matches the hostname and observation date in Search DNS?",
+      "taskCompleteText": "<b>Aisha:</b> Add `support.novasolutions.com` to the ticket with the 1 November Search DNS citation.",
+      "answers": [
+        "support.novasolutions.com | Netcraft Search DNS | 2020-03-11",
+        "vpn.novasolutions.com | Netcraft Search DNS | 2026-11-01",
+        "support.novasolutions.com | Netcraft Search DNS | 2026-11-01"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The certificate notes give the desk two names. Put Netcraft's name on the caption only where its index backs the entry.",
+      "taskInstructions": "Use the <b>Site</b> column and the <b>Hostname index observed</b> date below the Search DNS table. To reopen the results, search for `novasolutions.com` with <b>ends with</b>.",
+      "taskQuestion": "Which chart label matches the hostname and observation date in Search DNS?",
+      "taskCompleteText": "<b>Shade:</b> Put `support.novasolutions.com` on the chart with Search DNS and the 1 November observation date.",
+      "answers": [
+        "support.novasolutions.com | Netcraft Search DNS | 2020-03-11",
+        "vpn.novasolutions.com | Netcraft Search DNS | 2026-11-01",
+        "support.novasolutions.com | Netcraft Search DNS | 2026-11-01"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Put the source next to the name so readers can trace the claim. The certificate records have citations of their own.",
+      "taskInstructions": "Use the <b>Site</b> column and the <b>Hostname index observed</b> date below the Search DNS table. To reopen the results, search for `novasolutions.com` with <b>ends with</b>.",
+      "taskQuestion": "Which chart label matches the hostname and observation date in Search DNS?",
+      "taskCompleteText": "<b>Riley:</b> Print `support.novasolutions.com` with the 1 November Search DNS citation so readers can find the same row.",
+      "answers": [
+        "support.novasolutions.com | Netcraft Search DNS | 2020-03-11",
+        "vpn.novasolutions.com | Netcraft Search DNS | 2026-11-01",
+        "support.novasolutions.com | Netcraft Search DNS | 2026-11-01"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "taskID": "ismg6860_u01_q04_t04_meridian",
+  "parentQuestID": "ismg6860_u01_q04",
+  "points": 15,
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Would I be assigning this engineer work on someone else’s system?",
+      "taskInstructions": "In ARTEX → Assets → Subdomains, close the www host details and select IP. Open `198.51.100.24`. Compare the Meridian hostname with Approved scope, then record the scope decision in ARTEX.",
+      "taskQuestion": "How should the desk treat the Meridian Works record?",
+      "taskCompleteText": "<b>Aisha:</b> The engineer has the related record without an assignment to review Meridian.",
+      "answers": [
+        "List Meridian as a Nova subsidiary because the address matches.",
+        "Add Meridian to the authorized inventory because ARTEX found it.",
+        "Keep the dated co-host observation and leave Meridian outside Nova’s authorized scope."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Before I sell an ownership angle, check what the second record actually buys us.",
+      "taskInstructions": "In ARTEX → Assets → Subdomains, close the www host details and select IP. Open `198.51.100.24`. Compare the Meridian hostname with Approved scope, then record the scope decision in ARTEX.",
+      "taskQuestion": "How should the desk treat the Meridian Works record?",
+      "taskCompleteText": "<b>Shade:</b> We have a shared address. I’m striking the subsidiary claim from the pitch.",
+      "answers": [
+        "List Meridian as a Nova subsidiary because the address matches.",
+        "Add Meridian to the authorized inventory because ARTEX found it.",
+        "Keep the dated co-host observation and leave Meridian outside Nova’s authorized scope."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A company could end up named in tomorrow’s headline on the strength of one row. How should we describe it?",
+      "taskInstructions": "In ARTEX → Assets → Subdomains, close the www host details and select IP. Open `198.51.100.24`. Compare the Meridian hostname with Approved scope, then record the scope decision in ARTEX.",
+      "taskQuestion": "How should the desk treat the Meridian Works record?",
+      "taskCompleteText": "<b>Riley:</b> Meridian can appear in the caption as a co-host. Its ownership is still an open question.",
+      "answers": [
+        "List Meridian as a Nova subsidiary because the address matches.",
+        "Add Meridian to the authorized inventory because ARTEX found it.",
+        "Keep the dated co-host observation and leave Meridian outside Nova’s authorized scope."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

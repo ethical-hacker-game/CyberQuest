@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q20_t01_transfer_summary",
+  "parentQuestID": "ismg6860_u01_q20",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_web_crawling_and_mirroring",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Charisse crawl gave us a count of public entries. For the NorthTec ticket, read the <link=\"u01_web_crawling_and_mirroring\"><u>mirror receipt</u></link> and check what reached the local copy.",
+      "taskInstructions": "Open the in-game Terminal and enter `wget --mirror -p --convert-links -P ./localdir http://north-tec.com` to display the saved NorthTec run. Compare <b>200 OK</b> with <b>Saving to</b> on the first transfer, then scroll to <b>Downloaded</b> at the bottom.",
+      "taskQuestion": "Which caption correctly describes the response, destination, and transfer total?",
+      "taskCompleteText": "<b>Aisha:</b> The host returned 200 OK, and wget saved three files under ./localdir. Put the response and local path in separate fields on the ticket.",
+      "answers": [
+        "The server returned 200 OK. The mirror saved one file under ./localdir.",
+        "The server returned 200 OK. The mirror saved three files under ./localdir.",
+        "The server returned 200 OK. The mirror saved three files on north-tec.com.",
+        "The local folder returned 200 OK. The server listed three public URLs."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We can quote the Charisse count as crawl results. The NorthTec <link=\"u01_web_crawling_and_mirroring\"><u>mirror receipt</u></link> gives us a different kind of number. Check what it counted before I use it.",
+      "taskInstructions": "Open the in-game Terminal and enter `wget --mirror -p --convert-links -P ./localdir http://north-tec.com` to display the saved NorthTec run. Compare <b>200 OK</b> with <b>Saving to</b> on the first transfer, then scroll to <b>Downloaded</b> at the bottom.",
+      "taskQuestion": "Which caption correctly describes the response, destination, and transfer total?",
+      "taskCompleteText": "<b>Shade:</b> The receipt gives me three saved files under ./localdir. The 200 OK belongs to the server response.",
+      "answers": [
+        "The server returned 200 OK. The mirror saved three files on north-tec.com.",
+        "The server returned 200 OK. The mirror saved one file under ./localdir.",
+        "The local folder returned 200 OK. The server listed three public URLs.",
+        "The server returned 200 OK. The mirror saved three files under ./localdir."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers have seen the Charisse crawl count. Check the NorthTec <link=\"u01_web_crawling_and_mirroring\"><u>mirror receipt</u></link> so we can explain what was actually saved.",
+      "taskInstructions": "Open the in-game Terminal and enter `wget --mirror -p --convert-links -P ./localdir http://north-tec.com` to display the saved NorthTec run. Compare <b>200 OK</b> with <b>Saving to</b> on the first transfer, then scroll to <b>Downloaded</b> at the bottom.",
+      "taskQuestion": "Which caption correctly describes the response, destination, and transfer total?",
+      "taskCompleteText": "<b>Riley:</b> The server returned 200 OK. The local copy contains three files, as recorded in the transfer summary.",
+      "answers": [
+        "The server returned 200 OK. The mirror saved three files under ./localdir.",
+        "The local folder returned 200 OK. The server listed three public URLs.",
+        "The server returned 200 OK. The mirror saved one file under ./localdir.",
+        "The server returned 200 OK. The mirror saved three files on north-tec.com."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

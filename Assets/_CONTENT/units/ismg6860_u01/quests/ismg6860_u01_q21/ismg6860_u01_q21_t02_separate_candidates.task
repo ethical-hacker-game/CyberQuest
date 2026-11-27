@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01_q21_t02_separate_candidates",
+  "parentQuestID": "ismg6860_u01_q21",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_people_usernames_and_false_matches",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> A <link=\"u01_people_usernames_and_false_matches\"><u>matching username</u></link> can occur on unrelated sites. Check what the lookup returned before linking records in the ticket.",
+      "taskInstructions": "On the comparison graph, read the relationship labels between Rowan Vale and the Website nodes.\n\n<i>Graph closed? In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>.</i>",
+      "taskQuestion": "How many profile candidates should the desk record, and with what status?",
+      "taskCompleteText": "<b>Aisha:</b> Keep two candidate rows in the ticket. Each needs its own source.",
+      "answers": [
+        "As two verified profiles controlled by the same person.",
+        "As one combined profile because the usernames match.",
+        "As two copies of the same company team page.",
+        "As two separate, unverified profile candidates."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The <link=\"u01_people_usernames_and_false_matches\"><u>same username</u></link> would make an easy caption. Run the search and check what the graph can support.",
+      "taskInstructions": "On the comparison graph, read the relationship labels between Rowan Vale and the Website nodes.\n\n<i>Graph closed? In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>.</i>",
+      "taskQuestion": "How many profile candidates should the desk record, and with what status?",
+      "taskCompleteText": "<b>Shade:</b> Two matches give us two leads. Keep them separate in the draft notes.",
+      "answers": [
+        "As two separate, unverified profile candidates.",
+        "As two verified profiles controlled by the same person.",
+        "As one combined profile because the usernames match.",
+        "As two copies of the same company team page."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check how many leads the search found before treating a <link=\"u01_people_usernames_and_false_matches\"><u>shared username</u></link> as a match.",
+      "taskInstructions": "On the comparison graph, read the relationship labels between Rowan Vale and the Website nodes.\n\n<i>Graph closed? In <b>Maltego: Public Identity</b>, select <b>Rowan Vale</b> and run <b>To Website [Bing]</b> from <b>Run View</b> → <b>All Transforms</b>.</i>",
+      "taskQuestion": "How many profile candidates should the desk record, and with what status?",
+      "taskCompleteText": "<b>Riley:</b> Record the results as separate candidates while we check their sources.",
+      "answers": [
+        "As two verified profiles controlled by the same person.",
+        "As two separate, unverified profile candidates.",
+        "As one combined profile because the usernames match.",
+        "As two copies of the same company team page."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

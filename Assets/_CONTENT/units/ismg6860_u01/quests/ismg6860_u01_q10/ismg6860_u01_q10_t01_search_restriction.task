@@ -1,0 +1,44 @@
+{
+  "taskID": "ismg6860_u01_q10_t01_search_restriction",
+  "parentQuestID": "ismg6860_u01_q10",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Start with Nova's approved domain. I need a search the duty engineer can repeat.",
+      "taskInstructions": "Return to <b>Netcraft Search DNS</b>. If the tab is closed, enter `searchdns.netcraft.com` in the browser address bar. Inspect the match options beside the search field.",
+      "taskQuestion": "Which restriction keeps the search on `novasolutions.com` and its subdomains?",
+      "taskCompleteText": "<b>Aisha:</b> Ends with matches the domain and its subdomains. Use it for the inventory check.",
+      "answers": [
+        "contains",
+        "ends with"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Keep lookalike names out of the chart. Start with the domain the desk approved.",
+      "taskInstructions": "Return to <b>Netcraft Search DNS</b>. If the tab is closed, enter `searchdns.netcraft.com` in the browser address bar. Inspect the match options beside the search field.",
+      "taskQuestion": "Which restriction keeps the search on `novasolutions.com` and its subdomains?",
+      "taskCompleteText": "<b>Shade:</b> Ends with keeps a name that merely contains the search text out of the results.",
+      "answers": [
+        "contains",
+        "ends with"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need a search they can repeat using Nova's domain alone.",
+      "taskInstructions": "Return to <b>Netcraft Search DNS</b>. If the tab is closed, enter `searchdns.netcraft.com` in the browser address bar. Inspect the match options beside the search field.",
+      "taskQuestion": "Which restriction keeps the search on `novasolutions.com` and its subdomains?",
+      "taskCompleteText": "<b>Riley:</b> Ends with keeps the search tied to the domain printed on the chart.",
+      "answers": [
+        "contains",
+        "ends with"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

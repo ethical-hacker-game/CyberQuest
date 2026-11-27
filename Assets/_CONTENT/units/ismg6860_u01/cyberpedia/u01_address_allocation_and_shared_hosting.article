@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_address_allocation_and_shared_hosting",
+  "videoURL": null,
+  "title": "Address Allocation and Shared Hosting",
+  "content": "An IP address identifies a network endpoint in a particular observation. Regional Internet Registries (RIRs) publish records about address-block allocations and assignments. CIDR notation describes a block using an address and prefix length. These records help identify who administers address space. Service ownership and the physical location of individual systems require separate evidence.\n\n<b>Read the shared-address exhibit</b>\nThe ARTEX inventory shows hostname and address fields from a saved DNS snapshot. Record the two names, the shared address, and the date as a co-hosting observation. Keep the approved scope from the engagement record. Reverse DNS returns published PTR data for an address. The returned name can reflect the operator's naming convention, and the record supplies no complete list of names pointing to that address. IP geolocation gives an estimate shaped by the provider's data and network topology.\n\n<b>Interpretation check</b>\nTwo unrelated storefronts resolve to one provider's address. Write a narrow observation and name a separate source that could help verify service ownership.",
+  "links": []
+}

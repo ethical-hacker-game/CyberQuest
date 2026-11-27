@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01_q18_t01_export_classification",
+  "parentQuestID": "ismg6860_u01_q18",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_search_engine_reconnaissance",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> We have the indexed address. Confirm what the host serves before I set the ticket's classification.",
+      "taskInstructions": "In the in-game browser, open the NexaCore result for <b>Q4NexList filetype:jpg</b> in CyberSearch. Read the column headings in the image served by NexaCore. See <link=\"u01_search_engine_reconnaissance\">Search Engine Reconnaissance</link> for how to verify an indexed result.",
+      "taskQuestion": "How should the desk classify the image based on its contents?",
+      "taskCompleteText": "<b>Aisha:</b> I'll classify it as sensitive business data and record the exposed field categories.",
+      "answers": ["Public product catalog", "Sensitive business export", "Staff shift roster", "Technical service inventory"],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk has seen the search snippet. I need a description that will hold up when someone opens the file.",
+      "taskInstructions": "In the in-game browser, open the NexaCore result for <b>Q4NexList filetype:jpg</b> in CyberSearch. Read the column headings in the image served by NexaCore. See <link=\"u01_search_engine_reconnaissance\">Search Engine Reconnaissance</link> for how to verify an indexed result.",
+      "taskQuestion": "How should the desk classify the image based on its contents?",
+      "taskCompleteText": "<b>Shade:</b> Sensitive business export. That description will hold up under a source check.",
+      "answers": ["Staff shift roster", "Technical service inventory", "Public product catalog", "Sensitive business export"],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> I want the correction to explain why the image matters. The column headings should give us enough to classify it.",
+      "taskInstructions": "In the in-game browser, open the NexaCore result for <b>Q4NexList filetype:jpg</b> in CyberSearch. Read the column headings in the image served by NexaCore. See <link=\"u01_search_engine_reconnaissance\">Search Engine Reconnaissance</link> for how to verify an indexed result.",
+      "taskQuestion": "How should the desk classify the image based on its contents?",
+      "taskCompleteText": "<b>Riley:</b> We can describe it as a sensitive business export and keep the rows out of the correction.",
+      "answers": ["Sensitive business export", "Staff shift roster", "Technical service inventory", "Public product catalog"],
+      "correctAnswer": 0
+    }
+  ]
+}

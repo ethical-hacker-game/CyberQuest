@@ -3,11 +3,11 @@
     {
       "persona": "Whitehat Hacker",
       "taskMessage": "<b>Dr. Mira Sen:</b> Convert the finding into least-privilege policy at the boundary. Preserve required operations traffic while using default deny to support <b>internal visibility</b> and segmentation.",
-      "taskInstructions": "Allow the SOC console on TCP <b>443</b>, the IDS sensor on UDP <b>514</b>, and the ticketing health check on TCP <b>443</b>. The default policy is deny and the first matching rule wins, so leave ECHO-73 at <b>10.42.18.73</b> and public source <b>198.51.100.44</b> with no matching allow rule.",
+      "taskInstructions": "Allow the SOC console on TCP <b>443</b>, the IDS sensor on UDP <b>514</b>, and the ticketing health check on TCP <b>443</b>. The default policy is deny and the first matching rule wins, so leave `ECHO-73` at `10.42.18.73` and public source `198.51.100.44` with no matching allow rule.",
       "taskQuestion": "Build the GateSentry ruleset.",
       "taskCompleteText": "<b>Dr. Mira Sen:</b> The rules allow the three required flows and leave the unapproved SMB and RDP requests blocked by default.",
       "minigameType": "FirewallRuleset",
-      "minigameHeaderText": "ECHO-73 GateSentry Policy",
+      "minigameHeaderText": "`ECHO-73` GateSentry Policy",
       "durationOverride": 0,
       "difficulty": "Normal",
       "firewallSettings": {
@@ -69,11 +69,11 @@
     {
       "persona": "Blackhat Hacker",
       "taskMessage": "<b>Kade Mercer:</b> Make the boundary express the traffic policy instead of relying on assumptions. Allow only the named operational flows, and use default deny to reinforce <b>internal visibility</b> and segmentation.",
-      "taskInstructions": "Allow the SOC console on TCP <b>443</b>, the IDS sensor on UDP <b>514</b>, and the ticketing health check on TCP <b>443</b>. The default policy is deny and the first matching rule wins, so leave ECHO-73 at <b>10.42.18.73</b> and public source <b>198.51.100.44</b> with no matching allow rule.",
+      "taskInstructions": "Allow the SOC console on TCP <b>443</b>, the IDS sensor on UDP <b>514</b>, and the ticketing health check on TCP <b>443</b>. The default policy is deny and the first matching rule wins, so leave `ECHO-73` at `10.42.18.73` and public source `198.51.100.44` with no matching allow rule.",
       "taskQuestion": "Build the GateSentry ruleset.",
-      "taskCompleteText": "<b>Kade Mercer:</b> The first-match rules preserve required traffic without granting ECHO-73 or the public source an unapproved path.",
+      "taskCompleteText": "<b>Kade Mercer:</b> The first-match rules preserve required traffic without granting `ECHO-73` or the public source an unapproved path.",
       "minigameType": "FirewallRuleset",
-      "minigameHeaderText": "ECHO-73 GateSentry Policy",
+      "minigameHeaderText": "`ECHO-73` GateSentry Policy",
       "durationOverride": 0,
       "difficulty": "Normal",
       "firewallSettings": {
@@ -135,11 +135,11 @@
     {
       "persona": "Hacktivist",
       "taskMessage": "<b>Lena Ortiz:</b> Turn the recommendation into a policy that operations can implement. Keep the named services available while default deny supports <b>internal visibility</b> and blocks unapproved paths.",
-      "taskInstructions": "Allow the SOC console on TCP <b>443</b>, the IDS sensor on UDP <b>514</b>, and the ticketing health check on TCP <b>443</b>. The default policy is deny and the first matching rule wins, so leave ECHO-73 at <b>10.42.18.73</b> and public source <b>198.51.100.44</b> with no matching allow rule.",
+      "taskInstructions": "Allow the SOC console on TCP <b>443</b>, the IDS sensor on UDP <b>514</b>, and the ticketing health check on TCP <b>443</b>. The default policy is deny and the first matching rule wins, so leave `ECHO-73` at `10.42.18.73` and public source `198.51.100.44` with no matching allow rule.",
       "taskQuestion": "Build the GateSentry ruleset.",
       "taskCompleteText": "<b>Lena Ortiz:</b> The policy keeps required services available and blocks the three unapproved requests by default.",
       "minigameType": "FirewallRuleset",
-      "minigameHeaderText": "ECHO-73 GateSentry Policy",
+      "minigameHeaderText": "`ECHO-73` GateSentry Policy",
       "durationOverride": 0,
       "difficulty": "Normal",
       "firewallSettings": {

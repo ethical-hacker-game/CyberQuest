@@ -1,27 +1,39 @@
 {
   "questID": "ismg6860_u01_q13",
-  "cityIndex": 3126,
-  "questIconID": "quest_icon_packetsniffing_1",
+  "cityIndex": 3149,
   "decisionQuest": false,
   "taskIDs": [
-    "ismg6860_u01_q13_t01",
-    "ismg6860_u01_q13_t04_data_rover",
-    "ismg6860_u01_q13_t02",
-    "ismg6860_u01_q13_t03"
+    "ismg6860_u01_q13_t00_open_crawl_results",
+    "ismg6860_u01_q13_t01_crawl_boundary",
+    "ismg6860_u01_q13_t02_redirect_destination",
+    "ismg6860_u01_q13_t03_unavailable_url",
+    "ismg6860_u01_q13_t04_result_totals"
   ],
-  "requiredQuestID": "ismg6860_u01_q12",
-  "fanOffset": 0.0,
-  "overrideFanSpan": false,
-  "fanSpan": 0.0,
-  "universalPersonaContent": true,
+  "universalPersonaContent": false,
   "variants": [
     {
       "persona": "Whitehat Hacker",
-      "questName": "Fall Launch Leak",
-      "questDescription": "ByteSystems detected unusual outbound traffic before its fall product launch, but the affected data and scope are not yet confirmed. Help Piotr prioritize evidence-led triage, recover six captured evidence fragments, choose proportionate containment, and route an extortion demand through the authorized response process.",
-      "questCompleteText": "<b>Piotr Novak:</b> You kept the response grounded in verified scope, preserved the captured evidence, recommended targeted containment, and escalated the extortion demand without negotiating independently. ByteSystems now has a defensible basis for impact assessment and notification decisions.",
-      "questCharacterID": "u01_piotr_novak",
-      "appScenarioID": ""
+      "questName": "Follow the Public Links",
+      "questDescription": "Use Visual SEO Studio to give the duty engineer a dated inventory of the URLs Nova's public site linked to and how they responded.",
+      "questCompleteText": "<b>Aisha:</b> The inventory records nine internal responses from November 1. Next, check which of those resources made it into the local mirror.",
+      "questCharacterID": "u01_aisha_karim",
+      "appScenarioID": "visualseostudio_public_crawl"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Follow the Public Links",
+      "questDescription": "The desk wants to say what Nova served on November 1. Check its Visual SEO Studio crawl before the editor puts a number in print.",
+      "questCompleteText": "<b>Shade:</b> We have nine internal results on the record. Before we call the mirror a copy of the site, check what it actually saved.",
+      "questCharacterID": "u01_shade",
+      "appScenarioID": "visualseostudio_public_crawl"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Follow the Public Links",
+      "questDescription": "Use Visual SEO Studio to give readers a checkable account of the pages, redirects and broken links in Nova's public crawl.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the nine crawl results against the tree. Next, find out which resources they could open from the local copy.",
+      "questCharacterID": "u01_riley_park",
+      "appScenarioID": "visualseostudio_public_crawl"
     }
   ]
 }

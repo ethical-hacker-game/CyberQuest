@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q49_t03_fresh_chat_skill",
+  "parentQuestID": "ismg6860_u01_q49",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket template will be reused. Check the activity list to see when the new chat loads the approval rule.",
+      "taskInstructions": "From <b>Changes</b>, select <b>Create reporting skill</b> and read the rule. Select <b>New chat</b> → <b>Send</b>. When the run ends, compare the first activity with the two note reads.\n\n<i>Changes closed? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Select <b>Send follow-up</b>.</i>",
+      "taskQuestion": "Which activity entry shows that the new chat loaded the reporting rule before reading the Week 02 notes?",
+      "taskCompleteText": "<b>Aisha:</b> The run reads the project SKILL.md before either intake note. Now check whether both report rows follow that rule.",
+      "answers": [
+        "Read — room-signs-note.md, before the welcome note read",
+        "Read skill — SKILL.md, before both Week 02 note reads",
+        "Read — welcome-note.md, after the room signs note read",
+        "Created — reports/week-02.md, after both Week 02 note reads"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The first edit is fixed. Find evidence that the desk can use the same rule in a fresh thread.",
+      "taskInstructions": "From <b>Changes</b>, select <b>Create reporting skill</b> and read the rule. Select <b>New chat</b> → <b>Send</b>. When the run ends, compare the first activity with the two note reads.\n\n<i>Changes closed? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Select <b>Send follow-up</b>.</i>",
+      "taskQuestion": "Which activity entry shows that the new chat loaded the reporting rule before reading the Week 02 notes?",
+      "taskCompleteText": "<b>Shade:</b> Read skill appears before both note reads. The saved rule was available when Relay started assessing Week 02.",
+      "answers": [
+        "Read — room-signs-note.md, before the welcome note read",
+        "Read — welcome-note.md, after the room signs note read",
+        "Created — reports/week-02.md, after both Week 02 note reads",
+        "Read skill — SKILL.md, before both Week 02 note reads"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Find the activity entry that lets a reviewer trace the rule across conversations.",
+      "taskInstructions": "From <b>Changes</b>, select <b>Create reporting skill</b> and read the rule. Select <b>New chat</b> → <b>Send</b>. When the run ends, compare the first activity with the two note reads.\n\n<i>Changes closed? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Select <b>Send follow-up</b>.</i>",
+      "taskQuestion": "Which activity entry shows that the new chat loaded the reporting rule before reading the Week 02 notes?",
+      "taskCompleteText": "<b>Riley:</b> The new chat reads SKILL.md before either Week 02 note. The activity list shows where the rule came from.",
+      "answers": [
+        "Read skill — SKILL.md, before both Week 02 note reads",
+        "Read — room-signs-note.md, before the welcome note read",
+        "Read — welcome-note.md, after the room signs note read",
+        "Created — reports/week-02.md, after both Week 02 note reads"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

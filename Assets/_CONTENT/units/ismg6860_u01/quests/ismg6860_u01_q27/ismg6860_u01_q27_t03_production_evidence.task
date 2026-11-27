@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01_q27_t03_production_evidence",
+  "parentQuestID": "ismg6860_u01_q27",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The editor asks whether the repository proves production access. Give the ticket a finding the incident reviewer can reproduce.",
+      "taskInstructions": "Compare the stated test purpose with the file names under <b>Files</b>. Base your conclusion on what the page shows.\n\n<i>Project closed? Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project.</i>",
+      "taskQuestion": "What does the CodeNest exhibit establish about production access?",
+      "taskCompleteText": "<b>Aisha:</b> Record the stated test purpose and leave production access unverified. The owner would need evidence from the affected system to establish use.",
+      "answers": [
+        "The repository is labeled as a test example. Production access remains unverified.",
+        "The file list confirms successful sign-ins to production.",
+        "The test label proves the material was never used in production.",
+        "The presence of a credentials file verifies production account ownership."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft says someone got into production. Check whether the public exhibit gives the copy desk enough evidence to make that claim.",
+      "taskInstructions": "Compare the stated test purpose with the file names under <b>Files</b>. Base your conclusion on what the page shows.\n\n<i>Project closed? Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project.</i>",
+      "taskQuestion": "What does the CodeNest exhibit establish about production access?",
+      "taskCompleteText": "<b>Shade:</b> The page establishes how the project is described. We need corroborating records before the desk can report production access.",
+      "answers": [
+        "The repository is labeled as a test example. Production access remains unverified.",
+        "The file list confirms successful sign-ins to production.",
+        "The test label proves the material was never used in production.",
+        "The presence of a credentials file verifies production account ownership."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader can see the project description and the file list. Give them a conclusion that stays within that evidence.",
+      "taskInstructions": "Compare the stated test purpose with the file names under <b>Files</b>. Base your conclusion on what the page shows.\n\n<i>Project closed? Search CyberSearch for <b>CodeNest</b>. Open <b>CodeNest Repository Platform</b>, then search CodeNest for <b>nt_auth_test</b> and open the project.</i>",
+      "taskQuestion": "What does the CodeNest exhibit establish about production access?",
+      "taskCompleteText": "<b>Riley:</b> The correction can cite the test exhibit and leave production access unverified.",
+      "answers": [
+        "The repository is labeled as a test example. Production access remains unverified.",
+        "The file list confirms successful sign-ins to production.",
+        "The test label proves the material was never used in production.",
+        "The presence of a credentials file verifies production account ownership."
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}
