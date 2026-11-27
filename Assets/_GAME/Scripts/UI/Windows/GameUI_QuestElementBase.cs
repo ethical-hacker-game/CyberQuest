@@ -34,9 +34,10 @@ public class GameUI_QuestElementBase : MonoBehaviour
         SetQuestProgress(QuestRef.data.GetQuestProgress(_taskRef.taskID, QuestRef.info.persona));
         SetHeader(QuestRef.data.GetQuestName(QuestRef.info.persona));
         SetIcon(QuestRef.data.GetIcon());
-        DescriptionTMP.text = CyberpediaManager.FormatWithArticleLinks(_taskRef.data.GetTaskDescription());
-        QuestionLineTMP.text = _taskRef.data.GetTaskQuestion();
-        CompleteInfoTMP.text = _taskRef.data.GetTaskCompleteText();
+        DescriptionTMP.text = CyberpediaManager.FormatWithArticleLinks(
+            TaskTextFormatter.Format(_taskRef.data.GetTaskDescription()));
+        QuestionLineTMP.text = TaskTextFormatter.Format(_taskRef.data.GetTaskQuestion());
+        CompleteInfoTMP.text = TaskTextFormatter.Format(_taskRef.data.GetTaskCompleteText());
         CharacterImage.sprite = _questRef.data.GetCharacter();
         UpdateAreas();
 
@@ -176,8 +177,8 @@ public class GameUI_QuestElementBase : MonoBehaviour
         scoreText += $"  |  <b>Wrong answers:</b> {info.wrongAnswerCount}";
 
         // Keep the existing task-specific layouts; their text areas already size to content.
-        QuestionLineTMP.text = TaskRef.data.GetTaskQuestion() + "\n\n<size=80%>" + scoreText + "</size>";
-        CompleteInfoTMP.text = TaskRef.data.GetTaskCompleteText() + "\n\n<size=80%>" + scoreText + "</size>";
+        QuestionLineTMP.text = TaskTextFormatter.Format(TaskRef.data.GetTaskQuestion()) + "\n\n<size=80%>" + scoreText + "</size>";
+        CompleteInfoTMP.text = TaskTextFormatter.Format(TaskRef.data.GetTaskCompleteText()) + "\n\n<size=80%>" + scoreText + "</size>";
     }
     private void StretchRectTransformToParent()
     {

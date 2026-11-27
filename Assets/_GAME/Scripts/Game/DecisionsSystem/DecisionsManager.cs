@@ -34,9 +34,11 @@ public class DecisionsManager : GameSystemComponent
         Instance.timer = 0;
         decisionActive = true;
 
-        string taskQuestion = currentDecision.GetTaskQuestion(0);
-        string taskDescription = currentDecision.GetTaskDescription(0);
-        string[] decisionTexts = currentDecision.decisions.Select(x => x.decisionText).ToArray();
+        string taskQuestion = TaskTextFormatter.Format(currentDecision.GetTaskQuestion(0));
+        string taskDescription = TaskTextFormatter.Format(currentDecision.GetTaskDescription(0));
+        string[] decisionTexts = currentDecision.decisions
+            .Select(decision => TaskTextFormatter.Format(decision.decisionText))
+            .ToArray();
         ContentUI.SetupContentUI(taskQuestion, null, taskDescription, decisionTexts);
         ContentUI.ShowGradientBackground(Instance.colorDecision);
 

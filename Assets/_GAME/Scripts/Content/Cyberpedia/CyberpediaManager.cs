@@ -13,8 +13,8 @@ public class CyberpediaManager : GameSystemComponent
     private readonly List<CyberpediaArticle> articles = new List<CyberpediaArticle>();
     private bool restoreMusicAfterPlayback;
 
-    private static readonly Regex ExistingLinkSpanRegex = new Regex(
-        @"<link=""[^""]*"">.*?</link>",
+    private static readonly Regex ProtectedSpanRegex = new Regex(
+        @"<link=""[^""]*"">.*?</link>|<noparse>.*?</noparse>",
         RegexOptions.IgnoreCase | RegexOptions.Singleline | RegexOptions.Compiled);
 
     private static readonly Regex RichTextTagRegex = new Regex(
@@ -44,7 +44,7 @@ public class CyberpediaManager : GameSystemComponent
         // That prevents keywords like "SMB" / "NetBIOS" from matching inside
         // already-inserted article IDs (e.g. u05_netbios_smb) and nesting <link> tags.
         var protectedRanges = new List<(int start, int end)>();
-        foreach (Match match in ExistingLinkSpanRegex.Matches(baseText))
+        foreach (Match match in ProtectedSpanRegex.Matches(baseText))
             protectedRanges.Add((match.Index, match.Index + match.Length));
         foreach (Match match in RichTextTagRegex.Matches(baseText))
             protectedRanges.Add((match.Index, match.Index + match.Length));

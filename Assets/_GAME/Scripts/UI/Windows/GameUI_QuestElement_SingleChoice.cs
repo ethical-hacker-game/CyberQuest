@@ -15,7 +15,7 @@ public class GameUI_QuestElement_SingleChoice : GameUI_QuestElementBase
             if(i < task.GetAnswers().Count)
             {
                 optionButtons[i].gameObject.SetActiveOptimized(true);
-                optionButtons[i].TextTMP.text = task.GetAnswers()[i];
+                optionButtons[i].TextTMP.text = TaskTextFormatter.Format(task.GetAnswers()[i]);
             }
             else
             {

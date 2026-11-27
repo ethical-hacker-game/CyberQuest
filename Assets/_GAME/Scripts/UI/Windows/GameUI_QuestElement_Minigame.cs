@@ -26,6 +26,9 @@ public class GameUI_QuestElement_Minigame : GameUI_QuestElementBase
             return;
         }
 
-        MinigamesController.Instance.SetupMinigame(minigameVariant.minigameType, minigameVariant.minigameHeaderText, minigameVariant);
+        MinigamesController.Instance.SetupMinigame(
+            minigameVariant.minigameType,
+            TaskTextFormatter.Format(minigameVariant.minigameHeaderText),
+            minigameVariant);
     }
 }

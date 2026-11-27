@@ -32,7 +32,7 @@ public class WindowQuest_DescriptionExpander : UIInteractions
         string taskID = questWindow.TaskRef.taskID;
         int personaIndex = questWindow.QuestRef.info.persona;
         string header = questWindow.QuestRef.data.GetQuestNameWithProgress(taskID, personaIndex);
-        string content = questWindow.TaskRef.data.GetTaskDescription();
+        string content = TaskTextFormatter.Format(questWindow.TaskRef.data.GetTaskDescription());
 
 
         ContentUI.SetupContentUI(header, null, content, "Back to the game");
