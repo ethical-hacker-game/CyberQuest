@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q31_t03_evidence_handoff",
+  "parentQuestID": "ismg6860_u01B_q31",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The bank’s attachment instruction gives us a model for preserving the message. Put together the evidence I’ll need to route the Nova draft internally.",
+      "taskInstructions": "Keep <b>Report Phishing</b> open and review <b>How to report</b>. Apply the evidence-preservation principle to this separate Nova exhibit: the <b>Invoice review</b> trace (1 Nov 2026) lists <b>mail.novasolutions.com (198.51.100.31)</b> in its <b>End</b> row. The available record leaves the human sender unresolved.\n\n<i>Tab closed? Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, then follow <b>Security Center</b> → <b>Report Phishing</b>.</i>",
+      "taskQuestion": "What should go into the internal Nova handoff draft?",
+      "taskCompleteText": "<b>Aisha:</b> I’ll route the draft with the original header, the observed endpoint and date, and the attribution field still open.",
+      "answers": [
+        "The visible From field, the last observed server, and the From name as the confirmed author",
+        "A screenshot of the message body, the last observed server, and the sender marked as unresolved",
+        "The original header, the private hop as the public origin, and the sender marked as unresolved",
+        "The original header, the dated last observed server, and the sender marked as unresolved"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Keep the source material intact so the desk can defend the correction. I’ll handle the Nova draft once you choose what goes in it.",
+      "taskInstructions": "Keep <b>Report Phishing</b> open and review <b>How to report</b>. Apply the evidence-preservation principle to this separate Nova exhibit: the <b>Invoice review</b> trace (1 Nov 2026) lists <b>mail.novasolutions.com (198.51.100.31)</b> in its <b>End</b> row. The available record leaves the human sender unresolved.\n\n<i>Tab closed? Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, then follow <b>Security Center</b> → <b>Report Phishing</b>.</i>",
+      "taskQuestion": "What should go into the internal Nova handoff draft?",
+      "taskCompleteText": "<b>Shade:</b> I’ll take the draft with the intact header, the dated server observation, and the author left unresolved.",
+      "answers": [
+        "A screenshot of the message body, the last observed server, and the sender marked as unresolved",
+        "The original header, the private hop as the public origin, and the sender marked as unresolved",
+        "The original header, the dated last observed server, and the sender marked as unresolved",
+        "The visible From field, the last observed server, and the From name as the confirmed author"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Keep the original evidence in the private handoff so a reviewer can check our public wording. I’ll route the Nova draft.",
+      "taskInstructions": "Keep <b>Report Phishing</b> open and review <b>How to report</b>. Apply the evidence-preservation principle to this separate Nova exhibit: the <b>Invoice review</b> trace (1 Nov 2026) lists <b>mail.novasolutions.com (198.51.100.31)</b> in its <b>End</b> row. The available record leaves the human sender unresolved.\n\n<i>Tab closed? Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, then follow <b>Security Center</b> → <b>Report Phishing</b>.</i>",
+      "taskQuestion": "What should go into the internal Nova handoff draft?",
+      "taskCompleteText": "<b>Riley:</b> I’ll route the draft with the original header and the dated route finding. The sender’s identity stays unresolved.",
+      "answers": [
+        "The original header, the private hop as the public origin, and the sender marked as unresolved",
+        "The original header, the dated last observed server, and the sender marked as unresolved",
+        "The visible From field, the last observed server, and the From name as the confirmed author",
+        "A screenshot of the message body, the last observed server, and the sender marked as unresolved"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_people_usernames_and_false_matches",
+  "videoURL": null,
+  "title": "People, Usernames and False Matches",
+  "content": "A false match happens when records about different people are attributed to one person. Common names and reused handles make this easy. Treat each candidate in a search result as a separate record until a public cross-link or independently maintained source supports the connection.\n\n<b>Read the graph as a set of claims</b>\nIn the Maltego exhibit, follow the edge from the seed to each result and ask which source supplied it. A graph edge can represent a search result. A dated professional page that links to a profile supports a stronger connection than two similar display names. An empty result only describes what that source returned at the time. Historical social-network integrations may depend on retired APIs, changed permissions, or indexing that covered only part of the service.\n\n<b>Interpretation check</b>\nTwo public profiles use the same handle. One is linked by a dated employer directory. What claim does that link support about the first profile? Keep only the professional details needed to explain your finding.",
+  "links": []
+}

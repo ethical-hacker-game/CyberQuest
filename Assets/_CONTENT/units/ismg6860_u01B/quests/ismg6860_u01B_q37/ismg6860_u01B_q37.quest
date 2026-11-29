@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q37",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q37_t01_reply_evidence",
+    "ismg6860_u01B_q37_t02_round_trip_time",
+    "ismg6860_u01B_q37_t03_timeout_caption"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Read a Response and a Timeout",
+      "questDescription": "Use the two ping transcripts to document reachability and elapsed time for the incident ticket.",
+      "questCompleteText": "<b>Aisha:</b> Keep each result with its own address and leave the timeout cause open. Next, inspect a Windows trace to see what it adds about the path.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read a Response and a Timeout",
+      "questDescription": "Check the two ping transcripts and give the desk a caption it can support from the recorded replies and timeouts.",
+      "questCompleteText": "<b>Shade:</b> The caption now records the replies and the timeout without guessing at the cause. Next, check what the Windows trace adds about the route.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read a Response and a Timeout",
+      "questDescription": "Use the two ping transcripts to explain what a reply and a timeout establish in the correction.",
+      "questCompleteText": "<b>Riley:</b> Readers can check both counts in the terminal. Next, use a Windows trace to explain where the path observation starts.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q42",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q42_t01_service_observation",
+    "ismg6860_u01B_q42_t02_api_compatibility",
+    "ismg6860_u01B_q42_t03_engine_label"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Read the Service Record",
+      "questDescription": "Review the saved Nova response in AI-RECON and give the duty engineer a service classification with a clear limit on engine attribution.",
+      "questCompleteText": "<b>Aisha:</b> The ticket can cite the November 1 capture for API compatibility. It leaves the engine open for the service owner to verify. The next report has an engine label we can compare with this record.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Service Record",
+      "questDescription": "Check the automated brief against the saved Nova response in AI-RECON and keep the service claim the desk can defend.",
+      "questCompleteText": "<b>Shade:</b> We can defend the compatibility line with the November 1 record. Keep the engine name out of the proof. If it turns up in the next report, find out where it came from.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Service Record",
+      "questDescription": "Use the saved Nova response in AI-RECON to write a service label readers can check and show which detail is still unknown.",
+      "questCompleteText": "<b>Riley:</b> Readers can trace the compatibility label to the November 1 capture. Leave the engine marked unknown. The next report gives us another label to check against its source.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

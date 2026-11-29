@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q33_t02_registrant_field",
+  "parentQuestID": "ismg6860_u01B_q33",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs the exact field label so the engineer can find the same line.",
+      "taskInstructions": "Use the open ShadowTech result. In <b>WHOIS OUTPUT</b>, compare the labels for the people and organization listed. Use the <link=\"u01_domain_registration_intelligence\"><u>registration field guide</u></link> if you need it.\n\n<i>Result closed? Search CyberSearch for <b>whois lookup</b> and open <b>Whois.io: Domain Lookup</b>. Look up `shadowtech.com`.</i>",
+      "taskQuestion": "Which field identifies the person listed as the registrant?",
+      "taskCompleteText": "<b>Aisha:</b> Use Registrant Name for the person listed on the registration record.",
+      "answers": [
+        "Registrant Organization",
+        "Admin Name",
+        "Registrant Name",
+        "Tech Name"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> A name makes for easy copy. Get me the precise label above the role we are claiming.",
+      "taskInstructions": "Use the open ShadowTech result. In <b>WHOIS OUTPUT</b>, compare the labels for the people and organization listed. Use the <link=\"u01_domain_registration_intelligence\"><u>registration field guide</u></link> if you need it.\n\n<i>Result closed? Search CyberSearch for <b>whois lookup</b> and open <b>Whois.io: Domain Lookup</b>. Look up `shadowtech.com`.</i>",
+      "taskQuestion": "Which field identifies the person listed as the registrant?",
+      "taskCompleteText": "<b>Shade:</b> Registrant Name is the field the desk can cite for the listed person's role.",
+      "answers": [
+        "Registrant Name",
+        "Tech Name",
+        "Registrant Organization",
+        "Admin Name"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers the field label they should look for if they want to verify the registration entry.",
+      "taskInstructions": "Use the open ShadowTech result. In <b>WHOIS OUTPUT</b>, compare the labels for the people and organization listed. Use the <link=\"u01_domain_registration_intelligence\"><u>registration field guide</u></link> if you need it.\n\n<i>Result closed? Search CyberSearch for <b>whois lookup</b> and open <b>Whois.io: Domain Lookup</b>. Look up `shadowtech.com`.</i>",
+      "taskQuestion": "Which field identifies the person listed as the registrant?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check the Registrant Name row for the person listed on the registration.",
+      "answers": [
+        "Admin Name",
+        "Registrant Name",
+        "Tech Name",
+        "Registrant Organization"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_domain_registration_intelligence"
+}

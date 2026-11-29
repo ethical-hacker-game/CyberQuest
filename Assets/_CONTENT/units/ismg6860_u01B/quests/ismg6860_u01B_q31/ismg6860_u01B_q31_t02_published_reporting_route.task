@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q31_t02_published_reporting_route",
+  "parentQuestID": "ismg6860_u01B_q31",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The ticket needs the mailbox designated for phishing reports so the example can be checked later.",
+      "taskInstructions": "From <b>Security Center</b>, follow <b>Report Phishing</b> and read <b>How to report</b>.\n\n<i>Tab closed? Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, then follow <b>Security Center</b> → <b>Report Phishing</b>.</i>",
+      "taskQuestion": "Which mailbox does Summit Trust publish for suspected phishing reports?",
+      "taskCompleteText": "<b>Aisha:</b> The page lists `security@summittrust.com` and asks recipients to forward the message as an attachment.",
+      "answers": [
+        "support@summittrust.com",
+        "review@response.example",
+        "security@summittrust.com",
+        "fraud@summittrust.com"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Get the reporting address straight from the bank’s page. The desk needs a source it can cite.",
+      "taskInstructions": "From <b>Security Center</b>, follow <b>Report Phishing</b> and read <b>How to report</b>.\n\n<i>Tab closed? Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, then follow <b>Security Center</b> → <b>Report Phishing</b>.</i>",
+      "taskQuestion": "Which mailbox does Summit Trust publish for suspected phishing reports?",
+      "taskCompleteText": "<b>Shade:</b> The published route is `security@summittrust.com`. Cite the bank’s Report Phishing page for the address and attachment instructions.",
+      "answers": [
+        "review@response.example",
+        "security@summittrust.com",
+        "fraud@summittrust.com",
+        "support@summittrust.com"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Find the address readers can verify on the bank’s own site.",
+      "taskInstructions": "From <b>Security Center</b>, follow <b>Report Phishing</b> and read <b>How to report</b>.\n\n<i>Tab closed? Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, then follow <b>Security Center</b> → <b>Report Phishing</b>.</i>",
+      "taskQuestion": "Which mailbox does Summit Trust publish for suspected phishing reports?",
+      "taskCompleteText": "<b>Riley:</b> The bank lists `security@summittrust.com` and asks for the suspicious message as an attachment. Readers can verify both on the same page.",
+      "answers": [
+        "security@summittrust.com",
+        "fraud@summittrust.com",
+        "support@summittrust.com",
+        "review@response.example"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_phishing_and_email_investigation"
+}

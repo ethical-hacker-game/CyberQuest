@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q47_t01_device_class",
+  "parentQuestID": "ismg6860_u01B_q47",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Give the facilities team the equipment class displayed in the BoxCom record.",
+      "taskInstructions": "Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index. Read <b>Device Type</b> on the result card.",
+      "taskQuestion": "What device class does the result report?",
+      "taskCompleteText": "<b>Aisha:</b> Use the Device Type label in the ticket. It identifies an HVAC controller used in building management.",
+      "answers": [
+        "A badge reader for door access",
+        "An HVAC controller for building management",
+        "An IP camera for video surveillance",
+        "A power meter for energy monitoring"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The BoxCom description needs a label the desk can point to in the exhibit.",
+      "taskInstructions": "Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index. Read <b>Device Type</b> on the result card.",
+      "taskQuestion": "What device class does the result report?",
+      "taskCompleteText": "<b>Shade:</b> The Device Type line supports HVAC controller / BMS / RTU as the device label.",
+      "answers": [
+        "An HVAC controller for building management",
+        "A power meter for energy monitoring",
+        "A badge reader for door access",
+        "An IP camera for video surveillance"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Use the device label a reader can find on the BoxCom result card.",
+      "taskInstructions": "Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index. Read <b>Device Type</b> on the result card.",
+      "taskQuestion": "What device class does the result report?",
+      "taskCompleteText": "<b>Riley:</b> Cite the Device Type line on the result card. It identifies an HVAC controller / BMS / RTU.",
+      "answers": [
+        "An IP camera for video surveillance",
+        "A badge reader for door access",
+        "A power meter for energy monitoring",
+        "An HVAC controller for building management"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

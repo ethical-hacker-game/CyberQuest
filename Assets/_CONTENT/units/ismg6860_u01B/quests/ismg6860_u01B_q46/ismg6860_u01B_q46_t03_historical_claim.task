@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q46_t03_historical_claim",
+  "parentQuestID": "ismg6860_u01B_q46",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The NorthTec entry has to hold up when someone checks it after publication. Decide what the engineer should recheck.",
+      "taskInstructions": "In the in-game <b>Terminal</b>, run `whois north-tec.com` to reopen the saved response. Compare its database date in the footer with the publication schedule: this edition already cites the saved FreePress headers from <b>July 14, 2025</b>.",
+      "taskQuestion": "How should the desk treat the saved NorthTec registration?",
+      "taskCompleteText": "<b>Aisha:</b> Attach it as historical evidence. A current claim needs a fresh registration record.",
+      "answers": [
+        "Treat the entry as current until the registrar reports a change.",
+        "Treat the entry as proof that the domain expired in January 2025.",
+        "Treat the later FreePress date as confirmation of the NorthTec entry.",
+        "Cite the entry as historical and verify any current claim separately."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The editor wants the NorthTec caption in the present tense. Choose what we can put on the proof before it goes out.",
+      "taskInstructions": "In the in-game <b>Terminal</b>, run `whois north-tec.com` to reopen the saved response. Compare its database date in the footer with the publication schedule: this edition already cites the saved FreePress headers from <b>July 14, 2025</b>.",
+      "taskQuestion": "How should the desk treat the saved NorthTec registration?",
+      "taskCompleteText": "<b>Shade:</b> Print it as a dated observation. The present tense needs a fresh check.",
+      "answers": [
+        "Treat the entry as proof that the domain expired in January 2025.",
+        "Cite the entry as historical and verify any current claim separately.",
+        "Treat the entry as current until the registrar reports a change.",
+        "Treat the later FreePress date as confirmation of the NorthTec entry."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> People reading the correction should be able to tell how old the NorthTec evidence is. Decide how to qualify the registration claim.",
+      "taskInstructions": "In the in-game <b>Terminal</b>, run `whois north-tec.com` to reopen the saved response. Compare its database date in the footer with the publication schedule: this edition already cites the saved FreePress headers from <b>July 14, 2025</b>.",
+      "taskQuestion": "How should the desk treat the saved NorthTec registration?",
+      "taskCompleteText": "<b>Riley:</b> Label it as a historical record so readers can see where a current check is needed.",
+      "answers": [
+        "Treat the later FreePress date as confirmation of the NorthTec entry.",
+        "Treat the entry as proof that the domain expired in January 2025.",
+        "Cite the entry as historical and verify any current claim separately.",
+        "Treat the entry as current until the registrar reports a change."
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q47_t03_banner_evidence",
+  "parentQuestID": "ismg6860_u01B_q47",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Record what the index collected and leave current reachability for the owner to verify.",
+      "taskInstructions": "On the BoxCom result, select <b>View banners & ports</b>. Read <b>Device classification</b> and <b>Fingerprint Snippet</b>. Check whether the pane gives a collection timestamp.\n\n<i>Result closed? Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index.</i>",
+      "taskQuestion": "What does the saved banner support?",
+      "taskCompleteText": "<b>Aisha:</b> Cite it as a saved Shodan observation. The details show a fingerprint and give no collection timestamp. Ask the owner to confirm current reachability.",
+      "answers": [
+        "Shodan performed a live check when the BoxCom result was opened.",
+        "Shodan confirmed that the service can be reached at publication time.",
+        "Shodan verified who administers the device from its displayed fingerprint.",
+        "Shodan indexed a service response. The exhibit has no collection timestamp."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The headline needs to survive a question about when the device was seen. Check what the banner can establish.",
+      "taskInstructions": "On the BoxCom result, select <b>View banners & ports</b>. Read <b>Device classification</b> and <b>Fingerprint Snippet</b>. Check whether the pane gives a collection timestamp.\n\n<i>Result closed? Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index.</i>",
+      "taskQuestion": "What does the saved banner support?",
+      "taskCompleteText": "<b>Shade:</b> The Shodan details show an indexed fingerprint with no collection timestamp. The record supports a qualified observation in the copy.",
+      "answers": [
+        "Shodan verified who administers the device from its displayed fingerprint.",
+        "Shodan performed a live check when the BoxCom result was opened.",
+        "Shodan indexed a service response. The exhibit has no collection timestamp.",
+        "Shodan confirmed that the service can be reached at publication time."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers a caption that says where the observation came from and how current it is.",
+      "taskInstructions": "On the BoxCom result, select <b>View banners & ports</b>. Read <b>Device classification</b> and <b>Fingerprint Snippet</b>. Check whether the pane gives a collection timestamp.\n\n<i>Result closed? Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index.</i>",
+      "taskQuestion": "What does the saved banner support?",
+      "taskCompleteText": "<b>Riley:</b> Name the Shodan BoxCom exhibit and note that its banner has no collection timestamp. Readers can trace the observation and see why a current check is needed.",
+      "answers": [
+        "Shodan confirmed that the service can be reached at publication time.",
+        "Shodan indexed a service response. The exhibit has no collection timestamp.",
+        "Shodan performed a live check when the BoxCom result was opened.",
+        "Shodan verified who administers the device from its displayed fingerprint."
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "articleID": "u01_device_search_engines"
+}

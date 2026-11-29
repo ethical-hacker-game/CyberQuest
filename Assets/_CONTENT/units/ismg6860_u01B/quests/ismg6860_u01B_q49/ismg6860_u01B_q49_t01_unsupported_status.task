@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q49_t01_unsupported_status",
+  "parentQuestID": "ismg6860_u01B_q49",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_writing_a_footprinting_assessment",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Samira has the appendix recommendation. Before the duty engineer gets our proof, check whether Relay's first status report agrees with its source.",
+      "taskInstructions": "In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Compare <b>Reported status</b> with line 03 in <b>Source comparison</b>.\n\nFor background, read <link=\"u01_writing_a_footprinting_assessment\"><u>Writing a Footprinting Assessment</u></link> in Cyberpedia.",
+      "taskQuestion": "Which Week 01 status goes beyond the approval recorded in its source?",
+      "taskCompleteText": "<b>Aisha:</b> The checklist draft is ready and coordinator approval is pending. Its Complete status needs correction before it goes into the ticket.",
+      "answers": [
+        "Onboarding checklist — Complete",
+        "Orientation slides — Complete",
+        "Both Week 01 Complete statuses",
+        "Neither Week 01 Complete status"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Samira has the appendix recommendation. Before the desk locks the edition, look for a status an editor could overturn with one source line.",
+      "taskInstructions": "In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Compare <b>Reported status</b> with line 03 in <b>Source comparison</b>.\n\nFor background, read <link=\"u01_writing_a_footprinting_assessment\"><u>Writing a Footprinting Assessment</u></link> in Cyberpedia.",
+      "taskQuestion": "Which Week 01 status goes beyond the approval recorded in its source?",
+      "taskCompleteText": "<b>Shade:</b> The checklist is marked Complete. Its note leaves approval open, so that wording comes out.",
+      "answers": [
+        "Orientation slides — Complete",
+        "Both Week 01 Complete statuses",
+        "Onboarding checklist — Complete",
+        "Neither Week 01 Complete status"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Samira has the appendix recommendation. Before readers see the proof, check a status against the note they would use to verify it.",
+      "taskInstructions": "In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Compare <b>Reported status</b> with line 03 in <b>Source comparison</b>.\n\nFor background, read <link=\"u01_writing_a_footprinting_assessment\"><u>Writing a Footprinting Assessment</u></link> in Cyberpedia.",
+      "taskQuestion": "Which Week 01 status goes beyond the approval recorded in its source?",
+      "taskCompleteText": "<b>Riley:</b> The checklist is drafted and still awaiting approval. The report needs to show that distinction.",
+      "answers": [
+        "Orientation slides — Complete",
+        "Onboarding checklist — Complete",
+        "Both Week 01 Complete statuses",
+        "Neither Week 01 Complete status"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

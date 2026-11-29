@@ -1,0 +1,43 @@
+{
+  "questID": "ismg6860_u01B_q30",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q30_t00_trace_brief",
+    "ismg6860_u01B_q30_t00a_view_invoice_source",
+    "ismg6860_u01B_q30_t00b_open_trace_result",
+    "ismg6860_u01B_q30_t01_display_sender",
+    "ismg6860_u01B_q30_t02_reply_destination",
+    "ismg6860_u01B_q30_t03_return_path",
+    "ismg6860_u01B_q30_t04_private_hop",
+    "ismg6860_u01B_q30_t05_observed_endpoint",
+    "ismg6860_u01B_q30_t06_sender_attribution"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Find the Last Observed Server",
+      "questDescription": "Use the invoice trace to give the duty engineer a dated mail-server observation and a clear limit on attribution.",
+      "questCompleteText": "<b>Aisha:</b> Record mail.novasolutions.com at 198.51.100.31 as the endpoint shown for 1 November. Keep the author field open. Next, check where to report suspicious mail.",
+      "questCharacterID": "u01_aisha_karim",
+      "appScenarioID": "emailtrackerpro_header_trace"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Find the Last Observed Server",
+      "questDescription": "Check the invoice trace before the desk puts a sender's name in the correction.",
+      "questCompleteText": "<b>Shade:</b> We can cite the server and the date. Leave the byline claim out of the copy until we have corroboration. Next, find the published reporting channel.",
+      "questCharacterID": "u01_shade",
+      "appScenarioID": "emailtrackerpro_header_trace"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Find the Last Observed Server",
+      "questDescription": "Use the invoice trace to write a route finding readers can verify without naming a person.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the recorded route. The sender's identity remains unresolved. Next, find the reporting channel published independently of the message.",
+      "questCharacterID": "u01_riley_park",
+      "appScenarioID": "emailtrackerpro_header_trace"
+    }
+  ]
+}

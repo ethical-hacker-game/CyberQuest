@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q36_t04_discovery_caption",
+  "parentQuestID": "ismg6860_u01B_q36",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The draft calls five systems offline. Give the duty engineer a finding that matches the test performed.",
+      "taskInstructions": "If the Zenmap result is already open, return to that window. Otherwise select <b>Zenmap: Local host discovery</b> in <b>Apps</b>. From a blank window, enter `192.168.56.0/29` in <b>Target</b> and choose <b>Profile → Ping scan</b>. In the simulated <b>Command</b> field, enter `nmap -sn -PR 192.168.56.0/29` and select <b>Scan</b> to replay the lab result. Return to <b>Nmap Output → Details</b> and review the totals and observation time. Close Details, select `192.168.56.5` and open <b>Host Details</b> to check <b>Scanned ports</b>.",
+      "taskQuestion": "Which revision of “Five systems were offline” stays within the evidence?",
+      "taskCompleteText": "<b>Aisha:</b> The November 1 observation recorded five addresses without a reply. Host discovery leaves service availability and access unmeasured.",
+      "answers": [
+        "Five hosts were offline, and three had reachable services.",
+        "Five addresses blocked probes, and three allowed access.",
+        "Five addresses gave no reply. Services and access went untested.",
+        "Five addresses had closed ports, and three hosted services."
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants to print “five systems were offline.” Check whether the result supports that wording.",
+      "taskInstructions": "If the Zenmap result is already open, return to that window. Otherwise select <b>Zenmap: Local host discovery</b> in <b>Apps</b>. From a blank window, enter `192.168.56.0/29` in <b>Target</b> and choose <b>Profile → Ping scan</b>. In the simulated <b>Command</b> field, enter `nmap -sn -PR 192.168.56.0/29` and select <b>Scan</b> to replay the lab result. Return to <b>Nmap Output → Details</b> and review the totals and observation time. Close Details, select `192.168.56.5` and open <b>Host Details</b> to check <b>Scanned ports</b>.",
+      "taskQuestion": "Which revision of “Five systems were offline” stays within the evidence?",
+      "taskCompleteText": "<b>Shade:</b> Use the November 1 result to report five nonresponses. The desk has no service or access measurement here.",
+      "answers": [
+        "Five hosts were offline, and three had reachable services.",
+        "Five addresses blocked probes, and three allowed access.",
+        "Five addresses had closed ports, and three hosted services.",
+        "Five addresses gave no reply. Services and access went untested."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need a caption that explains what was measured and what remains open.",
+      "taskInstructions": "If the Zenmap result is already open, return to that window. Otherwise select <b>Zenmap: Local host discovery</b> in <b>Apps</b>. From a blank window, enter `192.168.56.0/29` in <b>Target</b> and choose <b>Profile → Ping scan</b>. In the simulated <b>Command</b> field, enter `nmap -sn -PR 192.168.56.0/29` and select <b>Scan</b> to replay the lab result. Return to <b>Nmap Output → Details</b> and review the totals and observation time. Close Details, select `192.168.56.5` and open <b>Host Details</b> to check <b>Scanned ports</b>.",
+      "taskQuestion": "Which revision of “Five systems were offline” stays within the evidence?",
+      "taskCompleteText": "<b>Riley:</b> The caption can give readers the November 1 response count and leave service availability and access open.",
+      "answers": [
+        "Five addresses gave no reply. Services and access went untested.",
+        "Five hosts were offline, and three had reachable services.",
+        "Five addresses blocked probes, and three allowed access.",
+        "Five addresses had closed ports, and three hosted services."
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

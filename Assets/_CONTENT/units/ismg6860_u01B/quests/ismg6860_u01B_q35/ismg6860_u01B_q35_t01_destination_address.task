@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01B_q35_t01_destination_address",
+  "parentQuestID": "ismg6860_u01B_q35",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> For Nova's November 1 trace to `198.51.100.24`, record what Path Analyzer Pro observed at hop 5.",
+      "taskInstructions": "Open <b>Path Analyzer Pro</b> from Apps. In <b>Report</b>, select <b>hop 5</b>. If its detail is open, return to <b>Report</b> first.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "Open the hop 5 detail in the saved Nova route report.",
+      "taskCompleteText": "<b>Aisha:</b> The hop 5 detail is open. The report records no reply to any of the three probes at that hop.",
+      "actionType": "app_stage_completed",
+      "actionTag": "timeout"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk is checking Nova's November 1 trace to `198.51.100.24`. Open the detail for the silent hop.",
+      "taskInstructions": "Open <b>Path Analyzer Pro</b> from Apps. In <b>Report</b>, select <b>hop 5</b>. If its detail is open, return to <b>Report</b> first.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "Open the hop 5 detail in the saved Nova route report.",
+      "taskCompleteText": "<b>Shade:</b> The hop 5 detail is open. The report records no reply to any of the three probes at that hop.",
+      "actionType": "app_stage_completed",
+      "actionTag": "timeout"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need to see what was recorded at hop 5 on the November 1 trace to Nova at `198.51.100.24`.",
+      "taskInstructions": "Open <b>Path Analyzer Pro</b> from Apps. In <b>Report</b>, select <b>hop 5</b>. If its detail is open, return to <b>Report</b> first.\n\n<i>Report unavailable? In <b>Path Analyzer Pro</b>, select <b>New</b>. Enter `novasolutions.com` in <b>Target</b>, select <b>Synopsis</b>, and set <b>Probes per TTL</b> to <b>3</b> under <b>Advanced Probe Details</b>. Select <b>Trace</b>.</i>",
+      "taskQuestion": "Open the hop 5 detail in the saved Nova route report.",
+      "taskCompleteText": "<b>Riley:</b> The hop 5 detail is open. The report records no reply to any of the three probes at that hop.",
+      "actionType": "app_stage_completed",
+      "actionTag": "timeout"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "articleID": "u01_document_metadata_and_provenance",
+  "videoURL": null,
+  "title": "Document Metadata and Provenance",
+  "content": "Document metadata is information stored alongside the visible content of a file. A PDF can contain a recorded author, production software, and creation or modification timestamps. ExifTool reads the fields present in the file. Some documents display the software under labels such as Creator or Producer.\n\n<b>What each field supports</b>\nIn the annual report output, Author is a stored name and Software identifies the recorded production application. A timestamp describes a recorded event in the file's production history. A template, export, or later edit can carry values forward or change them. Preserve the file reference and field label so another reviewer can reproduce the observation.\n\n<b>Checking attribution</b>\nUse an independently maintained source, such as a verified revision record or an authorized owner confirmation, to support a claim about who wrote or changed something. An exported PDF may retain the template owner's name after a colleague revises it. Which part of that export can you cite directly, and which claim still needs a separate source?",
+  "links": [
+    "document metadata"
+  ]
+}

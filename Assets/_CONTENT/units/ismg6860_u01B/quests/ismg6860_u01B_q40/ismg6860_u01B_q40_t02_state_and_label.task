@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q40_t02_state_and_label",
+  "parentQuestID": "ismg6860_u01B_q40",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_public_service_exposure_and_remediation",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The asset owner needs two fields from that row. Keep the observed port state in its own field and copy the tool's service label separately.",
+      "taskInstructions": "For background, read <link=\"u01_public_service_exposure_and_remediation\"><u>Public Service Exposure and Remediation</u></link> in Cyberpedia.\n\nIn the game's <b>Terminal</b>, reopen the saved report with `nmap 10.7.3.12`. Read the <b>STATE</b> and <b>SERVICE</b> columns on the <b>8084/tcp</b> row.",
+      "taskQuestion": "Which pair records the state and the service label in that order?",
+      "taskCompleteText": "<b>Aisha:</b> The state is open and the label is http-alt. The ticket can preserve both fields as reported.",
+      "answers": [
+        "http-alt / open",
+        "open / http-alt",
+        "closed / http-alt",
+        "open / http"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft turns the label into a claim about what software runs there. First give me the two fields the desk can quote exactly.",
+      "taskInstructions": "For background, read <link=\"u01_public_service_exposure_and_remediation\"><u>Public Service Exposure and Remediation</u></link> in Cyberpedia.\n\nIn the game's <b>Terminal</b>, reopen the saved report with `nmap 10.7.3.12`. Read the <b>STATE</b> and <b>SERVICE</b> columns on the <b>8084/tcp</b> row.",
+      "taskQuestion": "Which pair records the state and the service label in that order?",
+      "taskCompleteText": "<b>Shade:</b> The table gives us open in the state column and http-alt in the label column. Use those words in the caption.",
+      "answers": [
+        "open / http",
+        "closed / http-alt",
+        "http-alt / open",
+        "open / http-alt"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers should be able to tell which word describes the port and which one names the service in the table.",
+      "taskInstructions": "For background, read <link=\"u01_public_service_exposure_and_remediation\"><u>Public Service Exposure and Remediation</u></link> in Cyberpedia.\n\nIn the game's <b>Terminal</b>, reopen the saved report with `nmap 10.7.3.12`. Read the <b>STATE</b> and <b>SERVICE</b> columns on the <b>8084/tcp</b> row.",
+      "taskQuestion": "Which pair records the state and the service label in that order?",
+      "taskCompleteText": "<b>Riley:</b> Readers can check open under state and http-alt under service. Carry those two labels into the correction.",
+      "answers": [
+        "open / http",
+        "open / http-alt",
+        "http-alt / open",
+        "closed / http-alt"
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

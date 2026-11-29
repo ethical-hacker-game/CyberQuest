@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q31_t01_channel_source",
+  "parentQuestID": "ismg6860_u01B_q31",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Nova trace showed where a reply would go. Use the bank example to check how a recipient can find a reporting channel independently.",
+      "taskInstructions": "Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, and select <b>Security Center</b>. Read <b>Safe communication basics</b> and compare it with the Reply-To in <b>Invoice review — preserved header</b> in your inbox.",
+      "taskQuestion": "Where should you look for a reporting channel when a message claims to be from Summit Trust?",
+      "taskCompleteText": "<b>Aisha:</b> The bank directs clients to official contact details. Follow its published reporting instructions next.",
+      "answers": [
+        "The Reply-To field in the message header",
+        "The contact details published on Summit Trust’s own site",
+        "The support address printed in the message footer",
+        "The contact page linked in the message body"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> A reply address can look official enough to quote. Check what the bank tells clients to use when a message raises doubts.",
+      "taskInstructions": "Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, and select <b>Security Center</b>. Read <b>Safe communication basics</b> and compare it with the Reply-To in <b>Invoice review — preserved header</b> in your inbox.",
+      "taskQuestion": "Where should you look for a reporting channel when a message claims to be from Summit Trust?",
+      "taskCompleteText": "<b>Shade:</b> The bank’s own site gives the desk an independent source. Find the address it publishes for phishing reports.",
+      "answers": [
+        "The contact details published on Summit Trust’s own site",
+        "The support address printed in the message footer",
+        "The contact page linked in the message body",
+        "The Reply-To field in the message header"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Give readers a way to report a suspicious bank message without relying on the contact details it supplies.",
+      "taskInstructions": "Search CyberSearch for <b>Summit Trust Bank</b>, open <b>Summit Trust Bank (corp)</b>, and select <b>Security Center</b>. Read <b>Safe communication basics</b> and compare it with the Reply-To in <b>Invoice review — preserved header</b> in your inbox.",
+      "taskQuestion": "Where should you look for a reporting channel when a message claims to be from Summit Trust?",
+      "taskCompleteText": "<b>Riley:</b> Readers can go directly to the bank’s site for contact details. Next, find the route it gives for phishing reports.",
+      "answers": [
+        "The support address printed in the message footer",
+        "The contact page linked in the message body",
+        "The Reply-To field in the message header",
+        "The contact details published on Summit Trust’s own site"
+      ],
+      "correctAnswer": 3
+    }
+  ]
+}

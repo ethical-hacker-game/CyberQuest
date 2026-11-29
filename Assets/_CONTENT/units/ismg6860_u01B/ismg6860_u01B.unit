@@ -1,0 +1,81 @@
+{
+  "unitID": "ismg6860_u01B",
+  "placeholder": false,
+  "order": 1,
+  "unitName": "Footprinting and Reconnaissance Part 2",
+  "unitDescription": "Finish the Nova correction. Review the preserved invoice, compare dated infrastructure and service observations, and decide what belongs in the final release.",
+  "unitEntryMessage": "Welcome back, {player}. Samira has prepared a handoff for the Nova correction. The public sidebar is ready for review. The next exhibit is a preserved invoice header, and the desk needs a dated account of its route before the morning edition is signed.",
+  "defaultPlayerName": "Alex",
+  "questIds": [
+    "ismg6860_u01B_q30",
+    "ismg6860_u01B_q31",
+    "ismg6860_u01B_unlock_whoislens",
+    "ismg6860_u01B_q32",
+    "ismg6860_u01B_q33",
+    "ismg6860_u01B_q34",
+    "ismg6860_u01B_q35",
+    "ismg6860_u01B_q36",
+    "ismg6860_u01B_q37",
+    "ismg6860_u01B_q38",
+    "ismg6860_u01B_q39",
+    "ismg6860_u01B_q40",
+    "ismg6860_u01B_q41",
+    "ismg6860_u01B_d03",
+    "ismg6860_u01B_q42",
+    "ismg6860_u01B_unlock_sourcecheck",
+    "ismg6860_u01B_q43",
+    "ismg6860_u01B_q44",
+    "ismg6860_u01B_q45",
+    "ismg6860_u01B_q46",
+    "ismg6860_u01B_q47",
+    "ismg6860_u01B_q48",
+    "ismg6860_u01B_d04",
+    "ismg6860_u01B_q49",
+    "ismg6860_u01B_q50"
+  ],
+  "questsAreaSize": {
+    "x": 12200.0,
+    "y": 1000.0
+  },
+  "questTreeOffset": 100.0,
+  "appIDs": [
+    "pathanalyzerpro",
+    "emailtrackerpro",
+    "zenmap",
+    "relay_workspace",
+    "penligent",
+    "ai_recon"
+  ],
+  "personas": [
+    {
+      "personaID": "whitehat",
+      "personaName": "Whitehat Hacker",
+      "personaDescription": "A <b>whitehat hacker</b> is an ethical security specialist who searches for vulnerabilities to <b>protect systems and people</b>, not to exploit them. They test defenses with permission (or under clear, responsible rules), carefully document what they find, and report it so it can be fixed: often following <b>responsible disclosure</b>. The goal is prevention: reduce harm, strengthen trust, and improve security without stealing data or causing damage.",
+      "messagePlayerJoinedHeader": "Aisha Karim | Engineering desk",
+      "messagePlayerJoined": "<b>Aisha:</b> I have a blank incident ticket. Give me one field the duty engineer could reproduce tomorrow.",
+      "messagePlayerUnloyalHeader": "Whitehat Code Broken",
+      "messagePlayerUnloyal": "That choice crossed the line from protection into exploitation. Your <b>credibility drops</b>, and “trusted access” may be harder to earn. If you want to remain Whitehat, you’ll need to <b>repair the damage</b> and return to responsible methods.",
+      "personaPictureID": "persona_white"
+    },
+    {
+      "personaID": "blackhat",
+      "personaName": "Blackhat Hacker",
+      "personaDescription": "A <b>blackhat hacker</b> breaks into systems <b>without permission</b> for personal gain, leverage, or chaos. They treat security as an obstacle and information as currency: using access to steal, manipulate, extort, or quietly control outcomes. In this persona, <b>results matter more than rules</b>: you move fast, cover your tracks, and take opportunities before someone else does.",
+      "messagePlayerJoinedHeader": "Shade | Exclusive desk",
+      "messagePlayerJoined": "<b>Shade:</b> Two names at one address sounds expensive. Before I price the exclusive, show me what that address buys us.",
+      "messagePlayerUnloyalHeader": "Blackhat Instincts Falter",
+      "messagePlayerUnloyal": "That was softer than your usual move. In this world, hesitation reads like weakness, and people watching you may start to doubt your edge. If you want to keep the Blackhat reputation, you’ll need to prove you still play to win.",
+      "personaPictureID": "persona_black"
+    },
+    {
+      "personaID": "hacktivist",
+      "personaName": "Hacktivist",
+      "personaDescription": "A <b>hacktivist</b> uses hacking as a form of <b>political activism</b>: to expose wrongdoing, disrupt abusive systems, or amplify causes that feel ignored. They’re driven less by money and more by <b>impact</b>: making a statement, shifting public attention, or forcing accountability. In this persona, you choose targets for what they represent, weigh collateral damage against the message, and treat information as a tool for change.",
+      "messagePlayerJoinedHeader": "Riley Park | Public corrections",
+      "messagePlayerJoined": "<b>Riley:</b> Someone reading our correction should be able to check it without knowing a single employee’s name. Start there.",
+      "messagePlayerUnloyalHeader": "The Cause Slips",
+      "messagePlayerUnloyal": "That choice didn’t serve the message: it served <b>you</b>. People who believed in your cause may question your motives, and your network may pull back. If you want to stay Hacktivist, you’ll need to realign your actions with what you claim to stand for.",
+      "personaPictureID": "persona_hacktivist"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_mail_routing_and_domain_authentication",
+  "videoURL": null,
+  "title": "Mail Routing and Domain Authentication",
+  "content": "Mail headers hold several different identities. From is the displayed author identity, Reply-To indicates where replies are directed, and Return-Path can record the envelope sender used for delivery failures. Received fields describe relay observations. Read the chain using the receiving infrastructure you trust as the boundary, and preserve the original message for review.\n\n<b>Read the relay and authentication evidence</b>\nIn the mail trace, distinguish fields supplied with the message from relay fields added by receiving systems. In the bank comparison, read Authentication-Results from the trusted receiving system. SPF evaluates whether the connecting system was authorized for the SPF identity, usually the envelope sender domain. DKIM verifies a signature over selected headers and message content for a signing domain. DMARC checks whether the displayed From domain aligns with a passing SPF or DKIM domain. A result applies to the domains and checks actually shown.\n\n<b>Interpretation check</b>\nA message passes DKIM for a delivery provider while displaying a bank domain. What does the signature establish? What other evidence would you use before treating the message as a genuine bank notice?",
+  "links": []
+}

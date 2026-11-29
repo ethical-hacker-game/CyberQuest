@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q42_t01_service_observation",
+  "parentQuestID": "ismg6860_u01B_q42",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The silent hop still needs an owner check. The automated brief also names Nova's service engine. Give the duty engineer the response that started that claim.",
+      "taskInstructions": "In <b>Terminal</b>, open the saved November 1, 2026 case with `ai-recon -t www.novasolutions.com`. Enter <b>evidence</b> and check the request, status, JSON data and capture ID `NOVA-SVC-20261101`. If a tool session is already open, enter `exit` first.",
+      "taskQuestion": "What did the recorded request return?",
+      "taskCompleteText": "<b>Aisha:</b> The capture records a model list. Use the format of that reply to classify the service.",
+      "answers": [
+        "A successful conversation response",
+        "A successful model-list response",
+        "An authentication error response",
+        "A redirect to another service"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We left the cause of the silent hop open. Now the brief wants me to print an engine name. Show me the reply I can put on the desk when somebody challenges it.",
+      "taskInstructions": "In <b>Terminal</b>, open the saved November 1, 2026 case with `ai-recon -t www.novasolutions.com`. Enter <b>evidence</b> and check the request, status, JSON data and capture ID `NOVA-SVC-20261101`. If a tool session is already open, enter `exit` first.",
+      "taskQuestion": "What did the recorded request return?",
+      "taskCompleteText": "<b>Shade:</b> We have a model list on the record. See how much of the service claim that list can carry.",
+      "answers": [
+        "A redirect to another service",
+        "A successful conversation response",
+        "An authentication error response",
+        "A successful model-list response"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The route diagram still has a gap. Give readers a way to check the next claim for themselves. Start with the Nova response cited by the automated brief.",
+      "taskInstructions": "In <b>Terminal</b>, open the saved November 1, 2026 case with `ai-recon -t www.novasolutions.com`. Enter <b>evidence</b> and check the request, status, JSON data and capture ID `NOVA-SVC-20261101`. If a tool session is already open, enter `exit` first.",
+      "taskQuestion": "What did the recorded request return?",
+      "taskCompleteText": "<b>Riley:</b> We can point readers to the model-list response. Now give that response a label they can verify.",
+      "answers": [
+        "A successful model-list response",
+        "An authentication error response",
+        "A redirect to another service",
+        "A successful conversation response"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

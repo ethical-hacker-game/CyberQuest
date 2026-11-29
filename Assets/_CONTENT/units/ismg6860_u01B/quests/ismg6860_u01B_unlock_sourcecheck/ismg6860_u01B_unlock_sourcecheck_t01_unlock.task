@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01B_unlock_sourcecheck_t01_unlock",
+  "parentQuestID": "ismg6860_u01B_unlock_sourcecheck",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The terminal review established API compatibility. Check the origin of the second view before the engineer cites it.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Source Check</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Source Check.",
+      "taskCompleteText": "<b>Aisha:</b> Source Check is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "sourcecheck"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants a second source for the engine label. Check where the app and terminal observations came from.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Source Check</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Source Check.",
+      "taskCompleteText": "<b>Shade:</b> Source Check is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "sourcecheck"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Two screens can make one observation look like two. Check the underlying capture before we write the methods note.",
+      "taskInstructions": "Open <b>Lab</b> and unlock <b>Source Check</b>. The case budget covers this unlock.",
+      "taskQuestion": "Unlock Source Check.",
+      "taskCompleteText": "<b>Riley:</b> Source Check is ready. Open **Terminal** to review the exhibit.",
+      "actionType": "skill_unlocked",
+      "actionTag": "sourcecheck"
+    }
+  ],
+  "requiredForProgress": true
+}

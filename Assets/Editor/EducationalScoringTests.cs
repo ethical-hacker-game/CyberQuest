@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using Newtonsoft.Json;
-using Newtonsoft.Json.Linq;
 using UnityEditor;
 using UnityEngine;
 
@@ -37,7 +37,7 @@ public static class EducationalScoringTests
             VerifyLifecycleGuards();
             VerifyPrefabs();
             VerifyContentAndExport();
-            string result = $"PASS: {assertions} assertions. Policy, persistence, migration, aggregation, prefab wiring and six content graphs verified.";
+            string result = $"PASS: {assertions} assertions. Policy, persistence, migration, aggregation, prefab wiring and all course unit graphs verified.";
             File.WriteAllText(Path.Combine(Output, "verification.txt"), result);
             Debug.Log("[EducationalScoringTests] " + result);
         }
@@ -233,31 +233,35 @@ public static class EducationalScoringTests
 
     private static void VerifyContentAndExport()
     {
-        int[] expectedMaxima = { 210, 1920, 510, 840, 770, 590 };
+        var expectedMaxima = new (string UnitId, int Points)[]
+        {
+            ("ismg6860_u00", 210),
+            ("ismg6860_u01", 1060),
+            ("ismg6860_u01B", 860),
+            ("ismg6860_u02", 510),
+            ("ismg6860_u03", 870),
+            ("ismg6860_u04", 790),
+            ("ismg6860_u05", 590)
+        };
         int totalTasks = 0;
         var report = new List<object>();
-        for (int i = 0; i < 6; i++)
+        foreach (var (id, expectedPoints) in expectedMaxima)
         {
-            string id = $"ismg6860_u{i:00}";
             string root = "Assets/_CONTENT/units/" + id;
             Unit unit = JsonConvert.DeserializeObject<Unit>(File.ReadAllText(root + "/" + id + ".unit"));
-            var quests = new Dictionary<string, Quest>();
-            var tasks = new Dictionary<string, TaskBase>();
+            var loadedContent = ContentLoader.ReturnListOfQuestsAndTasks(id);
+            var quests = loadedContent.quests.ToDictionary(quest => quest.questID);
+            var tasks = loadedContent.tasks.ToDictionary(task => task.taskID);
             var saved = new UnitInfo { unitID = id };
             foreach (string questId in unit.questIds)
             {
-                string folder = root + "/quests/" + questId + "/";
-                Quest quest = JsonConvert.DeserializeObject<Quest>(File.ReadAllText(folder + questId + ".quest"));
-                quests.Add(questId, quest);
+                Require(quests.TryGetValue(questId, out Quest quest), questId + " loads in its unit");
                 var questInfo = new QuestInfo(questId);
                 saved.quests.Add(questInfo);
                 foreach (string taskId in quest.taskIDs)
                 {
-                    string json = File.ReadAllText(folder + taskId + ".task");
-                    string type = (string)JObject.Parse(json)["TaskType"];
-                    TaskBase task = (TaskBase)JsonConvert.DeserializeObject(json, QuestManager.GetTaskType(type));
-                    tasks.Add(taskId, task);
-                    Require(task.points >= 0 && task.taskID == taskId, taskId + " content score and ID");
+                    Require(tasks.TryGetValue(taskId, out TaskBase task), taskId + " loads in its unit");
+                    Require(task.points >= 0, taskId + " content score");
                     var info = new TaskInfo(taskId);
                     TaskScoring.Complete(task, info);
                     questInfo.tasks.Add(info);
@@ -266,7 +270,7 @@ public static class EducationalScoringTests
             Func<string, Quest> findQuest = key => quests.TryGetValue(key, out Quest value) ? value : null;
             Func<string, TaskBase> findTask = key => tasks.TryGetValue(key, out TaskBase value) ? value : null;
             UnitScoreSummary summary = UnitScoring.Calculate(unit, saved, findQuest, findTask);
-            Require(summary.MaxPoints == expectedMaxima[i] && summary.Points == expectedMaxima[i], id + " maximum");
+            Require(summary.MaxPoints == expectedPoints && summary.Points == expectedPoints, id + " maximum");
             Require(summary.ScorePercent == 100 && summary.ProgressPercent == 100, id + " full completion");
             Require(TryScoreWithOneWrongAnswer(tasks, out TaskBase penalizedTask, out TaskInfo penaltyInfo, out int pointsLost),
                 id + " wrong answer lowers task points");
@@ -294,7 +298,7 @@ public static class EducationalScoringTests
             report.Add(new { unit = id, tasks = summary.TotalTasks, points = summary.Points, maxPoints = summary.MaxPoints, scorePercent = summary.ScorePercent });
             totalTasks += summary.TotalTasks;
         }
-        Require(totalTasks == 518, "Reachable task count");
+        Require(totalTasks == 523, "Reachable task count");
         File.WriteAllText(Path.Combine(Output, "content-report.json"), JsonConvert.SerializeObject(report, Formatting.Indented));
     }
 

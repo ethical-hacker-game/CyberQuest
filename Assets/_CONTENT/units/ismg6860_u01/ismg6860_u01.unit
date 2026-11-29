@@ -2,8 +2,8 @@
   "unitID": "ismg6860_u01",
   "placeholder": false,
   "order": 1,
-  "unitName": "1. Footprinting and Reconnaissance",
-  "unitDescription": "Footprinting is the first stage of ethical hacking. It focuses on collecting information about a target individual or organization. It helps penetration testers understand the target’s environment and evaluate its security posture. Using both passive and active reconnaissance, penetration testers identify key details such as domains, IP ranges, public-facing services, connected systems, and organizational information (including employee roles and contact points). When performed systematically, footprinting produces a practical “security profile” that guides the rest of the security assessment.\r\n\nThis unit will provide an introduction to footprinting concepts and the methodology used to conduct reconnaissance. You will gain experience with common footprinting tools and countermeasures used to reduce exposure. Through a series of quests, you will apply these skills and practice the steps an ethical hacker follows to assess a target’s security.\r",
+  "unitName": "Footprinting and Reconnaissance Part 1",
+  "unitDescription": "Build the evidence file for the Nova correction. Use public sources, DNS records, web archives and document exhibits to check the claims. Approve a public sidebar that keeps citations and protects private details.",
   "unitEntryMessage": "Welcome to <b>CyberQuest</b>.\n\nYou are {player}, a freelance cybersecurity specialist. In this scenario, Samira, a trusted acquaintance, will introduce you to the world of <b>ethical hacking</b> and guide you through your first challenges.\r\n\nYour mission is to learn how to investigate and defend systems legally and responsibly, using terminal-based tools while learning core concepts related to reconnaissance.",
   "defaultPlayerName": "Alex",
   "questIds": [
@@ -41,32 +41,7 @@
     "ismg6860_u01_q27",
     "ismg6860_u01_q28",
     "ismg6860_u01_unlock_redactionpreview",
-    "ismg6860_u01_q29",
-    "ismg6860_u01_q30",
-    "ismg6860_u01_q31",
-    "ismg6860_u01_unlock_whoislens",
-    "ismg6860_u01_q32",
-    "ismg6860_u01_q33",
-    "ismg6860_u01_q34",
-    "ismg6860_u01_q35",
-    "ismg6860_u01_q36",
-    "ismg6860_u01_q37",
-    "ismg6860_u01_q38",
-    "ismg6860_u01_q39",
-    "ismg6860_u01_q40",
-    "ismg6860_u01_q41",
-    "ismg6860_u01_d03",
-    "ismg6860_u01_q42",
-    "ismg6860_u01_unlock_sourcecheck",
-    "ismg6860_u01_q43",
-    "ismg6860_u01_q44",
-    "ismg6860_u01_q45",
-    "ismg6860_u01_q46",
-    "ismg6860_u01_q47",
-    "ismg6860_u01_q48",
-    "ismg6860_u01_d04",
-    "ismg6860_u01_q49",
-    "ismg6860_u01_q50"
+    "ismg6860_u01_q29"
   ],
   "questsAreaSize": {
     "x": 12200.0,
@@ -74,17 +49,11 @@
   },
   "questTreeOffset": 100.0,
   "appIDs": [
-    "pathanalyzerpro",
-    "emailtrackerpro",
-    "zenmap",
     "winhttrack",
     "maltego",
     "websitewatcher",
     "visualseostudio",
-    "artex",
-    "relay_workspace",
-    "penligent",
-    "ai_recon"
+    "artex"
   ],
   "personas": [
     {

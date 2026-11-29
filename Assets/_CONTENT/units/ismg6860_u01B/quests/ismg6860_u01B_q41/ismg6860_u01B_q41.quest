@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q41",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q41_t01_local_socket_pid",
+    "ismg6860_u01B_q41_t02_process_owner_source",
+    "ismg6860_u01B_q41_t03_evidence_caption"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Whose Connection Was Measured?",
+      "questDescription": "Use the saved workstation table to identify the local process ID and give the asset owner a specific check for the incident ticket.",
+      "questCompleteText": "<b>Aisha:</b> The ticket gives the asset owner a connection to verify. The route diagram still has a gap. We need to decide how to show it when the diagram leaves the desk.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Whose Connection Was Measured?",
+      "questDescription": "Check the workstation connection record and replace the diagram's breach claim with a caption the desk can defend.",
+      "questCompleteText": "<b>Shade:</b> The breach stamp is off the proof. Before the diagram leaves this desk, we need to settle what to do with the gap in the route.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Whose Connection Was Measured?",
+      "questDescription": "Show what the workstation connection record adds to the public correction and what still needs confirmation.",
+      "questCompleteText": "<b>Riley:</b> The caption gives readers the workstation observation and the check that remains. The route diagram still has a blank hop. We need to decide how to present it.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

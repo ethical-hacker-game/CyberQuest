@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q44_t02_historical_provider",
+  "parentQuestID": "ismg6860_u01B_q44",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Penligent flagged a provider claim for review. Compare the hosting rows with the DNS footprint before you file it.",
+      "taskInstructions": "Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>DNS · Source observation E-01</b>, then <b>Compare hosting history</b>. Compare the names, addresses, and dates.\n\n<i>Workspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>.</i>",
+      "taskQuestion": "Which provider entry belongs in the report as historical hosting evidence?",
+      "taskCompleteText": "<b>Aisha:</b> Aspen belongs in the history for August 19, 2025. Keep that entry and its date when you review the draft.",
+      "answers": [
+        "Ridgeway Hosting, observed on 2025-08-19",
+        "Aspen Web Services, observed on 2026-11-01",
+        "Ridgeway Hosting, observed on 2026-11-01",
+        "Aspen Web Services, observed on 2025-08-19"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft puts Aspen in the present tense. Check the original records before the desk reuses that line.",
+      "taskInstructions": "Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>DNS · Source observation E-01</b>, then <b>Compare hosting history</b>. Compare the names, addresses, and dates.\n\n<i>Workspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>.</i>",
+      "taskQuestion": "Which provider entry belongs in the report as historical hosting evidence?",
+      "taskCompleteText": "<b>Shade:</b> Date the Aspen entry August 19, 2025. Keep it in the proof as a historical observation.",
+      "answers": [
+        "Aspen Web Services, observed on 2025-08-19",
+        "Ridgeway Hosting, observed on 2025-08-19",
+        "Aspen Web Services, observed on 2026-11-01",
+        "Ridgeway Hosting, observed on 2026-11-01"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Two provider names appear in the material. Check the dates so the correction can account for both.",
+      "taskInstructions": "Enable <b>DNS snapshot</b> and <b>Netcraft hosting history</b> in that order, then select <b>Apply configuration</b>. In <b>Task Process</b>, enter <b>Review public DNS and hosting history for novasolutions.com.</b> and press Enter. Select <b>Run evidence review</b>. Open <b>DNS · Source observation E-01</b>, then <b>Compare hosting history</b>. Compare the names, addresses, and dates.\n\n<i>Workspace closed? Open <b>Penligent: Review Public Footprint Evidence</b> from Apps. Select <b>New Project</b> and confirm if prompted. Enter <b>Nova Solutions footprint review</b> and `novasolutions.com`, pressing Enter after each. Select <b>Create Project</b> → <b>Select evidence sources</b>.</i>",
+      "taskQuestion": "Which provider entry belongs in the report as historical hosting evidence?",
+      "taskCompleteText": "<b>Riley:</b> Keep Aspen in the timeline under August 19, 2025. Readers need that date to understand where the earlier claim came from.",
+      "answers": [
+        "Ridgeway Hosting, observed on 2025-08-19",
+        "Aspen Web Services, observed on 2026-11-01",
+        "Aspen Web Services, observed on 2025-08-19",
+        "Ridgeway Hosting, observed on 2026-11-01"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

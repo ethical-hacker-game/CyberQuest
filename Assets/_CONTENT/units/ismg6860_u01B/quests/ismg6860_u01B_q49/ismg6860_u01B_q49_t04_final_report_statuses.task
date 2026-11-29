@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q49_t04_final_report_statuses",
+  "parentQuestID": "ismg6860_u01B_q49",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Check both cited statuses before we apply the same evidence standard to Nova's correction.",
+      "taskInstructions": "In the Week 02 <b>Report preview</b>, compare the statuses beside <b>room-signs-note.md</b> and <b>welcome-note.md</b>.\n\n<i>On the completed run? Select <b>Open report</b>. Run unavailable? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Select <b>Send follow-up</b>. Select <b>Create reporting skill</b> → <b>New chat</b> → <b>Send</b> and wait for the Week 02 run. Select <b>Open report</b>.</i>",
+      "taskQuestion": "Which status pair does the Week 02 report show?",
+      "taskCompleteText": "<b>Aisha:</b> Facilities approval for the signs is pending. The coordinator approved the welcome email. The report states both with citations.",
+      "answers": [
+        "Orientation signs — Complete. Welcome email — Pending review.",
+        "Orientation signs — Complete. Welcome email — Complete.",
+        "Orientation signs — Pending review. Welcome email — Pending review.",
+        "Orientation signs — Pending review. Welcome email — Complete."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Check the two status lines against the approval rule before I send the Nova proof.",
+      "taskInstructions": "In the Week 02 <b>Report preview</b>, compare the statuses beside <b>room-signs-note.md</b> and <b>welcome-note.md</b>.\n\n<i>On the completed run? Select <b>Open report</b>. Run unavailable? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Select <b>Send follow-up</b>. Select <b>Create reporting skill</b> → <b>New chat</b> → <b>Send</b> and wait for the Week 02 run. Select <b>Open report</b>.</i>",
+      "taskQuestion": "Which status pair does the Week 02 report show?",
+      "taskCompleteText": "<b>Shade:</b> Keep the signs at Pending review and the approved welcome email at Complete. Both statuses have a source line behind them.",
+      "answers": [
+        "Orientation signs — Complete. Welcome email — Pending review.",
+        "Orientation signs — Pending review. Welcome email — Complete.",
+        "Orientation signs — Complete. Welcome email — Complete.",
+        "Orientation signs — Pending review. Welcome email — Pending review."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Check that readers can tell which work still needs approval and which work was approved.",
+      "taskInstructions": "In the Week 02 <b>Report preview</b>, compare the statuses beside <b>room-signs-note.md</b> and <b>welcome-note.md</b>.\n\n<i>On the completed run? Select <b>Open report</b>. Run unavailable? In Apps, choose <b>AI Agents Workspace</b> → <b>Build and Run a Reporting Skill</b>. Select <b>Open Nova Support</b> → <b>Send</b> → <b>onboarding-note.md</b>. Select <b>Send follow-up</b>. Select <b>Create reporting skill</b> → <b>New chat</b> → <b>Send</b> and wait for the Week 02 run. Select <b>Open report</b>.</i>",
+      "taskQuestion": "Which status pair does the Week 02 report show?",
+      "taskCompleteText": "<b>Riley:</b> The signs are Pending review and the email is Complete. The report points readers to a note for each status.",
+      "answers": [
+        "Orientation signs — Complete. Welcome email — Pending review.",
+        "Orientation signs — Complete. Welcome email — Complete.",
+        "Orientation signs — Pending review. Welcome email — Complete.",
+        "Orientation signs — Pending review. Welcome email — Pending review."
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "points": 15
+}

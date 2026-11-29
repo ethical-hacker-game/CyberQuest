@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q40",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q40_t01_service_row",
+    "ismg6860_u01B_q40_t02_state_and_label",
+    "ismg6860_u01B_q40_t03_service_caption"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Qualify the Service Table",
+      "questDescription": "Record what the saved lab service table shows and give the duty engineer a separate question to verify.",
+      "questCompleteText": "<b>Aisha:</b> The ticket records the observed port and leaves vulnerability status open. The next exhibit is a workstation connection table. It may tell us which local process held a socket.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Qualify the Service Table",
+      "questDescription": "Check the lab report and approve a service caption the desk can defend under challenge.",
+      "questCompleteText": "<b>Shade:</b> The desk can defend the dated lab observation. Before we put a process name in the copy, see what the workstation connection table actually identifies.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Qualify the Service Table",
+      "questDescription": "Give readers a caption they can check against the lab report and explain what the report leaves open.",
+      "questCompleteText": "<b>Riley:</b> Readers can check the port, label and date against the lab report. Next, we'll mark which part of the workstation connection record belongs to the local process.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

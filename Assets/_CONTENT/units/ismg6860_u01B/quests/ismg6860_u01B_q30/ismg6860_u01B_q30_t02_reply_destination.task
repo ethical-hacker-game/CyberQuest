@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q30_t02_reply_destination",
+  "parentQuestID": "ismg6860_u01B_q30",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_mail_routing_and_domain_authentication",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> A reply can leave the advertised domain. Check where this one would go before anyone responds.",
+      "taskInstructions": "In the original Invoice review header, compare <b>From</b> and <b>Reply-To</b>. From the trace result, select <b>View Report</b>, then <b>Email headers</b>.\n\nFor a fresh trace, close the app and reopen <b>eMailTrackerPro: Header Trace</b> from <b>Apps</b>. From Home, select <b>Subject: Invoice review</b>, then <b>Trace</b>.\n\nFor background, read <link=\"u01_mail_routing_and_domain_authentication\"><u>Mail Routing and Domain Authentication</u></link> in Cyberpedia.",
+      "taskQuestion": "Where would a normal reply to this message go?",
+      "taskCompleteText": "<b>Aisha:</b> Reply-To directs a normal reply to `review@response.example`. Record it as a separate field.",
+      "answers": [
+        "accounts@novasolutions.com",
+        "review@response.example",
+        "bounce@dispatch.example",
+        "accounts@meridianworks.example"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk has the display address. Find out which mailbox a reply would actually reach.",
+      "taskInstructions": "In the original Invoice review header, compare <b>From</b> and <b>Reply-To</b>. From the trace result, select <b>View Report</b>, then <b>Email headers</b>.\n\nFor a fresh trace, close the app and reopen <b>eMailTrackerPro: Header Trace</b> from <b>Apps</b>. From Home, select <b>Subject: Invoice review</b>, then <b>Trace</b>.\n\nFor background, read <link=\"u01_mail_routing_and_domain_authentication\"><u>Mail Routing and Domain Authentication</u></link> in Cyberpedia.",
+      "taskQuestion": "Where would a normal reply to this message go?",
+      "taskCompleteText": "<b>Shade:</b> A normal reply lands at `review@response.example`. Keep that address beside the From field in the desk notes.",
+      "answers": [
+        "accounts@novasolutions.com",
+        "bounce@dispatch.example",
+        "accounts@meridianworks.example",
+        "review@response.example"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The address people see and the address a reply reaches can differ. Check both in the report.",
+      "taskInstructions": "In the original Invoice review header, compare <b>From</b> and <b>Reply-To</b>. From the trace result, select <b>View Report</b>, then <b>Email headers</b>.\n\nFor a fresh trace, close the app and reopen <b>eMailTrackerPro: Header Trace</b> from <b>Apps</b>. From Home, select <b>Subject: Invoice review</b>, then <b>Trace</b>.\n\nFor background, read <link=\"u01_mail_routing_and_domain_authentication\"><u>Mail Routing and Domain Authentication</u></link> in Cyberpedia.",
+      "taskQuestion": "Where would a normal reply to this message go?",
+      "taskCompleteText": "<b>Riley:</b> The report shows `review@response.example` as the reply destination. That's the address a reader could verify in the header.",
+      "answers": [
+        "accounts@novasolutions.com",
+        "bounce@dispatch.example",
+        "review@response.example",
+        "accounts@meridianworks.example"
+      ],
+      "correctAnswer": 2
+    }
+  ]
+}

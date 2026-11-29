@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_reviewing_automated_findings",
+  "videoURL": null,
+  "title": "Reviewing Automated Findings",
+  "content": "An automated finding is a tool's interpretation of recorded evidence. To review it, trace the label to its input, identify the observed field, then write the narrowest claim that the field supports.\n\n<b>Follow the evidence trail</b>\nIn the AI-RECON review, compare the tool's compatibility label with the recorded response. A response format can support an interface-compatibility claim. A claim about the underlying software needs evidence specific to that implementation. Compare capture IDs, requests, timestamps, and source references before treating separate displays as independent. A terminal transcript and a screenshot can show the same captured event.\n\n<b>Interpretation check</b>\nA report says a service still uses a named hosting provider, and its only source is a dated observation. Rewrite the finding so the date and source remain visible. What current, independent record would justify the stronger wording?",
+  "links": []
+}

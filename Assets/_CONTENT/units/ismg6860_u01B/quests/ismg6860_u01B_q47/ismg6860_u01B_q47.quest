@@ -1,0 +1,35 @@
+{
+  "questID": "ismg6860_u01B_q47",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q47_t00_unlock_deviceindex",
+    "ismg6860_u01B_q47_t01_device_class",
+    "ismg6860_u01B_q47_t02_review_recipient",
+    "ismg6860_u01B_q47_t03_banner_evidence"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Read the Indexed Device Record",
+      "questDescription": "Read the BoxCom record in the simulated Shodan index. Identify the equipment and prepare a service-exposure review for its facilities owner.",
+      "questCompleteText": "<b>Aisha:</b> The BoxCom facilities owner can verify the building controller. We can now decide which actions belong in the correction and which belong in the owner\u00e2\u20ac\u2122s follow-up.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Indexed Device Record",
+      "questDescription": "Check the BoxCom device record in the simulated Shodan index and decide what the desk can substantiate before the edition closes.",
+      "questCompleteText": "<b>Shade:</b> Keep the BoxCom banner in the source file as an indexed observation. Before we close the edition, decide what to withdraw and what to send for verification.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Indexed Device Record",
+      "questDescription": "Read the BoxCom record in the simulated Shodan index and write a caption readers can trace to its source.",
+      "questCompleteText": "<b>Riley:</b> Cite the BoxCom index and explain what the exhibit can support. The next review decides what readers should see in the correction and what the owner should verify.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

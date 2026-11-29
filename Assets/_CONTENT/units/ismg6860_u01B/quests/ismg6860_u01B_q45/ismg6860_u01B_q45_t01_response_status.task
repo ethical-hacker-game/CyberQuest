@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01B_q45_t01_response_status",
+  "parentQuestID": "ismg6860_u01B_q45",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_reading_a_web_response",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Penligent register dates the Nova hosting observations and leaves current ownership open. Give the duty engineer the status recorded in the separate FreePress response.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_web_response\"><u>Reading a Web Response</u></link> in Cyberpedia.\n\nIn <b>Terminal</b>, run `curl -sI https://expose.freepress.org` to display the saved response headers. If a tool session is open, enter `exit` first. Check the three digits immediately after <b>HTTP/1.1</b> on the first line.",
+      "taskQuestion": "Which HTTP status code did the FreePress response record?",
+      "taskCompleteText": "<b>Aisha:</b> Record 302. Next, label the address that received the request.",
+      "answers": ["200", "301", "404", "302"],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Penligent gave us dates for the Nova hosting observations. The copy desk wants a defensible line for FreePress too. Start with the server's status code.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_web_response\"><u>Reading a Web Response</u></link> in Cyberpedia.\n\nIn <b>Terminal</b>, run `curl -sI https://expose.freepress.org` to display the saved response headers. If a tool session is open, enter `exit` first. Check the three digits immediately after <b>HTTP/1.1</b> on the first line.",
+      "taskQuestion": "Which HTTP status code did the FreePress response record?",
+      "taskCompleteText": "<b>Shade:</b> We have a 302 on the record. Check which address the request went to.",
+      "answers": ["302", "404", "301", "200"],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers can trace the Nova provider observations to their dates in Penligent. For the FreePress caption, give them the status visible in the original headers.",
+      "taskInstructions": "For background, read <link=\"u01_reading_a_web_response\"><u>Reading a Web Response</u></link> in Cyberpedia.\n\nIn <b>Terminal</b>, run `curl -sI https://expose.freepress.org` to display the saved response headers. If a tool session is open, enter `exit` first. Check the three digits immediately after <b>HTTP/1.1</b> on the first line.",
+      "taskQuestion": "Which HTTP status code did the FreePress response record?",
+      "taskCompleteText": "<b>Riley:</b> The first line records 302. Give readers the address that produced that response.",
+      "answers": ["301", "404", "302", "200"],
+      "correctAnswer": 2
+    }
+  ]
+}

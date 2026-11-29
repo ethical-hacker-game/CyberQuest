@@ -1,0 +1,50 @@
+{
+  "taskID": "ismg6860_u01B_q41_t01_local_socket_pid",
+  "parentQuestID": "ismg6860_u01B_q41",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The September 29, 2024 lab report recorded an open port. This separate workstation capture records local connections. Give the engineer the process ID from one socket row.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `netstat -ano` to open the saved workstation table. Find `203.0.113.45:80` under <b>Foreign Address</b>, confirm the state is <b>ESTABLISHED</b>, then read <b>PID</b> on that row.",
+      "taskQuestion": "Which local PID is listed for that connection?",
+      "taskCompleteText": "<b>Aisha:</b> PID 1234 is on the established row. It identifies the local process associated with the socket at capture time.",
+      "answers": [
+        "2345",
+        "1234",
+        "4567",
+        "3456"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The September 29, 2024 lab report gave us an open port. The workstation table is a separate exhibit. Which local process ID can the desk quote from this connection?",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `netstat -ano` to open the saved workstation table. Find `203.0.113.45:80` under <b>Foreign Address</b>, confirm the state is <b>ESTABLISHED</b>, then read <b>PID</b> on that row.",
+      "taskQuestion": "Which local PID is listed for that connection?",
+      "taskCompleteText": "<b>Shade:</b> The line gives us PID 1234 on the workstation. A process name still needs a source.",
+      "answers": [
+        "4567",
+        "3456",
+        "2345",
+        "1234"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The September 29, 2024 lab report recorded an open port. Here the source is a workstation capture. Show readers where to find the local process ID.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `netstat -ano` to open the saved workstation table. Find `203.0.113.45:80` under <b>Foreign Address</b>, confirm the state is <b>ESTABLISHED</b>, then read <b>PID</b> on that row.",
+      "taskQuestion": "Which local PID is listed for that connection?",
+      "taskCompleteText": "<b>Riley:</b> Readers can match 1234 to the established row. That number belongs to a process on the workstation at capture time.",
+      "answers": [
+        "1234",
+        "4567",
+        "3456",
+        "2345"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

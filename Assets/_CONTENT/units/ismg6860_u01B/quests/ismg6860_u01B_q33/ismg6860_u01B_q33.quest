@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q33",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q33_t01_query_date",
+    "ismg6860_u01B_q33_t02_registrant_field",
+    "ismg6860_u01B_q33_t03_registration_caption"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Identify the Registrant",
+      "questDescription": "Use Whois.io to cite a dated ShadowTech registration record and decide what it supports for the incident ticket.",
+      "questCompleteText": "<b>Aisha:</b> We have a dated registration finding for the reference file. The alert's sender is still unresolved. The next exhibit is a saved page capture.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Identify the Registrant",
+      "questDescription": "Give the desk a dated Whois.io citation for ShadowTech and a caption it can defend if challenged.",
+      "questCompleteText": "<b>Shade:</b> The ShadowTech caption can stand on its own. Keep it separate from the Summit Trust copy. The next exhibit is a saved page capture.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Identify the Registrant",
+      "questDescription": "Use Whois.io to show readers how to verify a registration finding while keeping the alert's authorship unresolved.",
+      "questCompleteText": "<b>Riley:</b> Readers have a dated example they can check. Now we can look at a saved page capture to see what that source can add.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

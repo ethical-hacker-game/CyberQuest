@@ -1,0 +1,34 @@
+{
+  "taskID": "ismg6860_u01B_d03_decision",
+  "parentQuestID": "ismg6860_u01B_d03",
+  "TaskType": "Decision",
+  "mailsOnStart": [],
+  "mailsOnEnd": [],
+  "universalPersonaContent": true,
+  "variants": [
+    {
+      "persona": "Universal Persona Content",
+      "taskMessage": "<b>Samira:</b> The editor wants a name for the blank hop. The November 1 Path Analyzer Pro report shows hop 5 returned zero of three replies. Nova answered all three at hop 7. The cause of the silence is still open.",
+      "taskInstructions": "Use the supplied report excerpt to choose an editorial recommendation for the diagram.",
+      "taskQuestion": "Who should see the diagram, and how should we present the gap?",
+      "taskCompleteText": "<b>Samira:</b> I'll take your recommendation to the desk. The caption will say which hop gave no reply and how many probes the destination answered."
+    }
+  ],
+  "decisions": [
+    {
+      "decisionText": "Send the trace to the network operator to investigate the silent hop.",
+      "personaIndex": 0,
+      "personaValueChange": 10
+    },
+    {
+      "decisionText": "Hold the diagram under restricted access with a note explaining the gap.",
+      "personaIndex": 1,
+      "personaValueChange": 10
+    },
+    {
+      "decisionText": "Publish the diagram with the gap annotated and identifying labels removed.",
+      "personaIndex": 2,
+      "personaValueChange": 10
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "taskID": "ismg6860_u01B_q43_t01_model_identifier",
+  "parentQuestID": "ismg6860_u01B_q43",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> I left the engine field open in the ticket. The app shows more detail from the saved Nova response. Copy the field the service owner can look up.",
+      "taskInstructions": "In the game's <b>Apps</b> menu, open <b>AI-RECON: Identify an AI Service</b>. If a replay is already open, select <b>Reset</b>. Enter `www.novasolutions.com` in <b>Target hostname</b> and press Enter. Select <b>Smart</b>, then <b>Run</b>. Open <b>OpenAI-compatible API</b> to read the recorded response.",
+      "taskQuestion": "What is the value of the model's id field?",
+      "taskCompleteText": "<b>Aisha:</b> The response lists nova-assist. Check what the app can establish about the engine before the ticket goes to the service owner.",
+      "correctAnswers": [
+        "nova-assist"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk wants the name from the response for the proof. Pull the exact model ID so the copy editor has the original wording.",
+      "taskInstructions": "In the game's <b>Apps</b> menu, open <b>AI-RECON: Identify an AI Service</b>. If a replay is already open, select <b>Reset</b>. Enter `www.novasolutions.com` in <b>Target hostname</b> and press Enter. Select <b>Smart</b>, then <b>Run</b>. Open <b>OpenAI-compatible API</b> to read the recorded response.",
+      "taskQuestion": "What is the value of the model's id field?",
+      "taskCompleteText": "<b>Shade:</b> The response lists nova-assist. Open the engine panel before the desk puts that name in the headline.",
+      "correctAnswers": [
+        "nova-assist"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> I want readers to be able to check the quoted model ID. Find it in the response we can cite in the correction.",
+      "taskInstructions": "In the game's <b>Apps</b> menu, open <b>AI-RECON: Identify an AI Service</b>. If a replay is already open, select <b>Reset</b>. Enter `www.novasolutions.com` in <b>Target hostname</b> and press Enter. Select <b>Smart</b>, then <b>Run</b>. Open <b>OpenAI-compatible API</b> to read the recorded response.",
+      "taskQuestion": "What is the value of the model's id field?",
+      "taskCompleteText": "<b>Riley:</b> We can quote nova-assist as the model ID. Open Engine to see what the correction can say about the software behind the response.",
+      "correctAnswers": [
+        "nova-assist"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "taskID": "ismg6860_u01B_q43_t03_source_independence",
+  "parentQuestID": "ismg6860_u01B_q43",
+  "TaskType": "TrueFalse",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The incident ticket now has an app screenshot and a terminal transcript. Check which capture each one came from before assigning source references.",
+      "taskInstructions": "In <b>AI-RECON: Identify an AI Service</b>, open <b>OpenAI-compatible API</b> and review the saved Nova response. From another detail panel, select <b>Back to results</b> first. If the results are unavailable, open the exercise again from <b>Apps</b>, enter `www.novasolutions.com` in <b>Target hostname</b>, press Enter, select <b>Smart</b>, then <b>Run</b>.\n\nIn <b>Terminal</b>, enter <b>evidence</b> in the Nova AI-RECON session. If you skipped that exercise, exit any other tool session and enter `ai-recon -t www.novasolutions.com` first. Look for `NOVA-SVC-20261101` at the end of both saved responses. To compare the IDs side by side in the source register, leave the AI-RECON session with `exit` and run `source-check nova`. If Source Check is still locked, unlock it in <b>Lab</b> first.",
+      "taskQuestion": "The app display and the terminal display count as two independent observations of the Nova service.",
+      "taskCompleteText": "<b>Aisha:</b> Both views cite `NOVA-SVC-20261101`, one saved observation from November 1, 2026. The recorded model ID is nova-assist. The backend engine remains unknown.",
+      "correctAnswer": false
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We have two exhibits for the proof. Check whether the second gives the desk another source for the service claim.",
+      "taskInstructions": "In <b>AI-RECON: Identify an AI Service</b>, open <b>OpenAI-compatible API</b> and review the saved Nova response. From another detail panel, select <b>Back to results</b> first. If the results are unavailable, open the exercise again from <b>Apps</b>, enter `www.novasolutions.com` in <b>Target hostname</b>, press Enter, select <b>Smart</b>, then <b>Run</b>.\n\nIn <b>Terminal</b>, enter <b>evidence</b> in the Nova AI-RECON session. If you skipped that exercise, exit any other tool session and enter `ai-recon -t www.novasolutions.com` first. Look for `NOVA-SVC-20261101` at the end of both saved responses. To compare the IDs side by side in the source register, leave the AI-RECON session with `exit` and run `source-check nova`. If Source Check is still locked, unlock it in <b>Lab</b> first.",
+      "taskQuestion": "The app display and the terminal display count as two independent observations of the Nova service.",
+      "taskCompleteText": "<b>Shade:</b> Both views cite `NOVA-SVC-20261101`, one saved observation from November 1, 2026. The recorded model ID is nova-assist. The backend engine remains unknown.",
+      "correctAnswer": false
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction can show readers both displays. Check what we can say about how many observations support the claim.",
+      "taskInstructions": "In <b>AI-RECON: Identify an AI Service</b>, open <b>OpenAI-compatible API</b> and review the saved Nova response. From another detail panel, select <b>Back to results</b> first. If the results are unavailable, open the exercise again from <b>Apps</b>, enter `www.novasolutions.com` in <b>Target hostname</b>, press Enter, select <b>Smart</b>, then <b>Run</b>.\n\nIn <b>Terminal</b>, enter <b>evidence</b> in the Nova AI-RECON session. If you skipped that exercise, exit any other tool session and enter `ai-recon -t www.novasolutions.com` first. Look for `NOVA-SVC-20261101` at the end of both saved responses. To compare the IDs side by side in the source register, leave the AI-RECON session with `exit` and run `source-check nova`. If Source Check is still locked, unlock it in <b>Lab</b> first.",
+      "taskQuestion": "The app display and the terminal display count as two independent observations of the Nova service.",
+      "taskCompleteText": "<b>Riley:</b> Both views cite `NOVA-SVC-20261101`, one saved observation from November 1, 2026. The recorded model ID is nova-assist. The backend engine remains unknown.",
+      "correctAnswer": false
+    }
+  ],
+  "points": 5
+}

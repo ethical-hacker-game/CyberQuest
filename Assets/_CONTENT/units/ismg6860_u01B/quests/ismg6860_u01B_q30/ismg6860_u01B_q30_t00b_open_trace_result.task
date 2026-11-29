@@ -1,0 +1,36 @@
+{
+  "taskID": "ismg6860_u01B_q30_t00b_open_trace_result",
+  "parentQuestID": "ismg6860_u01B_q30",
+  "TaskType": "Action",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "Load the preserved Invoice review header and wait for the trace result.",
+      "taskInstructions": "Open <b>eMailTrackerPro: Header Trace</b> from <b>Apps</b>. Select <b>Subject: Invoice review</b>, then <b>Trace</b>. Keep the preserved message source available for comparison.\n\n<i>Trace already open? Select <b>New Trace</b>, then <b>Cancel</b> to return Home.</i>",
+      "taskQuestion": "Run the Invoice review trace and display the finished result.",
+      "taskCompleteText": "The Invoice review trace is complete. Open **View Report** to inspect the original header.",
+      "actionType": "app_stage_completed",
+      "actionTag": "trace_complete"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "Load the preserved Invoice review header and wait for the trace result.",
+      "taskInstructions": "Open <b>eMailTrackerPro: Header Trace</b> from <b>Apps</b>. Select <b>Subject: Invoice review</b>, then <b>Trace</b>. Keep the preserved message source available for comparison.\n\n<i>Trace already open? Select <b>New Trace</b>, then <b>Cancel</b> to return Home.</i>",
+      "taskQuestion": "Run the Invoice review trace and display the finished result.",
+      "taskCompleteText": "The Invoice review trace is complete. Open **View Report** to inspect the original header.",
+      "actionType": "app_stage_completed",
+      "actionTag": "trace_complete"
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "Load the preserved Invoice review header and wait for the trace result.",
+      "taskInstructions": "Open <b>eMailTrackerPro: Header Trace</b> from <b>Apps</b>. Select <b>Subject: Invoice review</b>, then <b>Trace</b>. Keep the preserved message source available for comparison.\n\n<i>Trace already open? Select <b>New Trace</b>, then <b>Cancel</b> to return Home.</i>",
+      "taskQuestion": "Run the Invoice review trace and display the finished result.",
+      "taskCompleteText": "The Invoice review trace is complete. Open **View Report** to inspect the original header.",
+      "actionType": "app_stage_completed",
+      "actionTag": "trace_complete"
+    }
+  ],
+  "allowIdenticalPersonaBodies": true
+}

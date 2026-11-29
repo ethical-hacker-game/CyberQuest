@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q48_t03_correction_triage",
+  "parentQuestID": "ismg6860_u01B_q48",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "articleID": "u01_dns_intelligence",
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The desk can change the copy before publication. Give me one immediate correction and one check for Nova's infrastructure owner.",
+      "taskInstructions": "Read <b>Reading results carefully</b> in <link=\"u01_dns_intelligence\"><u>DNS Intelligence</u></link>. The ARTEX snapshot from November 1, 2026 lists Nova and Meridian Works at the same address, `198.51.100.24`. The draft says Nova owns both companies. Choose an editorial action and an owner follow-up.",
+      "taskQuestion": "What should the desk change now and ask the owner to do next?",
+      "taskCompleteText": "<b>Aisha:</b> Pull the ownership claim now. The owner can verify the current DNS records against their configuration before we make a present-day infrastructure claim.",
+      "answers": [
+        "Withdraw the ownership claim and ask the owner to verify the dated DNS records.",
+        "Keep the ownership claim for this edition and ask the owner to verify the dated DNS records.",
+        "Withdraw the ownership claim and ask the owner to remove Meridian's DNS record.",
+        "Keep the ownership claim with the observation date and ask the owner to confirm the shared address."
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> We have time to change the headline before it goes to press. Choose what to pull from the copy and what Nova's infrastructure owner should verify.",
+      "taskInstructions": "Read <b>Reading results carefully</b> in <link=\"u01_dns_intelligence\"><u>DNS Intelligence</u></link>. The ARTEX snapshot from November 1, 2026 lists Nova and Meridian Works at the same address, `198.51.100.24`. The draft says Nova owns both companies. Choose an editorial action and an owner follow-up.",
+      "taskQuestion": "What should the desk change now and ask the owner to do next?",
+      "taskCompleteText": "<b>Shade:</b> Strike the ownership line from the copy. Flag the dated records for the owner to verify before the desk uses the present tense.",
+      "answers": [
+        "Keep the ownership claim with the observation date and ask the owner to confirm the shared address.",
+        "Keep the ownership claim for this edition and ask the owner to verify the dated DNS records.",
+        "Withdraw the ownership claim and ask the owner to remove Meridian's DNS record.",
+        "Withdraw the ownership claim and ask the owner to verify the dated DNS records."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The correction needs to tell readers what we're withdrawing. Choose what to change now and what Nova's infrastructure owner should verify.",
+      "taskInstructions": "Read <b>Reading results carefully</b> in <link=\"u01_dns_intelligence\"><u>DNS Intelligence</u></link>. The ARTEX snapshot from November 1, 2026 lists Nova and Meridian Works at the same address, `198.51.100.24`. The draft says Nova owns both companies. Choose an editorial action and an owner follow-up.",
+      "taskQuestion": "What should the desk change now and ask the owner to do next?",
+      "taskCompleteText": "<b>Riley:</b> Withdraw the ownership statement and cite the dated address observation. Ask the owner to verify the current records before the correction makes any current claim.",
+      "answers": [
+        "Withdraw the ownership claim and ask the owner to remove Meridian's DNS record.",
+        "Withdraw the ownership claim and ask the owner to verify the dated DNS records.",
+        "Keep the ownership claim with the observation date and ask the owner to confirm the shared address.",
+        "Keep the ownership claim for this edition and ask the owner to verify the dated DNS records."
+      ],
+      "correctAnswer": 1
+    }
+  ]
+}

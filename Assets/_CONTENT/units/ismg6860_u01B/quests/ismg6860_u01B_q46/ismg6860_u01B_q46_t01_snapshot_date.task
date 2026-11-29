@@ -1,0 +1,35 @@
+{
+  "taskID": "ismg6860_u01B_q46_t01_snapshot_date",
+  "parentQuestID": "ismg6860_u01B_q46",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The saved FreePress headers are dated July 14, 2025. The NorthTec comparison needs its own date in the ticket.",
+      "taskInstructions": "In the in-game <b>Terminal</b>, enter `exit` if a tool session is open, then run `whois north-tec.com` to display the saved response. Scroll to <b>Last update of WHOIS database</b> at the bottom.",
+      "taskQuestion": "Which UTC date does that line show?",
+      "taskCompleteText": "<b>Aisha:</b> Record September 29, 2024 from the database line. The January update above it belongs to the domain entry.",
+      "answers": ["January 10, 2018", "January 15, 2024", "September 29, 2024", "January 10, 2025"],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The saved FreePress headers gave us July 14, 2025. Before the desk prints anything about NorthTec, pull the date from its own exhibit.",
+      "taskInstructions": "In the in-game <b>Terminal</b>, enter `exit` if a tool session is open, then run `whois north-tec.com` to display the saved response. Scroll to <b>Last update of WHOIS database</b> at the bottom.",
+      "taskQuestion": "Which UTC date does that line show?",
+      "taskCompleteText": "<b>Shade:</b> Put September 29, 2024 on the exhibit. Keep the entry's January update in its own field.",
+      "answers": ["September 29, 2024", "January 10, 2025", "January 10, 2018", "January 15, 2024"],
+      "correctAnswer": 0
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> A reader can date the FreePress redirect from the July 14, 2025 headers. Give the NorthTec record a date readers can find for themselves.",
+      "taskInstructions": "In the in-game <b>Terminal</b>, enter `exit` if a tool session is open, then run `whois north-tec.com` to display the saved response. Scroll to <b>Last update of WHOIS database</b> at the bottom.",
+      "taskQuestion": "Which UTC date does that line show?",
+      "taskCompleteText": "<b>Riley:</b> The footer gives readers September 29, 2024. The January update near the top refers to the domain entry.",
+      "answers": ["January 15, 2024", "January 10, 2018", "January 10, 2025", "September 29, 2024"],
+      "correctAnswer": 3
+    }
+  ]
+}

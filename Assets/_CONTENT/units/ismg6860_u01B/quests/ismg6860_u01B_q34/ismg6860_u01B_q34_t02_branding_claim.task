@@ -1,0 +1,34 @@
+{
+  "taskID": "ismg6860_u01B_q34_t02_branding_claim",
+  "parentQuestID": "ismg6860_u01B_q34",
+  "TaskType": "TrueFalse",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The Arcadia capture and the Summit Trust alert are separate exhibits. The same verification rule should hold for both.",
+      "taskInstructions": "Reopen the Arcadia capture in Cyber Search with <b>arcadia robotics phishing</b>. In <b>Screenshot summary (sanitized)</b>, compare the page title and branding with the recorded address. For comparison, Summit Trust publishes its security guidance at `www.summittrust.com`. Use the <link=\"u01_phishing_and_email_investigation\"><u>impersonation guide</u></link> to assess the claim.",
+      "taskQuestion": "A Summit Trust logo in an alert authenticates the sender.",
+      "taskCompleteText": "<b>Aisha:</b> The capture documents resemblance. Verify an alert through a channel sourced independently of the message.",
+      "correctAnswer": false
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The masthead looks familiar enough to sell the claim. Tell me what the desk can actually say about the sender.",
+      "taskInstructions": "Reopen the Arcadia capture in Cyber Search with <b>arcadia robotics phishing</b>. In <b>Screenshot summary (sanitized)</b>, compare the page title and branding with the recorded address. For comparison, Summit Trust publishes its security guidance at `www.summittrust.com`. Use the <link=\"u01_phishing_and_email_investigation\"><u>impersonation guide</u></link> to assess the claim.",
+      "taskQuestion": "A Summit Trust logo in an alert authenticates the sender.",
+      "taskCompleteText": "<b>Shade:</b> We can describe what the saved page resembles. The logo gives us no basis for a byline.",
+      "correctAnswer": false
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> People recognize the brand before they read the address. Our advisory needs to explain what a logo can tell them.",
+      "taskInstructions": "Reopen the Arcadia capture in Cyber Search with <b>arcadia robotics phishing</b>. In <b>Screenshot summary (sanitized)</b>, compare the page title and branding with the recorded address. For comparison, Summit Trust publishes its security guidance at `www.summittrust.com`. Use the <link=\"u01_phishing_and_email_investigation\"><u>impersonation guide</u></link> to assess the claim.",
+      "taskQuestion": "A Summit Trust logo in an alert authenticates the sender.",
+      "taskCompleteText": "<b>Riley:</b> Readers can recognize the brand and still verify the request through the organization's published channel.",
+      "correctAnswer": false
+    }
+  ],
+  "articleID": "u01_phishing_and_email_investigation",
+  "points": 5
+}

@@ -1,0 +1,26 @@
+{
+  "taskID": "ismg6860_u01B_q30_t00_trace_brief",
+  "parentQuestID": "ismg6860_u01B_q30",
+  "TaskType": "Dialogue",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Samira's handoff is in the inbox. Use it to check the scope of the existing ticket, then give the duty engineer the invoice's last observed server and the date. Leave the sender's identity unresolved.",
+      "taskCompleteText": "Continue to the preserved invoice header."
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Samira's handoff is in the inbox. I'm holding the byline while we check the preserved invoice. Record the last observed server and the date. The sender's identity is still open.",
+      "taskCompleteText": "Continue to the preserved invoice header."
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Read Samira's handoff in the inbox. Let's give readers a routing statement they can check. Record the last observed server and the date from the preserved invoice, and leave the sender's identity unresolved.",
+      "taskCompleteText": "Continue to the preserved invoice header."
+    }
+  ],
+  "mailsOnStart": [
+    "u01b_nova_case_handoff"
+  ]
+}

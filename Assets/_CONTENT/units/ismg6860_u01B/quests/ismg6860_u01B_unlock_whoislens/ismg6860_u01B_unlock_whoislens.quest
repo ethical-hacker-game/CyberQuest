@@ -1,0 +1,32 @@
+{
+  "questID": "ismg6860_u01B_unlock_whoislens",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_unlock_whoislens_t01_unlock"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Read the Registration",
+      "questDescription": "We have Summit Trust's official reporting route. Prepare to cite the registration fields from the separate alert exhibit.",
+      "questCompleteText": "<b>Aisha:</b> Use NetLookup and keep the listed organization distinct from the sender.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Read the Registration",
+      "questDescription": "The official reporting page gives us a reliable contact. Equip the registration reader before we write who the alert points to.",
+      "questCompleteText": "<b>Shade:</b> Record the fields NetLookup shows and leave the alert byline open.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Read the Registration",
+      "questDescription": "Readers have an independent route to the bank. Prepare to show what the alert lookup can actually establish.",
+      "questCompleteText": "<b>Riley:</b> Use the registration record for the domain claim and keep the bank's official route on the record.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

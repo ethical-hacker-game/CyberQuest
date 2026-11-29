@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q48",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q48_t01_physical_controls",
+    "ismg6860_u01B_q48_t02_lifecycle_stage",
+    "ismg6860_u01B_q48_t03_correction_triage"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Choose the Intervention",
+      "questDescription": "Use Cyberpedia to choose physical safeguards, classify the desk's findings, and prepare a verification request for Nova's infrastructure owner.",
+      "questCompleteText": "<b>Aisha:</b> The ownership claim comes out and the dated DNS records go to the owner for verification. Samira still needs a decision on who gets the appendix.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Choose the Intervention",
+      "questDescription": "Use Cyberpedia to protect the desk's working material and decide which claims can survive review before the edition closes.",
+      "questCompleteText": "<b>Shade:</b> The edition can run with the supported observation. Samira still needs to settle who can see the source appendix.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Choose the Intervention",
+      "questDescription": "Use Cyberpedia to protect private information and decide what readers should see in the Nova correction.",
+      "questCompleteText": "<b>Riley:</b> Readers can see the correction with a dated citation. Samira still needs a decision on how much of the supporting material we release.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_dns_authority_caches_and_history",
+  "videoURL": null,
+  "title": "DNS Authority, Caches and History",
+  "content": "A DNS answer can come from a server authoritative for the zone, from a recursive resolver, or from an archive of previously observed answers. Record the source and observation time so a reviewer can tell which kind of evidence you used.\n\n<b>Read the reply in context</b>\nIn the saved DNS comparison, the header flags describe the reply and the SERVER line identifies where the reply came from. The AA flag marks an authoritative answer for the question. A recursive resolver may reuse a cached record until its remaining time to live (TTL) expires. TTL describes how long a cache may reuse an answer. It gives no date for when the record was first published. A passive DNS entry records a sighting by that source on a past date.\n\n<b>Interpretation check</b>\nAn authoritative reply gives a different address from an older history entry. Which source supports the current observation and which supports the historical one? A denied zone transfer reflects access policy. A negative lookup is limited to the name, record type, resolver context, and time observed.",
+  "links": []
+}

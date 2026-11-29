@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q46",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q46_t01_snapshot_date",
+    "ismg6860_u01B_q46_t02_registration_roles",
+    "ismg6860_u01B_q46_t03_historical_claim"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Date the Registration Record",
+      "questDescription": "Read the saved NorthTec WHOIS response in Terminal. Record its date and the registration roles so the duty engineer knows what to verify.",
+      "questCompleteText": "<b>Aisha:</b> Keep the September 29, 2024 NorthTec response with the ticket and request a fresh registration check. Next, let's see what the BoxCom index can tell the facilities owner.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Date the Registration Record",
+      "questDescription": "Use the saved NorthTec WHOIS response in Terminal to decide what the desk can print about the registration before the edition closes.",
+      "questCompleteText": "<b>Shade:</b> We can cite the September 29, 2024 WHOIS result. Hold the present-tense claim until it has a fresh source. BoxCom's indexed record goes under the same scrutiny next.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Date the Registration Record",
+      "questDescription": "Use the saved NorthTec WHOIS response in Terminal to give readers a date and show which role each organization held in the record.",
+      "questCompleteText": "<b>Riley:</b> Readers can tell the September 29, 2024 record from a current check. Give them the collection context for the BoxCom device exhibit next.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

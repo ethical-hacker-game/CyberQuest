@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q39",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q39_t01_trace_destination",
+    "ismg6860_u01B_q39_t02_final_hop",
+    "ismg6860_u01B_q39_t03_compare_displays"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Compare the Route Displays",
+      "questDescription": "Cross-reference the saved Shadowtrace traceroute with the Windows record and document how much confidence their agreement adds.",
+      "questCompleteText": "<b>Aisha:</b> Both displays identify 198.51.100.42 in the same Shadowtrace exercise. Keep them under one source in the ticket. The next exhibit gives us a service table to interpret.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Compare the Route Displays",
+      "questDescription": "Check whether the second Shadowtrace route display gives the desk a second source for its claim.",
+      "questCompleteText": "<b>Shade:</b> The destination survives the comparison. Both displays belong to one exercise, so the desk has one source to cite. Next, see what the service table can support.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Compare the Route Displays",
+      "questDescription": "Give readers a way to check the shared Shadowtrace destination and see where the evidence comes from.",
+      "questCompleteText": "<b>Riley:</b> Readers can check 198.51.100.42 in both displays and see that they come from the same exercise. Next, we'll apply that standard to the service table.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

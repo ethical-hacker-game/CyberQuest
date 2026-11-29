@@ -1,0 +1,7 @@
+{
+  "articleID": "u01_reading_a_route_measurement",
+  "videoURL": null,
+  "title": "Reading a Route Measurement",
+  "content": "A route measurement samples how traffic travels from one observation point toward a destination. Each probe starts with a time to live (TTL), a hop limit for IPv4 traffic. Each router typically decrements it. A router at the limit may send a reply, and the tool records the round-trip time (RTT) from the probe to that reply.\n\n<b>Read across the samples</b>\nIn Path Analyzer Pro, record the target, probe settings, samples per hop, and responding rows. An RTT is a round trip to the responder. It includes the return path and cannot directly give the delay of just the link between adjacent rows. A timeout records that the tool received no reply within its wait window. Some devices forward traffic while limiting or declining to answer probes addressed to them.\n\n<b>Interpretation check</b>\nA practice trace shows a blank intermediate row followed by a destination reply. What can you report about reachability during that measurement? What should remain unknown about the missing row?",
+  "links": []
+}

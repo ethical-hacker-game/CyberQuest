@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q37_t03_timeout_caption",
+  "parentQuestID": "ismg6860_u01B_q37",
+  "TaskType": "SingleChoice",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The draft calls the second address offline. Give the duty engineer a line that records the observation for follow-up.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. Then run `ping 192.0.2.25` in the same Terminal. Compare the <b>Received</b> totals and check the lines above the second summary.",
+      "taskQuestion": "Which caption describes the timeout without assigning a cause?",
+      "taskCompleteText": "<b>Aisha:</b> `192.0.2.25` returned zero replies from four probes. The ticket leaves the cause open.",
+      "answers": [
+        "192.0.2.25 was offline throughout the four probes.",
+        "192.0.2.25 blocked all four probes at its firewall.",
+        "192.0.2.25 replied four times after the timeout.",
+        "192.0.2.25 gave no reply to four probes. The cause is unresolved."
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The draft turns the second result into an outage claim. Give me the caption we can defend from both transcripts.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. Then run `ping 192.0.2.25` in the same Terminal. Compare the <b>Received</b> totals and check the lines above the second summary.",
+      "taskQuestion": "Which caption describes the timeout without assigning a cause?",
+      "taskCompleteText": "<b>Shade:</b> The desk can print that all four requests timed out at the second address. Leave the cause out of the caption.",
+      "answers": [
+        "192.0.2.25 was offline throughout the four probes.",
+        "192.0.2.25 gave no reply to four probes. The cause is unresolved.",
+        "192.0.2.25 blocked all four probes at its firewall.",
+        "192.0.2.25 replied four times after the timeout."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Readers need to know what we actually saw at the second address. Check the counts before we describe the gap.",
+      "taskInstructions": "In the game's <b>Terminal</b>, run `ping 198.51.100.7`. Then run `ping 192.0.2.25` in the same Terminal. Compare the <b>Received</b> totals and check the lines above the second summary.",
+      "taskQuestion": "Which caption describes the timeout without assigning a cause?",
+      "taskCompleteText": "<b>Riley:</b> `192.0.2.25` gave no reply during the run. Readers can verify the observation in the transcript.",
+      "answers": [
+        "192.0.2.25 was offline throughout the four probes.",
+        "192.0.2.25 blocked all four probes at its firewall.",
+        "192.0.2.25 gave no reply to four probes. The cause is unresolved.",
+        "192.0.2.25 replied four times after the timeout."
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

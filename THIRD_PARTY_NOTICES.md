@@ -12,7 +12,7 @@ These notices cover identified assets and software dependencies. Commercial asse
 | html2canvas, Niklas von Hertzen | 1.4.1, MIT | `Licenses/html2canvas-1.4.1-MIT.txt`; [versioned upstream text](https://raw.githubusercontent.com/niklasvh/html2canvas/v1.4.1/LICENSE) |
 | UniTask, Yoshifumi Kawai / Cysharp | 2.5.10, MIT; code restored through Package Manager | `Licenses/UniTask-2.5.10-MIT.txt`; [versioned upstream text](https://raw.githubusercontent.com/Cysharp/UniTask/2.5.10/LICENSE) |
 
-Browser and web-library notice copies are also included under `Assets/StreamingAssets/ThirdPartyNotices` so that Unity includes them in desktop players. The six units retain their local web-library banners. Build Report Inspector's original package notice links the Unity Companion License and remains distinct from runtime MIT notices.
+Browser and web-library notice copies are also included under `Assets/StreamingAssets/ThirdPartyNotices` so that Unity includes them in desktop players. Course units retain their local web-library banners. Build Report Inspector's original package notice links the Unity Companion License and remains distinct from runtime MIT notices.
 
 ## Notices from the actual local installation
 

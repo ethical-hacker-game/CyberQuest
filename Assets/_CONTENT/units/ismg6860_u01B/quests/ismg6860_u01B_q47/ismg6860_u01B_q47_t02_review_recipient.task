@@ -1,0 +1,51 @@
+{
+  "taskID": "ismg6860_u01B_q47_t02_review_recipient",
+  "parentQuestID": "ismg6860_u01B_q47",
+  "TaskType": "SingleChoice",
+  "articleID": "u01_public_service_exposure_and_remediation",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Route the service-exposure review to the team responsible for the equipment.",
+      "taskInstructions": "Use <b>Device Type</b> and the note below the banner excerpt to decide who should review the exposure.\n\n<i>Result closed? Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index.</i>\n\nFor background, read <link=\"u01_public_service_exposure_and_remediation\"><u>Public Service Exposure and Remediation</u></link> in Cyberpedia.",
+      "taskQuestion": "Who should receive the service-exposure review?",
+      "taskCompleteText": "<b>Aisha:</b> Route it to the BoxCom facilities system owner. The device controls building climate.",
+      "answers": [
+        "The support team for the search index",
+        "The editor responsible for the correction",
+        "The BoxCom facilities system owner",
+        "The registry operator for the BoxCom domain"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> Give the desk a named role that can verify the building-controls observation before we publish.",
+      "taskInstructions": "Use <b>Device Type</b> and the note below the banner excerpt to decide who should review the exposure.\n\n<i>Result closed? Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index.</i>\n\nFor background, read <link=\"u01_public_service_exposure_and_remediation\"><u>Public Service Exposure and Remediation</u></link> in Cyberpedia.",
+      "taskQuestion": "Who should receive the service-exposure review?",
+      "taskCompleteText": "<b>Shade:</b> The facilities system owner is the person to ask for verification of the building controls.",
+      "answers": [
+        "The editor responsible for the correction",
+        "The BoxCom facilities system owner",
+        "The registry operator for the BoxCom domain",
+        "The support team for the search index"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> Send the finding to someone who can check the building system and respond to the exposure concern.",
+      "taskInstructions": "Use <b>Device Type</b> and the note below the banner excerpt to decide who should review the exposure.\n\n<i>Result closed? Search CyberSearch for <b>Shodan</b> and open <b>Shodan: Device Indexer</b>. Search for <b>BoxCom</b> in the index.</i>\n\nFor background, read <link=\"u01_public_service_exposure_and_remediation\"><u>Public Service Exposure and Remediation</u></link> in Cyberpedia.",
+      "taskQuestion": "Who should receive the service-exposure review?",
+      "taskCompleteText": "<b>Riley:</b> Direct the review to the facilities system owner, who can verify the climate-control equipment.",
+      "answers": [
+        "The BoxCom facilities system owner",
+        "The registry operator for the BoxCom domain",
+        "The support team for the search index",
+        "The editor responsible for the correction"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

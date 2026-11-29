@@ -1,0 +1,34 @@
+{
+  "questID": "ismg6860_u01B_q43",
+  "cityIndex": 3149,
+  "decisionQuest": false,
+  "taskIDs": [
+    "ismg6860_u01B_q43_t01_model_identifier",
+    "ismg6860_u01B_q43_t02_engine_verification",
+    "ismg6860_u01B_q43_t03_source_independence"
+  ],
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "questName": "Challenge the Engine Label",
+      "questDescription": "Use the AI-RECON app to document Nova's model ID and separate records that support engine attribution from repeated views of the same capture.",
+      "questCompleteText": "<b>Aisha:</b> The ticket cites one capture and leaves the engine open. The provider review is next. Check when each hosting observation was made before we assign an owner.",
+      "questCharacterID": "u01_aisha_karim"
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "questName": "Challenge the Engine Label",
+      "questDescription": "Review the saved Nova response in AI-RECON and give the desk a source citation it can defend before putting an engine name in print.",
+      "questCompleteText": "<b>Shade:</b> The proof has one citation for the service response. The hosting report is next. Check the dates before we put a provider name on it.",
+      "questCharacterID": "u01_shade"
+    },
+    {
+      "persona": "Hacktivist",
+      "questName": "Challenge the Engine Label",
+      "questDescription": "Use the AI-RECON app to show what readers can verify about Nova's service and how many observations support the correction.",
+      "questCompleteText": "<b>Riley:</b> The correction credits one recorded response and leaves the engine unknown. Next, check the dates behind the hosting claim before we publish it.",
+      "questCharacterID": "u01_riley_park"
+    }
+  ]
+}

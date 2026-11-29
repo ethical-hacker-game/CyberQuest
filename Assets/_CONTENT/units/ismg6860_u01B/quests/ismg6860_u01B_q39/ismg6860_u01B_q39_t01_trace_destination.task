@@ -1,0 +1,39 @@
+{
+  "taskID": "ismg6860_u01B_q39_t01_trace_destination",
+  "parentQuestID": "ismg6860_u01B_q39",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> The supplied Windows trace for Shadowtrace records `10.0.0.1` as its first hop. Read the traceroute header so the ticket can identify the destination in the second display.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `traceroute www.ctf.shadowtrace.net` to display the saved exercise. On the <b>traceroute to</b> line, read the IPv4 address in parentheses after the hostname.",
+      "taskQuestion": "What destination IPv4 address does the traceroute header show?",
+      "taskCompleteText": "<b>Aisha:</b> The traceroute header identifies `198.51.100.42`. Check where that address appears among the numbered hops.",
+      "correctAnswers": [
+        "198.51.100.42"
+      ]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The saved Windows trace puts `10.0.0.1` at hop 1. The desk wants to cite the other display too. Start with the destination in its traceroute header.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `traceroute www.ctf.shadowtrace.net` to display the saved exercise. On the <b>traceroute to</b> line, read the IPv4 address in parentheses after the hostname.",
+      "taskQuestion": "What destination IPv4 address does the traceroute header show?",
+      "taskCompleteText": "<b>Shade:</b> The header gives us `198.51.100.42`. Check which numbered row the desk can cite alongside it.",
+      "correctAnswers": [
+        "198.51.100.42"
+      ]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The supplied Windows trace shows `10.0.0.1` in its first numbered row. Give readers the destination address they can look up in the traceroute header.",
+      "taskInstructions": "In the game's <b>Terminal</b>, enter `traceroute www.ctf.shadowtrace.net` to display the saved exercise. On the <b>traceroute to</b> line, read the IPv4 address in parentheses after the hostname.",
+      "taskQuestion": "What destination IPv4 address does the traceroute header show?",
+      "taskCompleteText": "<b>Riley:</b> Readers can find `198.51.100.42` next to the hostname in the header. Now find the numbered row that repeats it.",
+      "correctAnswers": [
+        "198.51.100.42"
+      ]
+    }
+  ],
+  "articleID": "u01_network_mapping_and_scanning"
+}

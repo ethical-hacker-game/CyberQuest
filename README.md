@@ -1,6 +1,6 @@
 # CyberQuest
 
-CyberQuest is a Unity cybersecurity learning game with six educational units. Scenarios combine quests, persona choices, mail, a simulated terminal and browser, application screens, Cyberpedia articles, map locations and minigames. A retained content editor supports local educational-content authoring.
+CyberQuest is a Unity cybersecurity learning game with seven educational units. Scenarios combine quests, persona choices, mail, a simulated terminal and browser, application screens, Cyberpedia articles, map locations and minigames. A retained content editor supports local educational-content authoring.
 
 This source preparation requires separately obtained Unity assets and locally restored resources. It is not a ready-to-run clean checkout. Compilation, builds, gameplay and a clean dependency installation have not been verified.
 
@@ -28,7 +28,7 @@ Open the prepared local project with the pinned Unity editor. Let Package Manage
 | `Assets/_GAME/Scripts` | Gameplay, content models/loaders, UI, minigames, saves, editor integrations and build tools |
 | `Assets/_GAME/Scenes/GameScenes` | Menu and globe scene variants |
 | `Assets/_GAME/Scenes/ExtensionScenes/DevContentEditorScene.unity` | Educational content editor |
-| `Assets/_CONTENT/units/ismg6860_u00` through `ismg6860_u05` | Six selected units and their local task, app, web, mail and image payloads |
+| `Assets/_CONTENT/units/ismg6860_u00` through `ismg6860_u05`, including `ismg6860_u01B` | Seven course units and their local task, app, web, mail and image payloads |
 | `Assets/_ASSETS/Textures` | Retained project-created media; licensed map resources are restored locally |
 | `Packages` | Pinned registry declarations and retained Unity Web Browser / Build Report Inspector packages |
 | `Tools` | Hash-qualified local dependency setup, resource requirements and notice collection |

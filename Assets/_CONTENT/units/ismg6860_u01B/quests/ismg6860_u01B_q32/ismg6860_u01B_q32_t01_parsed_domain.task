@@ -1,0 +1,32 @@
+{
+  "taskID": "ismg6860_u01B_q32_t01_parsed_domain",
+  "parentQuestID": "ismg6860_u01B_q32",
+  "TaskType": "Input",
+  "universalPersonaContent": false,
+  "variants": [
+    {
+      "persona": "Whitehat Hacker",
+      "taskMessage": "<b>Aisha:</b> Summit Trust's Report Phishing page gives us an independent contact. Now I need a reproducible host observation for the alert that carries the bank's name.",
+      "taskInstructions": "Search CyberSearch for <b>NetLookup</b> and open <b>NetLookup: Domain & Host Lookup</b>. Select the <b>notifications@</b> sample and read <b>Parsed domain</b>.",
+      "taskQuestion": "What host does NetLookup display under Parsed domain?",
+      "taskCompleteText": "<b>Aisha:</b> Record `summit-trust.secure-mail.com` as the parsed host. Next, capture the organization listed for that lookup.",
+      "correctAnswers": ["summit-trust.secure-mail.com"]
+    },
+    {
+      "persona": "Blackhat Hacker",
+      "taskMessage": "<b>Shade:</b> The desk has the bank's Report Phishing page on record. The alert borrows the bank's name. Pull the host the address actually points to before I clear a line of copy.",
+      "taskInstructions": "Search CyberSearch for <b>NetLookup</b> and open <b>NetLookup: Domain & Host Lookup</b>. Select the <b>notifications@</b> sample and read <b>Parsed domain</b>.",
+      "taskQuestion": "What host does NetLookup display under Parsed domain?",
+      "taskCompleteText": "<b>Shade:</b> The host reads `summit-trust.secure-mail.com`. See whose name the tool actually puts on that record.",
+      "correctAnswers": ["summit-trust.secure-mail.com"]
+    },
+    {
+      "persona": "Hacktivist",
+      "taskMessage": "<b>Riley:</b> The bank's Report Phishing page gives readers a way to reach it directly. Show them which part of the alert address a lookup actually checks.",
+      "taskInstructions": "Search CyberSearch for <b>NetLookup</b> and open <b>NetLookup: Domain & Host Lookup</b>. Select the <b>notifications@</b> sample and read <b>Parsed domain</b>.",
+      "taskQuestion": "What host does NetLookup display under Parsed domain?",
+      "taskCompleteText": "<b>Riley:</b> NetLookup pulled out `summit-trust.secure-mail.com`. Now check which organization the result lists for it.",
+      "correctAnswers": ["summit-trust.secure-mail.com"]
+    }
+  ]
+}
